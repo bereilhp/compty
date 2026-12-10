@@ -1,0 +1,33 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: min(100%, 1060px);
+  margin: 0 auto;
+  padding: 24px 0;
+  border-bottom: 1px solid #e8e7e2;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #172326;
+  font-size: 19px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+}
+
+.mark {
+  display: block;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+@media (max-width: 520px) {
+  .header {
+    padding: 18px 0;
+  }
+}

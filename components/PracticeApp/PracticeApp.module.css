@@ -1,0 +1,40 @@
+.appShell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 0 42px;
+}
+
+.main {
+  flex: 1;
+  width: min(100%, 1060px);
+  margin: 0 auto;
+  padding: 62px 0 76px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  width: min(100%, 1060px);
+  margin: 0 auto;
+  padding: 20px 0 25px;
+  border-top: 1px solid #e8e7e2;
+  color: #777a80;
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  .appShell {
+    padding: 0 20px;
+  }
+
+  .main {
+    padding: 38px 0 52px;
+  }
+
+  .footer {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
