@@ -3,85 +3,950 @@
   "source": "Original practice questions written against the published CompTIA A+ Core 1 (220-1201) V15 objectives. These are not real exam questions and are not affiliated with CompTIA.",
   "objectivesUrl": "https://assets.ctfassets.net/82ripq7fjls2/1oSdlyujpaX3GrM0rir6Ge/91afb2be72785281e8fb4c0d9a70c6f4/CompTIA-A-220-1201-Exam-Objectives-3.0.pdf",
   "questions": [
-    { "id": "q001", "domain": "Mobile Devices", "objective": "1.1", "prompt": "A laptop case is bulging and the touchpad has lifted. What should the technician do first?", "options": ["Power it down and arrange safe battery replacement", "Press the case flat and continue using it", "Run a battery calibration utility", "Connect a higher-wattage charger"], "answer": 0, "explanation": "A swollen lithium-ion battery can ignite or rupture. Stop using the laptop and replace the battery safely." },
-    { "id": "q002", "domain": "Mobile Devices", "objective": "1.1", "prompt": "Which memory form factor is designed for most modern laptops?", "options": ["DIMM", "SODIMM", "PCIe", "MicroSD"], "answer": 1, "explanation": "SODIMMs are shorter memory modules designed for laptops and other compact systems." },
-    { "id": "q003", "domain": "Mobile Devices", "objective": "1.1", "prompt": "A laptop gets very weak Wi-Fi reception after its display assembly was replaced. Which component should be checked first?", "options": ["The webcam cable", "The touchpad ribbon", "The wireless antenna leads near the display hinges", "The SSD connector"], "answer": 2, "explanation": "Laptop Wi-Fi antennas commonly route through the display assembly and connect near the hinges." },
-    { "id": "q004", "domain": "Mobile Devices", "objective": "1.2", "prompt": "A user wants one cable to connect a compatible laptop to two monitors, Ethernet, and USB peripherals. Which accessory is the best fit?", "options": ["Stylus", "Port replicator without video outputs", "Bluetooth adapter", "USB-C docking station"], "answer": 3, "explanation": "A docking station can provide several display, network, and peripheral connections through one supported laptop port." },
-    { "id": "q005", "domain": "Mobile Devices", "objective": "1.2", "prompt": "Which wireless technology is intended for a very short-range tap between a phone and a payment terminal?", "options": ["NFC", "Wi-Fi 6", "Bluetooth", "5G"], "answer": 0, "explanation": "Near-field communication (NFC) works over a very short distance and is commonly used for tap-to-pay." },
-    { "id": "q006", "domain": "Mobile Devices", "objective": "1.2", "prompt": "A headset appears in a phone's Bluetooth list but will not connect. What should the user do next?", "options": ["Enable airplane mode", "Put the headset in pairing mode and complete the pairing prompt", "Reset the phone's cellular network settings", "Connect the headset to the phone's hotspot"], "answer": 1, "explanation": "A Bluetooth device must be discoverable or in pairing mode before the phone can establish a new pairing." },
-    { "id": "q007", "domain": "Mobile Devices", "objective": "1.3", "prompt": "A field technician needs to give a tablet internet access where no Wi-Fi is available. The phone has cellular service. What should be enabled?", "options": ["NFC sharing", "A VPN tunnel only", "A mobile hotspot", "Location services"], "answer": 2, "explanation": "A mobile hotspot shares the phone's cellular data connection with nearby devices." },
-    { "id": "q008", "domain": "Mobile Devices", "objective": "1.3", "prompt": "What does an eSIM allow a user to do?", "options": ["Replace a damaged Wi-Fi antenna", "Increase a phone's storage", "Pair Bluetooth accessories automatically", "Activate a cellular plan using a downloaded carrier profile"], "answer": 3, "explanation": "An eSIM stores a digital carrier profile, so a physical SIM card does not need to be inserted." },
-    { "id": "q009", "domain": "Mobile Devices", "objective": "1.3", "prompt": "A company needs to enforce a screen-lock policy and install work apps on employee phones. Which tool is designed for this?", "options": ["Mobile device management", "A print server", "A Wi-Fi analyzer", "A port replicator"], "answer": 0, "explanation": "Mobile device management (MDM) applies configuration and security policies to managed devices." },
-    { "id": "q010", "domain": "Mobile Devices", "objective": "1.3", "prompt": "A user wants photos and calendars to sync only over Wi-Fi because the cellular data allowance is limited. Which setting should be reviewed?", "options": ["Bluetooth visibility", "Sync and mobile-data usage settings", "Screen rotation lock", "NFC permissions"], "answer": 1, "explanation": "Sync settings can restrict cloud and application data transfers to Wi-Fi and help avoid cellular overages." },
-    { "id": "q011", "domain": "Networking", "objective": "2.1", "prompt": "A user must open a secure website. Which destination port is normally used for HTTPS?", "options": ["25", "53", "443", "3389"], "answer": 2, "explanation": "HTTPS normally uses TCP port 443 for encrypted web traffic." },
-    { "id": "q012", "domain": "Networking", "objective": "2.1", "prompt": "Which service translates a hostname such as helpdesk.example into an IP address?", "options": ["DNS on port 53", "SSH on port 22", "SMTP on port 25", "DHCP on ports 67 and 68"], "answer": 0, "explanation": "DNS resolves hostnames to IP addresses and commonly uses port 53." },
-    { "id": "q013", "domain": "Networking", "objective": "2.1", "prompt": "A newly connected workstation needs an IP address and related network settings automatically. Which protocol provides them?", "options": ["IMAP", "DHCP", "SNMP", "FTP"], "answer": 1, "explanation": "DHCP leases IP configuration such as an address, subnet mask, gateway, and DNS servers to clients." },
-    { "id": "q014", "domain": "Networking", "objective": "2.1", "prompt": "Which protocol and port are commonly used for encrypted command-line administration of a server?", "options": ["Telnet, 23", "HTTP, 80", "FTP, 21", "SSH, 22"], "answer": 3, "explanation": "SSH provides encrypted remote terminal access and commonly listens on TCP port 22." },
-    { "id": "q015", "domain": "Networking", "objective": "2.1", "prompt": "Which email protocol keeps messages synchronized with a mail server across multiple devices?", "options": ["POP3", "IMAP", "TFTP", "SNMP"], "answer": 1, "explanation": "IMAP keeps mail on the server and synchronizes folders and message state between clients." },
-    { "id": "q016", "domain": "Networking", "objective": "2.2", "prompt": "A small office is replacing its router and wants the strongest modern Wi-Fi security supported by its devices. Which should it choose?", "options": ["WEP", "Open authentication", "WPA3", "WPA with TKIP"], "answer": 2, "explanation": "WPA3 is the strongest option listed and improves protection over older Wi-Fi security protocols." },
-    { "id": "q017", "domain": "Networking", "objective": "2.2", "prompt": "A user needs higher Wi-Fi throughput nearby and has a clear line of sight to the access point. Which band is often a good choice?", "options": ["5 GHz", "AM radio", "Infrared", "NFC"], "answer": 0, "explanation": "The 5 GHz band commonly offers more throughput and channels at short range, though it penetrates obstacles less effectively than 2.4 GHz." },
-    { "id": "q018", "domain": "Networking", "objective": "2.3", "prompt": "Several computers show incorrect timestamps, which causes certificate warnings. Which network service should be checked?", "options": ["DHCP", "File sharing", "Print services", "NTP"], "answer": 3, "explanation": "Network Time Protocol (NTP) synchronizes system clocks with a trusted time source." },
-    { "id": "q019", "domain": "Networking", "objective": "2.4", "prompt": "A printer should always receive the same IP address from DHCP, but the technician wants to manage it centrally. What should be configured?", "options": ["A DHCP exclusion only", "A DHCP reservation", "An MX record", "An APIPA address"], "answer": 1, "explanation": "A DHCP reservation consistently leases the same address to a device based on its network identifier." },
-    { "id": "q020", "domain": "Networking", "objective": "2.4", "prompt": "An administrator wants portal.example.net to point to the existing web host name shop.example.net. Which DNS record is appropriate?", "options": ["MX", "TXT", "CNAME", "PTR"], "answer": 2, "explanation": "A CNAME record creates an alias that points one hostname to another canonical hostname." },
-    { "id": "q021", "domain": "Networking", "objective": "2.4", "prompt": "Which DNS record type commonly carries an SPF policy used to help identify authorized mail senders?", "options": ["TXT", "A", "AAAA", "CNAME"], "answer": 0, "explanation": "SPF policy information is published in a DNS TXT record for the sending domain." },
-    { "id": "q022", "domain": "Networking", "objective": "2.4", "prompt": "A switch administrator wants to separate guest Wi-Fi traffic from internal office traffic while using the same physical switch. What should be configured?", "options": ["A VPN client", "A DHCP lease", "A VLAN", "An MX record"], "answer": 2, "explanation": "VLANs logically separate broadcast domains on shared switching infrastructure." },
-    { "id": "q023", "domain": "Networking", "objective": "2.5", "prompt": "Which device forwards traffic between separate IP networks, such as a home LAN and the internet?", "options": ["Patch panel", "Router", "Unmanaged switch", "Punchdown block"], "answer": 1, "explanation": "A router connects different IP networks and forwards traffic between them." },
-    { "id": "q024", "domain": "Networking", "objective": "2.5", "prompt": "An access point must be installed in a ceiling where there is no nearby power outlet. Which feature can supply power over its Ethernet cable?", "options": ["NFC", "DSL", "VLAN tagging", "PoE"], "answer": 3, "explanation": "Power over Ethernet (PoE) can carry both network data and electrical power over a supported Ethernet connection." },
-    { "id": "q025", "domain": "Networking", "objective": "2.5", "prompt": "A fiber internet provider installs a device that converts the optical service line into an Ethernet handoff for a customer router. What is this device?", "options": ["ONT", "Patch panel", "DSL modem", "Repeater hub"], "answer": 0, "explanation": "An optical network terminal (ONT) terminates the provider's fiber connection and presents a usable network handoff." },
-    { "id": "q026", "domain": "Networking", "objective": "2.6", "prompt": "A Windows laptop shows an address beginning with 169.254 after joining the office network. What does this usually indicate?", "options": ["It has a public IPv4 address", "It received an IPv6 router advertisement", "It could not contact DHCP and assigned itself an APIPA address", "It is using the router's gateway address"], "answer": 2, "explanation": "A 169.254.x.x APIPA address is self-assigned when a device cannot obtain an IPv4 lease from DHCP." },
-    { "id": "q027", "domain": "Networking", "objective": "2.6", "prompt": "A workstation can communicate with devices on its subnet but cannot reach public IP addresses. Which setting should be checked first?", "options": ["The SSID name", "The default gateway", "The DNS MX record", "The host name"], "answer": 1, "explanation": "The default gateway forwards traffic from the local network to other networks." },
-    { "id": "q028", "domain": "Networking", "objective": "2.8", "prompt": "A cable run is not labeled, and a technician needs to identify which patch-panel port it reaches. Which tool is most useful?", "options": ["Loopback plug", "Crimper", "Wi-Fi analyzer", "Toner probe"], "answer": 3, "explanation": "A toner probe follows a tone on a cable and helps identify where the cable terminates." },
-    { "id": "q029", "domain": "Hardware", "objective": "3.1", "prompt": "Which display technology uses pixels that emit their own light, so a separate backlight is not required?", "options": ["OLED", "TN LCD", "VA LCD", "CCFL LCD"], "answer": 0, "explanation": "OLED pixels emit their own light, unlike LCD panels that require a backlight." },
-    { "id": "q030", "domain": "Hardware", "objective": "3.1", "prompt": "A user says fast motion looks blurry on a monitor. Which display attribute should be considered when choosing a replacement?", "options": ["Pixel density", "Refresh rate", "Color depth only", "Screen coating"], "answer": 1, "explanation": "A higher refresh rate updates the image more often and can make fast motion appear smoother." },
-    { "id": "q031", "domain": "Hardware", "objective": "3.2", "prompt": "Which cable can carry a digital video signal and audio to a television through one connection?", "options": ["VGA", "PS/2", "HDMI", "RJ-11"], "answer": 2, "explanation": "HDMI carries digital audio and video over a single cable." },
-    { "id": "q032", "domain": "Hardware", "objective": "3.2", "prompt": "A technician is connecting a short multimode fiber jumper to an SFP transceiver that has a small push-pull duplex port. Which connector is commonly used?", "options": ["RJ-45", "BNC", "DB-9", "LC"], "answer": 3, "explanation": "LC is a compact fiber connector commonly used with SFP transceivers and duplex fiber links." },
-    { "id": "q033", "domain": "Hardware", "objective": "3.3", "prompt": "Which module should be ordered to add memory to a compact laptop with replaceable RAM?", "options": ["SODIMM", "DIMM", "PCIe x16", "M.2 2280"], "answer": 0, "explanation": "Laptop memory slots typically use the smaller SODIMM form factor." },
-    { "id": "q034", "domain": "Hardware", "objective": "3.3", "prompt": "A server must detect and correct certain memory errors. Which type of RAM should be installed?", "options": ["Unbuffered non-ECC only", "ECC RAM", "VRAM", "SODIMM with no parity"], "answer": 1, "explanation": "Error-correcting code (ECC) RAM can detect and correct certain memory errors." },
-    { "id": "q035", "domain": "Hardware", "objective": "3.4", "prompt": "A technician wants to install a fast NVMe solid-state drive into a motherboard's M.2 socket. Which interface does that drive commonly use?", "options": ["IDE", "SCSI only", "PCIe", "VGA"], "answer": 2, "explanation": "NVMe drives communicate over PCIe, often through an M.2 connector." },
-    { "id": "q036", "domain": "Hardware", "objective": "3.4", "prompt": "A workstation uses two drives in a mirror so that one drive can fail without losing the mirrored data. Which RAID level is this?", "options": ["RAID 0", "RAID 5", "RAID 10", "RAID 1"], "answer": 3, "explanation": "RAID 1 mirrors data between drives and can tolerate one drive failure in a two-drive mirror." },
-    { "id": "q037", "domain": "Hardware", "objective": "3.4", "prompt": "A small server needs striping with distributed parity and must continue operating after one drive fails. Which RAID level requires at least three drives?", "options": ["RAID 5", "RAID 0", "RAID 1", "RAID 6"], "answer": 0, "explanation": "RAID 5 stripes data and distributes parity across at least three drives, tolerating one drive failure." },
-    { "id": "q038", "domain": "Hardware", "objective": "3.5", "prompt": "What is the primary purpose of a motherboard chipset?", "options": ["Store user files", "Coordinate communication between the CPU and connected components", "Convert AC power to DC", "Render 3D graphics"], "answer": 1, "explanation": "The chipset helps manage data communication between the processor and system devices." },
-    { "id": "q039", "domain": "Hardware", "objective": "3.5", "prompt": "A replacement processor does not physically fit the motherboard. Which compatibility detail should be checked first?", "options": ["Monitor aspect ratio", "Printer language", "CPU socket type", "Wireless band"], "answer": 2, "explanation": "The processor must match the motherboard's socket and supported platform." },
-    { "id": "q040", "domain": "Hardware", "objective": "3.5", "prompt": "Which motherboard expansion slot is most commonly used for a discrete graphics card?", "options": ["PCIe x1", "DIMM", "SATA", "PCIe x16"], "answer": 3, "explanation": "A graphics card typically uses a PCI Express x16 slot for its high-bandwidth connection." },
-    { "id": "q041", "domain": "Hardware", "objective": "3.6", "prompt": "A system powers off when a high-performance graphics card starts a demanding task. Which power-supply output is especially important to inspect?", "options": ["12 V capacity", "3.3 V standby only", "USB 5 V from the front panel", "Coin-cell voltage"], "answer": 0, "explanation": "The CPU and graphics card draw substantial power from the PSU's 12 V output, so its capacity and connectors matter." },
-    { "id": "q042", "domain": "Hardware", "objective": "3.6", "prompt": "Which power-supply connector provides the main power connection to a modern ATX motherboard?", "options": ["SATA data", "20+4-pin ATX", "RJ-45", "PCIe x1"], "answer": 1, "explanation": "The 20+4-pin ATX connector supplies the main power to a compatible motherboard." },
-    { "id": "q043", "domain": "Hardware", "objective": "3.6", "prompt": "What is a practical benefit of a modular power supply?", "options": ["It converts the PC into a server", "It increases the CPU clock automatically", "Unused power cables can be left disconnected", "It provides battery backup"], "answer": 2, "explanation": "A modular PSU lets a builder attach only the cables the system needs, reducing cable clutter." },
-    { "id": "q044", "domain": "Hardware", "objective": "3.7", "prompt": "A laser printer produces pages with toner that smears until the user touches it. Which component is most likely failing?", "options": ["Paper tray", "ADF roller", "Ink cartridge", "Fuser"], "answer": 3, "explanation": "The fuser uses heat and pressure to bond toner to the paper." },
-    { "id": "q045", "domain": "Hardware", "objective": "3.8", "prompt": "An inkjet printer has gaps in text and one color is missing after the cartridge was replaced. What maintenance should be attempted first?", "options": ["Run printhead cleaning and alignment", "Replace the fuser", "Change the drum unit", "Replace the transfer belt"], "answer": 0, "explanation": "Cleaning and aligning the inkjet printhead can resolve clogged nozzles and uneven output." },
-    { "id": "q046", "domain": "Hardware", "objective": "3.8", "prompt": "Which paper is required by a direct thermal printer?", "options": ["Multipart carbon paper", "Heat-sensitive thermal paper", "Laser transparency film", "Standard coated photo paper"], "answer": 1, "explanation": "Direct thermal printers create images by heating special heat-sensitive paper." },
-    { "id": "q047", "domain": "Hardware", "objective": "3.7", "prompt": "A user needs a print job to place text on both sides of each sheet automatically. Which setting should be enabled?", "options": ["Landscape", "Collate", "Draft quality", "Duplex"], "answer": 3, "explanation": "Duplex printing prints on both sides of a page." },
-    { "id": "q048", "domain": "Hardware", "objective": "3.8", "prompt": "Which printing technology forms characters by striking pins against an inked ribbon?", "options": ["Laser", "Inkjet", "Impact", "Thermal"], "answer": 2, "explanation": "Impact printers use pins or similar mechanisms to strike an inked ribbon against paper." },
-    { "id": "q049", "domain": "Virtualization and Cloud Computing", "objective": "4.1", "prompt": "A company runs virtual machines directly on server hardware without a general-purpose desktop operating system underneath. Which hypervisor type is this?", "options": ["Type 1", "Type 2", "Container image", "Hosted application"], "answer": 0, "explanation": "A Type 1 hypervisor runs directly on the host hardware, often called bare-metal virtualization." },
-    { "id": "q050", "domain": "Virtualization and Cloud Computing", "objective": "4.1", "prompt": "A developer runs a virtual machine application on a laptop's existing desktop operating system. Which hypervisor type is being used?", "options": ["Type 1", "Type 2", "Bare-metal only", "SAN"], "answer": 1, "explanation": "A Type 2 hypervisor runs as an application on top of a host operating system." },
-    { "id": "q051", "domain": "Virtualization and Cloud Computing", "objective": "4.1", "prompt": "How do containers generally differ from full virtual machines?", "options": ["Each container requires its own physical server", "Containers cannot run applications", "Containers share the host operating-system kernel", "Containers always use a type 2 hypervisor"], "answer": 2, "explanation": "Containers package applications and dependencies while sharing the host OS kernel." },
-    { "id": "q052", "domain": "Virtualization and Cloud Computing", "objective": "4.1", "prompt": "A company hosts employee desktops in its data center and streams each user's desktop to a thin client. What is this approach called?", "options": ["SaaS", "NAS", "VLAN", "VDI"], "answer": 3, "explanation": "Virtual desktop infrastructure (VDI) hosts desktop environments centrally and delivers them to user devices." },
-    { "id": "q053", "domain": "Virtualization and Cloud Computing", "objective": "4.2", "prompt": "A startup rents virtual machines, storage, and networking from a cloud provider but manages its own operating systems and applications. Which service model is this?", "options": ["IaaS", "SaaS", "PaaS", "Community cloud"], "answer": 0, "explanation": "Infrastructure as a service (IaaS) provides virtualized compute, storage, and networking resources." },
-    { "id": "q054", "domain": "Virtualization and Cloud Computing", "objective": "4.2", "prompt": "A team uses a web-based customer relationship management application managed by its provider. Which cloud model is this?", "options": ["IaaS", "SaaS", "PaaS", "Private cloud"], "answer": 1, "explanation": "Software as a service (SaaS) delivers a ready-to-use application over a network." },
-    { "id": "q055", "domain": "Virtualization and Cloud Computing", "objective": "4.2", "prompt": "A developer wants a managed cloud environment for building and deploying applications without maintaining the underlying servers. Which service model fits best?", "options": ["IaaS", "SaaS", "PaaS", "Local storage"], "answer": 2, "explanation": "Platform as a service (PaaS) provides a managed development and deployment platform." },
-    { "id": "q056", "domain": "Virtualization and Cloud Computing", "objective": "4.2", "prompt": "An online store automatically adds compute capacity during a sales event and removes it afterward. Which cloud characteristic does this describe?", "options": ["Multitenancy", "Metered billing only", "Dedicated hardware", "Elasticity"], "answer": 3, "explanation": "Elasticity lets cloud resources scale up or down as demand changes." },
-    { "id": "q057", "domain": "Virtualization and Cloud Computing", "objective": "4.2", "prompt": "A company is reviewing cloud charges for data sent from its cloud environment to the public internet. Which term describes this direction of traffic?", "options": ["Egress", "Ingress", "Latency", "Multitenancy"], "answer": 0, "explanation": "Egress is data leaving a cloud environment; providers may meter or charge for it." },
-    { "id": "q058", "domain": "Hardware and Network Troubleshooting", "objective": "5.1", "prompt": "A desktop shows no lights or fans when its power button is pressed. What is the best first check?", "options": ["Replace the CPU", "Verify the outlet, power cable, and PSU switch", "Reinstall the operating system", "Replace the display cable"], "answer": 1, "explanation": "Confirming the external power path is a safe and quick first step before replacing internal components." },
-    { "id": "q059", "domain": "Hardware and Network Troubleshooting", "objective": "5.1", "prompt": "A workstation shuts down during video rendering and feels unusually hot. Which action should be taken first?", "options": ["Disable DHCP", "Replace the keyboard", "Check that cooling fans work and vents are clear", "Change the monitor refresh rate"], "answer": 2, "explanation": "Blocked airflow or a failed cooling fan can cause overheating and protective shutdowns." },
-    { "id": "q060", "domain": "Hardware and Network Troubleshooting", "objective": "5.1", "prompt": "A PC repeatedly fails POST immediately after a memory upgrade. What should the technician try first?", "options": ["Reinstall the printer driver", "Change the DNS server", "Replace the power cord with a longer one", "Reseat the memory and check compatibility"], "answer": 3, "explanation": "A poorly seated or unsupported memory module can prevent POST; reseating and checking board compatibility are appropriate first steps." },
-    { "id": "q061", "domain": "Hardware and Network Troubleshooting", "objective": "5.2", "prompt": "A computer displays 'no boot device' after a technician replaced its SSD and copied the data. What should be checked first?", "options": ["UEFI boot order and drive detection", "Printer sharing", "Monitor color profile", "DHCP reservation"], "answer": 0, "explanation": "Confirm that firmware detects the drive and that the correct boot entry is selected." },
-    { "id": "q062", "domain": "Hardware and Network Troubleshooting", "objective": "5.2", "prompt": "A storage diagnostic reports increasing reallocated sectors on a hard drive. What should the technician recommend?", "options": ["Defragment the drive repeatedly", "Back up the data and replace the drive", "Update the monitor firmware", "Clear the browser cache"], "answer": 1, "explanation": "Increasing reallocated sectors can indicate a failing drive; protect the data and replace the device." },
-    { "id": "q063", "domain": "Hardware and Network Troubleshooting", "objective": "5.2", "prompt": "A RAID 5 array reports one failed disk, but its data remains accessible. What is the appropriate next step?", "options": ["Remove all remaining disks", "Convert the array to RAID 0", "Replace the failed disk with a compatible drive and allow rebuild", "Format every volume"], "answer": 2, "explanation": "RAID 5 can tolerate one failed drive; replace it and rebuild the array while monitoring its status." },
-    { "id": "q064", "domain": "Hardware and Network Troubleshooting", "objective": "5.3", "prompt": "A monitor image is stretched and text looks blurry after a driver update. Which setting should be checked first?", "options": ["Printer tray", "DHCP lease time", "Audio sample rate", "Native display resolution"], "answer": 3, "explanation": "Setting a display to its native resolution usually restores sharp text and the correct aspect ratio." },
-    { "id": "q065", "domain": "Hardware and Network Troubleshooting", "objective": "5.3", "prompt": "A desktop shows colored blocks and visual artifacts during 3D tasks, but the problem disappears when the workload stops. Which component is a likely cause?", "options": ["Graphics card overheating or failure", "Keyboard battery", "Paper pickup roller", "DHCP server"], "answer": 0, "explanation": "Artifacts under graphics load commonly point to an overheating or failing GPU or its memory." },
-    { "id": "q066", "domain": "Hardware and Network Troubleshooting", "objective": "5.3", "prompt": "A laptop screen appears black, but a faint desktop image is visible when viewed with a flashlight. What does this symptom suggest?", "options": ["Failed SSD", "Backlight or display power problem", "No DHCP lease", "Failed keyboard"], "answer": 1, "explanation": "A faint image means the panel is drawing an image but its backlight or backlight power may have failed." },
-    { "id": "q067", "domain": "Hardware and Network Troubleshooting", "objective": "5.4", "prompt": "A phone charges only when its cable is held at an angle. What should be inspected first?", "options": ["The SIM profile", "The screen brightness", "The cable and charging port for damage or debris", "The Wi-Fi password"], "answer": 2, "explanation": "An intermittent connection often comes from a damaged cable or debris or damage in the charging port." },
-    { "id": "q068", "domain": "Hardware and Network Troubleshooting", "objective": "5.4", "prompt": "A phone battery is swollen and pushing the screen away from the frame. What should the technician do?", "options": ["Puncture it to release pressure", "Keep charging it until full", "Clamp the screen back down", "Power the device off and arrange safe battery service"], "answer": 3, "explanation": "A swollen battery is a safety hazard; stop using or charging the device and arrange safe replacement." },
-    { "id": "q069", "domain": "Hardware and Network Troubleshooting", "objective": "5.4", "prompt": "A tablet registers taps several centimeters away from where the user touches the screen. Which troubleshooting step is most appropriate first?", "options": ["Run the touch calibration utility", "Replace the Wi-Fi router", "Change the DNS record", "Clear the printer queue"], "answer": 0, "explanation": "Touch calibration can correct cursor drift or inaccurate touch registration when the digitizer is otherwise functional." },
-    { "id": "q070", "domain": "Hardware and Network Troubleshooting", "objective": "5.5", "prompt": "A laptop loses Wi-Fi in a conference room but works reliably near the access point. What should be investigated first?", "options": ["The SSD partition table", "Signal coverage and interference in the room", "The printer fuser", "The laptop clock battery"], "answer": 1, "explanation": "Distance, obstacles, and radio interference can weaken wireless coverage in a specific area." },
-    { "id": "q071", "domain": "Hardware and Network Troubleshooting", "objective": "5.5", "prompt": "Several newly connected PCs receive 169.254.x.x addresses and cannot reach shared resources. What should the network technician check?", "options": ["The print server toner level", "Monitor refresh settings", "DHCP service and the client network path", "The PCs' Bluetooth pairing"], "answer": 2, "explanation": "APIPA addresses indicate that clients are not receiving DHCP leases, so check DHCP availability and connectivity." },
-    { "id": "q072", "domain": "Hardware and Network Troubleshooting", "objective": "5.5", "prompt": "Users report slow wireless transfers in a crowded apartment building. Which tool can help identify congested Wi-Fi channels?", "options": ["Loopback plug", "Cable crimper", "Toner probe", "Wi-Fi analyzer"], "answer": 3, "explanation": "A Wi-Fi analyzer shows nearby networks and helps identify channel interference." },
-    { "id": "q073", "domain": "Hardware and Network Troubleshooting", "objective": "5.5", "prompt": "Users can reach a file server by IP address but not by its host name. Which service should be investigated?", "options": ["DNS", "NTP", "PoE", "SNMP traps"], "answer": 0, "explanation": "If IP connectivity works but name-based access fails, DNS resolution is a likely issue." },
-    { "id": "q074", "domain": "Hardware and Network Troubleshooting", "objective": "5.5", "prompt": "Voice calls break up with noticeable jitter whenever large file transfers begin. What network change could help voice traffic?", "options": ["Disable the default gateway", "Apply QoS prioritization to voice traffic", "Change the PCs' screen resolution", "Replace the keyboard switches"], "answer": 1, "explanation": "Quality of service (QoS) can prioritize latency-sensitive voice traffic when the link is congested." },
-    { "id": "q075", "domain": "Hardware and Network Troubleshooting", "objective": "5.5", "prompt": "A switch port repeatedly goes up and down, and replacing the switch does not help. What should be checked next?", "options": ["The cloud billing plan", "The laptop wallpaper", "The patch cable and its terminations", "The user's email signature"], "answer": 2, "explanation": "A damaged or poorly terminated Ethernet cable can cause intermittent link flapping." },
-    { "id": "q076", "domain": "Hardware and Network Troubleshooting", "objective": "5.5", "prompt": "All devices on a small office network lose internet access several times a day, while local file sharing continues to work. What should be examined first?", "options": ["The workstation RAM timing", "The printer's duplex setting", "The file server font package", "The router's WAN link and provider connection"], "answer": 3, "explanation": "If LAN traffic continues but internet access drops for all devices, inspect the router's WAN connection and ISP service." },
-    { "id": "q077", "domain": "Hardware and Network Troubleshooting", "objective": "5.6", "prompt": "A laser printer produces a repeating vertical streak on every page. Which consumable or component should be inspected?", "options": ["The drum or toner cartridge", "The Wi-Fi antenna", "The monitor inverter", "The laptop SODIMM"], "answer": 0, "explanation": "A damaged or contaminated drum or toner cartridge can produce repeated streaks down printed pages." },
-    { "id": "q078", "domain": "Hardware and Network Troubleshooting", "objective": "5.6", "prompt": "An inkjet printer's output is consistently faded even though the correct paper is loaded. What should be checked first?", "options": ["The laser fuser temperature", "Ink levels and printhead condition", "The network gateway", "The impact printer ribbon"], "answer": 1, "explanation": "Low ink or clogged printhead nozzles commonly cause faded inkjet output." },
-    { "id": "q079", "domain": "Hardware and Network Troubleshooting", "objective": "5.6", "prompt": "A print queue contains one stalled job, and every later job remains pending. What should the technician do?", "options": ["Replace the monitor cable", "Disable the DHCP server", "Clear the stuck job and restart the print spooler if needed", "Reformat the printer's paper tray"], "answer": 2, "explanation": "A stalled job can block the queue; remove it and restart the spooler if the queue does not recover." },
-    { "id": "q080", "domain": "Hardware and Network Troubleshooting", "objective": "5.6", "prompt": "A printer repeatedly jams because paper enters the feed path at an angle. Which maintenance item is most likely needed?", "options": ["A new graphics card", "A DNS update", "A larger monitor", "Clean or replace the paper pickup rollers"], "answer": 3, "explanation": "Worn or dirty pickup rollers can pull paper unevenly and cause repeated jams." }
+    {
+      "id": "q001",
+      "domain": "Mobile Devices",
+      "objective": "1.1",
+      "prompt": "A laptop case is bulging and the touchpad has lifted. What should the technician do first?",
+      "options": [
+        "Power it down and arrange safe battery replacement",
+        "Press the case flat and continue using it",
+        "Run a battery calibration utility",
+        "Connect a higher-wattage charger"
+      ],
+      "answer": 0,
+      "explanation": "A swollen lithium-ion battery can ignite or rupture. Stop using the laptop and replace the battery safely."
+    },
+    {
+      "id": "q002",
+      "domain": "Mobile Devices",
+      "objective": "1.1",
+      "prompt": "Which memory form factor is designed for most modern laptops?",
+      "options": ["DIMM", "SODIMM", "PCIe", "MicroSD"],
+      "answer": 1,
+      "explanation": "SODIMMs are shorter memory modules designed for laptops and other compact systems."
+    },
+    {
+      "id": "q003",
+      "domain": "Mobile Devices",
+      "objective": "1.1",
+      "prompt": "A laptop gets very weak Wi-Fi reception after its display assembly was replaced. Which component should be checked first?",
+      "options": [
+        "The webcam cable",
+        "The touchpad ribbon",
+        "The wireless antenna leads near the display hinges",
+        "The SSD connector"
+      ],
+      "answer": 2,
+      "explanation": "Laptop Wi-Fi antennas commonly route through the display assembly and connect near the hinges."
+    },
+    {
+      "id": "q004",
+      "domain": "Mobile Devices",
+      "objective": "1.2",
+      "prompt": "A user wants one cable to connect a compatible laptop to two monitors, Ethernet, and USB peripherals. Which accessory is the best fit?",
+      "options": [
+        "Stylus",
+        "Port replicator without video outputs",
+        "Bluetooth adapter",
+        "USB-C docking station"
+      ],
+      "answer": 3,
+      "explanation": "A docking station can provide several display, network, and peripheral connections through one supported laptop port."
+    },
+    {
+      "id": "q005",
+      "domain": "Mobile Devices",
+      "objective": "1.2",
+      "prompt": "Which wireless technology is intended for a very short-range tap between a phone and a payment terminal?",
+      "options": ["NFC", "Wi-Fi 6", "Bluetooth", "5G"],
+      "answer": 0,
+      "explanation": "Near-field communication (NFC) works over a very short distance and is commonly used for tap-to-pay."
+    },
+    {
+      "id": "q006",
+      "domain": "Mobile Devices",
+      "objective": "1.2",
+      "prompt": "A headset appears in a phone's Bluetooth list but will not connect. What should the user do next?",
+      "options": [
+        "Enable airplane mode",
+        "Put the headset in pairing mode and complete the pairing prompt",
+        "Reset the phone's cellular network settings",
+        "Connect the headset to the phone's hotspot"
+      ],
+      "answer": 1,
+      "explanation": "A Bluetooth device must be discoverable or in pairing mode before the phone can establish a new pairing."
+    },
+    {
+      "id": "q007",
+      "domain": "Mobile Devices",
+      "objective": "1.3",
+      "prompt": "A field technician needs to give a tablet internet access where no Wi-Fi is available. The phone has cellular service. What should be enabled?",
+      "options": [
+        "NFC sharing",
+        "A VPN tunnel only",
+        "A mobile hotspot",
+        "Location services"
+      ],
+      "answer": 2,
+      "explanation": "A mobile hotspot shares the phone's cellular data connection with nearby devices."
+    },
+    {
+      "id": "q008",
+      "domain": "Mobile Devices",
+      "objective": "1.3",
+      "prompt": "What does an eSIM allow a user to do?",
+      "options": [
+        "Replace a damaged Wi-Fi antenna",
+        "Increase a phone's storage",
+        "Pair Bluetooth accessories automatically",
+        "Activate a cellular plan using a downloaded carrier profile"
+      ],
+      "answer": 3,
+      "explanation": "An eSIM stores a digital carrier profile, so a physical SIM card does not need to be inserted."
+    },
+    {
+      "id": "q009",
+      "domain": "Mobile Devices",
+      "objective": "1.3",
+      "prompt": "A company needs to enforce a screen-lock policy and install work apps on employee phones. Which tool is designed for this?",
+      "options": [
+        "Mobile device management",
+        "A print server",
+        "A Wi-Fi analyzer",
+        "A port replicator"
+      ],
+      "answer": 0,
+      "explanation": "Mobile device management (MDM) applies configuration and security policies to managed devices."
+    },
+    {
+      "id": "q010",
+      "domain": "Mobile Devices",
+      "objective": "1.3",
+      "prompt": "A user wants photos and calendars to sync only over Wi-Fi because the cellular data allowance is limited. Which setting should be reviewed?",
+      "options": [
+        "Bluetooth visibility",
+        "Sync and mobile-data usage settings",
+        "Screen rotation lock",
+        "NFC permissions"
+      ],
+      "answer": 1,
+      "explanation": "Sync settings can restrict cloud and application data transfers to Wi-Fi and help avoid cellular overages."
+    },
+    {
+      "id": "q011",
+      "domain": "Networking",
+      "objective": "2.1",
+      "prompt": "A user must open a secure website. Which destination port is normally used for HTTPS?",
+      "options": ["25", "53", "443", "3389"],
+      "answer": 2,
+      "explanation": "HTTPS normally uses TCP port 443 for encrypted web traffic."
+    },
+    {
+      "id": "q012",
+      "domain": "Networking",
+      "objective": "2.1",
+      "prompt": "Which service translates a hostname such as helpdesk.example into an IP address?",
+      "options": [
+        "DNS on port 53",
+        "SSH on port 22",
+        "SMTP on port 25",
+        "DHCP on ports 67 and 68"
+      ],
+      "answer": 0,
+      "explanation": "DNS resolves hostnames to IP addresses and commonly uses port 53."
+    },
+    {
+      "id": "q013",
+      "domain": "Networking",
+      "objective": "2.1",
+      "prompt": "A newly connected workstation needs an IP address and related network settings automatically. Which protocol provides them?",
+      "options": ["IMAP", "DHCP", "SNMP", "FTP"],
+      "answer": 1,
+      "explanation": "DHCP leases IP configuration such as an address, subnet mask, gateway, and DNS servers to clients."
+    },
+    {
+      "id": "q014",
+      "domain": "Networking",
+      "objective": "2.1",
+      "prompt": "Which protocol and port are commonly used for encrypted command-line administration of a server?",
+      "options": ["Telnet, 23", "HTTP, 80", "FTP, 21", "SSH, 22"],
+      "answer": 3,
+      "explanation": "SSH provides encrypted remote terminal access and commonly listens on TCP port 22."
+    },
+    {
+      "id": "q015",
+      "domain": "Networking",
+      "objective": "2.1",
+      "prompt": "Which email protocol keeps messages synchronized with a mail server across multiple devices?",
+      "options": ["POP3", "IMAP", "TFTP", "SNMP"],
+      "answer": 1,
+      "explanation": "IMAP keeps mail on the server and synchronizes folders and message state between clients."
+    },
+    {
+      "id": "q016",
+      "domain": "Networking",
+      "objective": "2.2",
+      "prompt": "A small office is replacing its router and wants the strongest modern Wi-Fi security supported by its devices. Which should it choose?",
+      "options": ["WEP", "Open authentication", "WPA3", "WPA with TKIP"],
+      "answer": 2,
+      "explanation": "WPA3 is the strongest option listed and improves protection over older Wi-Fi security protocols."
+    },
+    {
+      "id": "q017",
+      "domain": "Networking",
+      "objective": "2.2",
+      "prompt": "A user needs higher Wi-Fi throughput nearby and has a clear line of sight to the access point. Which band is often a good choice?",
+      "options": ["5 GHz", "AM radio", "Infrared", "NFC"],
+      "answer": 0,
+      "explanation": "The 5 GHz band commonly offers more throughput and channels at short range, though it penetrates obstacles less effectively than 2.4 GHz."
+    },
+    {
+      "id": "q018",
+      "domain": "Networking",
+      "objective": "2.3",
+      "prompt": "Several computers show incorrect timestamps, which causes certificate warnings. Which network service should be checked?",
+      "options": ["DHCP", "File sharing", "Print services", "NTP"],
+      "answer": 3,
+      "explanation": "Network Time Protocol (NTP) synchronizes system clocks with a trusted time source."
+    },
+    {
+      "id": "q019",
+      "domain": "Networking",
+      "objective": "2.4",
+      "prompt": "A printer should always receive the same IP address from DHCP, but the technician wants to manage it centrally. What should be configured?",
+      "options": [
+        "A DHCP exclusion only",
+        "A DHCP reservation",
+        "An MX record",
+        "An APIPA address"
+      ],
+      "answer": 1,
+      "explanation": "A DHCP reservation consistently leases the same address to a device based on its network identifier."
+    },
+    {
+      "id": "q020",
+      "domain": "Networking",
+      "objective": "2.4",
+      "prompt": "An administrator wants portal.example.net to point to the existing web host name shop.example.net. Which DNS record is appropriate?",
+      "options": ["MX", "TXT", "CNAME", "PTR"],
+      "answer": 2,
+      "explanation": "A CNAME record creates an alias that points one hostname to another canonical hostname."
+    },
+    {
+      "id": "q021",
+      "domain": "Networking",
+      "objective": "2.4",
+      "prompt": "Which DNS record type commonly carries an SPF policy used to help identify authorized mail senders?",
+      "options": ["TXT", "A", "AAAA", "CNAME"],
+      "answer": 0,
+      "explanation": "SPF policy information is published in a DNS TXT record for the sending domain."
+    },
+    {
+      "id": "q022",
+      "domain": "Networking",
+      "objective": "2.4",
+      "prompt": "A switch administrator wants to separate guest Wi-Fi traffic from internal office traffic while using the same physical switch. What should be configured?",
+      "options": ["A VPN client", "A DHCP lease", "A VLAN", "An MX record"],
+      "answer": 2,
+      "explanation": "VLANs logically separate broadcast domains on shared switching infrastructure."
+    },
+    {
+      "id": "q023",
+      "domain": "Networking",
+      "objective": "2.5",
+      "prompt": "Which device forwards traffic between separate IP networks, such as a home LAN and the internet?",
+      "options": [
+        "Patch panel",
+        "Router",
+        "Unmanaged switch",
+        "Punchdown block"
+      ],
+      "answer": 1,
+      "explanation": "A router connects different IP networks and forwards traffic between them."
+    },
+    {
+      "id": "q024",
+      "domain": "Networking",
+      "objective": "2.5",
+      "prompt": "An access point must be installed in a ceiling where there is no nearby power outlet. Which feature can supply power over its Ethernet cable?",
+      "options": ["NFC", "DSL", "VLAN tagging", "PoE"],
+      "answer": 3,
+      "explanation": "Power over Ethernet (PoE) can carry both network data and electrical power over a supported Ethernet connection."
+    },
+    {
+      "id": "q025",
+      "domain": "Networking",
+      "objective": "2.5",
+      "prompt": "A fiber internet provider installs a device that converts the optical service line into an Ethernet handoff for a customer router. What is this device?",
+      "options": ["ONT", "Patch panel", "DSL modem", "Repeater hub"],
+      "answer": 0,
+      "explanation": "An optical network terminal (ONT) terminates the provider's fiber connection and presents a usable network handoff."
+    },
+    {
+      "id": "q026",
+      "domain": "Networking",
+      "objective": "2.6",
+      "prompt": "A Windows laptop shows an address beginning with 169.254 after joining the office network. What does this usually indicate?",
+      "options": [
+        "It has a public IPv4 address",
+        "It received an IPv6 router advertisement",
+        "It could not contact DHCP and assigned itself an APIPA address",
+        "It is using the router's gateway address"
+      ],
+      "answer": 2,
+      "explanation": "A 169.254.x.x APIPA address is self-assigned when a device cannot obtain an IPv4 lease from DHCP."
+    },
+    {
+      "id": "q027",
+      "domain": "Networking",
+      "objective": "2.6",
+      "prompt": "A workstation can communicate with devices on its subnet but cannot reach public IP addresses. Which setting should be checked first?",
+      "options": [
+        "The SSID name",
+        "The default gateway",
+        "The DNS MX record",
+        "The host name"
+      ],
+      "answer": 1,
+      "explanation": "The default gateway forwards traffic from the local network to other networks."
+    },
+    {
+      "id": "q028",
+      "domain": "Networking",
+      "objective": "2.8",
+      "prompt": "A cable run is not labeled, and a technician needs to identify which patch-panel port it reaches. Which tool is most useful?",
+      "options": ["Loopback plug", "Crimper", "Wi-Fi analyzer", "Toner probe"],
+      "answer": 3,
+      "explanation": "A toner probe follows a tone on a cable and helps identify where the cable terminates."
+    },
+    {
+      "id": "q029",
+      "domain": "Hardware",
+      "objective": "3.1",
+      "prompt": "Which display technology uses pixels that emit their own light, so a separate backlight is not required?",
+      "options": ["OLED", "TN LCD", "VA LCD", "CCFL LCD"],
+      "answer": 0,
+      "explanation": "OLED pixels emit their own light, unlike LCD panels that require a backlight."
+    },
+    {
+      "id": "q030",
+      "domain": "Hardware",
+      "objective": "3.1",
+      "prompt": "A user says fast motion looks blurry on a monitor. Which display attribute should be considered when choosing a replacement?",
+      "options": [
+        "Pixel density",
+        "Refresh rate",
+        "Color depth only",
+        "Screen coating"
+      ],
+      "answer": 1,
+      "explanation": "A higher refresh rate updates the image more often and can make fast motion appear smoother."
+    },
+    {
+      "id": "q031",
+      "domain": "Hardware",
+      "objective": "3.2",
+      "prompt": "Which cable can carry a digital video signal and audio to a television through one connection?",
+      "options": ["VGA", "PS/2", "HDMI", "RJ-11"],
+      "answer": 2,
+      "explanation": "HDMI carries digital audio and video over a single cable."
+    },
+    {
+      "id": "q032",
+      "domain": "Hardware",
+      "objective": "3.2",
+      "prompt": "A technician is connecting a short multimode fiber jumper to an SFP transceiver that has a small push-pull duplex port. Which connector is commonly used?",
+      "options": ["RJ-45", "BNC", "DB-9", "LC"],
+      "answer": 3,
+      "explanation": "LC is a compact fiber connector commonly used with SFP transceivers and duplex fiber links."
+    },
+    {
+      "id": "q033",
+      "domain": "Hardware",
+      "objective": "3.3",
+      "prompt": "Which module should be ordered to add memory to a compact laptop with replaceable RAM?",
+      "options": ["SODIMM", "DIMM", "PCIe x16", "M.2 2280"],
+      "answer": 0,
+      "explanation": "Laptop memory slots typically use the smaller SODIMM form factor."
+    },
+    {
+      "id": "q034",
+      "domain": "Hardware",
+      "objective": "3.3",
+      "prompt": "A server must detect and correct certain memory errors. Which type of RAM should be installed?",
+      "options": [
+        "Unbuffered non-ECC only",
+        "ECC RAM",
+        "VRAM",
+        "SODIMM with no parity"
+      ],
+      "answer": 1,
+      "explanation": "Error-correcting code (ECC) RAM can detect and correct certain memory errors."
+    },
+    {
+      "id": "q035",
+      "domain": "Hardware",
+      "objective": "3.4",
+      "prompt": "A technician wants to install a fast NVMe solid-state drive into a motherboard's M.2 socket. Which interface does that drive commonly use?",
+      "options": ["IDE", "SCSI only", "PCIe", "VGA"],
+      "answer": 2,
+      "explanation": "NVMe drives communicate over PCIe, often through an M.2 connector."
+    },
+    {
+      "id": "q036",
+      "domain": "Hardware",
+      "objective": "3.4",
+      "prompt": "A workstation uses two drives in a mirror so that one drive can fail without losing the mirrored data. Which RAID level is this?",
+      "options": ["RAID 0", "RAID 5", "RAID 10", "RAID 1"],
+      "answer": 3,
+      "explanation": "RAID 1 mirrors data between drives and can tolerate one drive failure in a two-drive mirror."
+    },
+    {
+      "id": "q037",
+      "domain": "Hardware",
+      "objective": "3.4",
+      "prompt": "A small server needs striping with distributed parity and must continue operating after one drive fails. Which RAID level requires at least three drives?",
+      "options": ["RAID 5", "RAID 0", "RAID 1", "RAID 6"],
+      "answer": 0,
+      "explanation": "RAID 5 stripes data and distributes parity across at least three drives, tolerating one drive failure."
+    },
+    {
+      "id": "q038",
+      "domain": "Hardware",
+      "objective": "3.5",
+      "prompt": "What is the primary purpose of a motherboard chipset?",
+      "options": [
+        "Store user files",
+        "Coordinate communication between the CPU and connected components",
+        "Convert AC power to DC",
+        "Render 3D graphics"
+      ],
+      "answer": 1,
+      "explanation": "The chipset helps manage data communication between the processor and system devices."
+    },
+    {
+      "id": "q039",
+      "domain": "Hardware",
+      "objective": "3.5",
+      "prompt": "A replacement processor does not physically fit the motherboard. Which compatibility detail should be checked first?",
+      "options": [
+        "Monitor aspect ratio",
+        "Printer language",
+        "CPU socket type",
+        "Wireless band"
+      ],
+      "answer": 2,
+      "explanation": "The processor must match the motherboard's socket and supported platform."
+    },
+    {
+      "id": "q040",
+      "domain": "Hardware",
+      "objective": "3.5",
+      "prompt": "Which motherboard expansion slot is most commonly used for a discrete graphics card?",
+      "options": ["PCIe x1", "DIMM", "SATA", "PCIe x16"],
+      "answer": 3,
+      "explanation": "A graphics card typically uses a PCI Express x16 slot for its high-bandwidth connection."
+    },
+    {
+      "id": "q041",
+      "domain": "Hardware",
+      "objective": "3.6",
+      "prompt": "A system powers off when a high-performance graphics card starts a demanding task. Which power-supply output is especially important to inspect?",
+      "options": [
+        "12 V capacity",
+        "3.3 V standby only",
+        "USB 5 V from the front panel",
+        "Coin-cell voltage"
+      ],
+      "answer": 0,
+      "explanation": "The CPU and graphics card draw substantial power from the PSU's 12 V output, so its capacity and connectors matter."
+    },
+    {
+      "id": "q042",
+      "domain": "Hardware",
+      "objective": "3.6",
+      "prompt": "Which power-supply connector provides the main power connection to a modern ATX motherboard?",
+      "options": ["SATA data", "20+4-pin ATX", "RJ-45", "PCIe x1"],
+      "answer": 1,
+      "explanation": "The 20+4-pin ATX connector supplies the main power to a compatible motherboard."
+    },
+    {
+      "id": "q043",
+      "domain": "Hardware",
+      "objective": "3.6",
+      "prompt": "What is a practical benefit of a modular power supply?",
+      "options": [
+        "It converts the PC into a server",
+        "It increases the CPU clock automatically",
+        "Unused power cables can be left disconnected",
+        "It provides battery backup"
+      ],
+      "answer": 2,
+      "explanation": "A modular PSU lets a builder attach only the cables the system needs, reducing cable clutter."
+    },
+    {
+      "id": "q044",
+      "domain": "Hardware",
+      "objective": "3.7",
+      "prompt": "A laser printer produces pages with toner that smears until the user touches it. Which component is most likely failing?",
+      "options": ["Paper tray", "ADF roller", "Ink cartridge", "Fuser"],
+      "answer": 3,
+      "explanation": "The fuser uses heat and pressure to bond toner to the paper."
+    },
+    {
+      "id": "q045",
+      "domain": "Hardware",
+      "objective": "3.8",
+      "prompt": "An inkjet printer has gaps in text and one color is missing after the cartridge was replaced. What maintenance should be attempted first?",
+      "options": [
+        "Run printhead cleaning and alignment",
+        "Replace the fuser",
+        "Change the drum unit",
+        "Replace the transfer belt"
+      ],
+      "answer": 0,
+      "explanation": "Cleaning and aligning the inkjet printhead can resolve clogged nozzles and uneven output."
+    },
+    {
+      "id": "q046",
+      "domain": "Hardware",
+      "objective": "3.8",
+      "prompt": "Which paper is required by a direct thermal printer?",
+      "options": [
+        "Multipart carbon paper",
+        "Heat-sensitive thermal paper",
+        "Laser transparency film",
+        "Standard coated photo paper"
+      ],
+      "answer": 1,
+      "explanation": "Direct thermal printers create images by heating special heat-sensitive paper."
+    },
+    {
+      "id": "q047",
+      "domain": "Hardware",
+      "objective": "3.7",
+      "prompt": "A user needs a print job to place text on both sides of each sheet automatically. Which setting should be enabled?",
+      "options": ["Landscape", "Collate", "Draft quality", "Duplex"],
+      "answer": 3,
+      "explanation": "Duplex printing prints on both sides of a page."
+    },
+    {
+      "id": "q048",
+      "domain": "Hardware",
+      "objective": "3.8",
+      "prompt": "Which printing technology forms characters by striking pins against an inked ribbon?",
+      "options": ["Laser", "Inkjet", "Impact", "Thermal"],
+      "answer": 2,
+      "explanation": "Impact printers use pins or similar mechanisms to strike an inked ribbon against paper."
+    },
+    {
+      "id": "q049",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1",
+      "prompt": "A company runs virtual machines directly on server hardware without a general-purpose desktop operating system underneath. Which hypervisor type is this?",
+      "options": ["Type 1", "Type 2", "Container image", "Hosted application"],
+      "answer": 0,
+      "explanation": "A Type 1 hypervisor runs directly on the host hardware, often called bare-metal virtualization."
+    },
+    {
+      "id": "q050",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1",
+      "prompt": "A developer runs a virtual machine application on a laptop's existing desktop operating system. Which hypervisor type is being used?",
+      "options": ["Type 1", "Type 2", "Bare-metal only", "SAN"],
+      "answer": 1,
+      "explanation": "A Type 2 hypervisor runs as an application on top of a host operating system."
+    },
+    {
+      "id": "q051",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1",
+      "prompt": "How do containers generally differ from full virtual machines?",
+      "options": [
+        "Each container requires its own physical server",
+        "Containers cannot run applications",
+        "Containers share the host operating-system kernel",
+        "Containers always use a type 2 hypervisor"
+      ],
+      "answer": 2,
+      "explanation": "Containers package applications and dependencies while sharing the host OS kernel."
+    },
+    {
+      "id": "q052",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1",
+      "prompt": "A company hosts employee desktops in its data center and streams each user's desktop to a thin client. What is this approach called?",
+      "options": ["SaaS", "NAS", "VLAN", "VDI"],
+      "answer": 3,
+      "explanation": "Virtual desktop infrastructure (VDI) hosts desktop environments centrally and delivers them to user devices."
+    },
+    {
+      "id": "q053",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2",
+      "prompt": "A startup rents virtual machines, storage, and networking from a cloud provider but manages its own operating systems and applications. Which service model is this?",
+      "options": ["IaaS", "SaaS", "PaaS", "Community cloud"],
+      "answer": 0,
+      "explanation": "Infrastructure as a service (IaaS) provides virtualized compute, storage, and networking resources."
+    },
+    {
+      "id": "q054",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2",
+      "prompt": "A team uses a web-based customer relationship management application managed by its provider. Which cloud model is this?",
+      "options": ["IaaS", "SaaS", "PaaS", "Private cloud"],
+      "answer": 1,
+      "explanation": "Software as a service (SaaS) delivers a ready-to-use application over a network."
+    },
+    {
+      "id": "q055",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2",
+      "prompt": "A developer wants a managed cloud environment for building and deploying applications without maintaining the underlying servers. Which service model fits best?",
+      "options": ["IaaS", "SaaS", "PaaS", "Local storage"],
+      "answer": 2,
+      "explanation": "Platform as a service (PaaS) provides a managed development and deployment platform."
+    },
+    {
+      "id": "q056",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2",
+      "prompt": "An online store automatically adds compute capacity during a sales event and removes it afterward. Which cloud characteristic does this describe?",
+      "options": [
+        "Multitenancy",
+        "Metered billing only",
+        "Dedicated hardware",
+        "Elasticity"
+      ],
+      "answer": 3,
+      "explanation": "Elasticity lets cloud resources scale up or down as demand changes."
+    },
+    {
+      "id": "q057",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2",
+      "prompt": "A company is reviewing cloud charges for data sent from its cloud environment to the public internet. Which term describes this direction of traffic?",
+      "options": ["Egress", "Ingress", "Latency", "Multitenancy"],
+      "answer": 0,
+      "explanation": "Egress is data leaving a cloud environment; providers may meter or charge for it."
+    },
+    {
+      "id": "q058",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.1",
+      "prompt": "A desktop shows no lights or fans when its power button is pressed. What is the best first check?",
+      "options": [
+        "Replace the CPU",
+        "Verify the outlet, power cable, and PSU switch",
+        "Reinstall the operating system",
+        "Replace the display cable"
+      ],
+      "answer": 1,
+      "explanation": "Confirming the external power path is a safe and quick first step before replacing internal components."
+    },
+    {
+      "id": "q059",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.1",
+      "prompt": "A workstation shuts down during video rendering and feels unusually hot. Which action should be taken first?",
+      "options": [
+        "Disable DHCP",
+        "Replace the keyboard",
+        "Check that cooling fans work and vents are clear",
+        "Change the monitor refresh rate"
+      ],
+      "answer": 2,
+      "explanation": "Blocked airflow or a failed cooling fan can cause overheating and protective shutdowns."
+    },
+    {
+      "id": "q060",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.1",
+      "prompt": "A PC repeatedly fails POST immediately after a memory upgrade. What should the technician try first?",
+      "options": [
+        "Reinstall the printer driver",
+        "Change the DNS server",
+        "Replace the power cord with a longer one",
+        "Reseat the memory and check compatibility"
+      ],
+      "answer": 3,
+      "explanation": "A poorly seated or unsupported memory module can prevent POST; reseating and checking board compatibility are appropriate first steps."
+    },
+    {
+      "id": "q061",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.2",
+      "prompt": "A computer displays 'no boot device' after a technician replaced its SSD and copied the data. What should be checked first?",
+      "options": [
+        "UEFI boot order and drive detection",
+        "Printer sharing",
+        "Monitor color profile",
+        "DHCP reservation"
+      ],
+      "answer": 0,
+      "explanation": "Confirm that firmware detects the drive and that the correct boot entry is selected."
+    },
+    {
+      "id": "q062",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.2",
+      "prompt": "A storage diagnostic reports increasing reallocated sectors on a hard drive. What should the technician recommend?",
+      "options": [
+        "Defragment the drive repeatedly",
+        "Back up the data and replace the drive",
+        "Update the monitor firmware",
+        "Clear the browser cache"
+      ],
+      "answer": 1,
+      "explanation": "Increasing reallocated sectors can indicate a failing drive; protect the data and replace the device."
+    },
+    {
+      "id": "q063",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.2",
+      "prompt": "A RAID 5 array reports one failed disk, but its data remains accessible. What is the appropriate next step?",
+      "options": [
+        "Remove all remaining disks",
+        "Convert the array to RAID 0",
+        "Replace the failed disk with a compatible drive and allow rebuild",
+        "Format every volume"
+      ],
+      "answer": 2,
+      "explanation": "RAID 5 can tolerate one failed drive; replace it and rebuild the array while monitoring its status."
+    },
+    {
+      "id": "q064",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.3",
+      "prompt": "A monitor image is stretched and text looks blurry after a driver update. Which setting should be checked first?",
+      "options": [
+        "Printer tray",
+        "DHCP lease time",
+        "Audio sample rate",
+        "Native display resolution"
+      ],
+      "answer": 3,
+      "explanation": "Setting a display to its native resolution usually restores sharp text and the correct aspect ratio."
+    },
+    {
+      "id": "q065",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.3",
+      "prompt": "A desktop shows colored blocks and visual artifacts during 3D tasks, but the problem disappears when the workload stops. Which component is a likely cause?",
+      "options": [
+        "Graphics card overheating or failure",
+        "Keyboard battery",
+        "Paper pickup roller",
+        "DHCP server"
+      ],
+      "answer": 0,
+      "explanation": "Artifacts under graphics load commonly point to an overheating or failing GPU or its memory."
+    },
+    {
+      "id": "q066",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.3",
+      "prompt": "A laptop screen appears black, but a faint desktop image is visible when viewed with a flashlight. What does this symptom suggest?",
+      "options": [
+        "Failed SSD",
+        "Backlight or display power problem",
+        "No DHCP lease",
+        "Failed keyboard"
+      ],
+      "answer": 1,
+      "explanation": "A faint image means the panel is drawing an image but its backlight or backlight power may have failed."
+    },
+    {
+      "id": "q067",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.4",
+      "prompt": "A phone charges only when its cable is held at an angle. What should be inspected first?",
+      "options": [
+        "The SIM profile",
+        "The screen brightness",
+        "The cable and charging port for damage or debris",
+        "The Wi-Fi password"
+      ],
+      "answer": 2,
+      "explanation": "An intermittent connection often comes from a damaged cable or debris or damage in the charging port."
+    },
+    {
+      "id": "q068",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.4",
+      "prompt": "A phone battery is swollen and pushing the screen away from the frame. What should the technician do?",
+      "options": [
+        "Puncture it to release pressure",
+        "Keep charging it until full",
+        "Clamp the screen back down",
+        "Power the device off and arrange safe battery service"
+      ],
+      "answer": 3,
+      "explanation": "A swollen battery is a safety hazard; stop using or charging the device and arrange safe replacement."
+    },
+    {
+      "id": "q069",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.4",
+      "prompt": "A tablet registers taps several centimeters away from where the user touches the screen. Which troubleshooting step is most appropriate first?",
+      "options": [
+        "Run the touch calibration utility",
+        "Replace the Wi-Fi router",
+        "Change the DNS record",
+        "Clear the printer queue"
+      ],
+      "answer": 0,
+      "explanation": "Touch calibration can correct cursor drift or inaccurate touch registration when the digitizer is otherwise functional."
+    },
+    {
+      "id": "q070",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.5",
+      "prompt": "A laptop loses Wi-Fi in a conference room but works reliably near the access point. What should be investigated first?",
+      "options": [
+        "The SSD partition table",
+        "Signal coverage and interference in the room",
+        "The printer fuser",
+        "The laptop clock battery"
+      ],
+      "answer": 1,
+      "explanation": "Distance, obstacles, and radio interference can weaken wireless coverage in a specific area."
+    },
+    {
+      "id": "q071",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.5",
+      "prompt": "Several newly connected PCs receive 169.254.x.x addresses and cannot reach shared resources. What should the network technician check?",
+      "options": [
+        "The print server toner level",
+        "Monitor refresh settings",
+        "DHCP service and the client network path",
+        "The PCs' Bluetooth pairing"
+      ],
+      "answer": 2,
+      "explanation": "APIPA addresses indicate that clients are not receiving DHCP leases, so check DHCP availability and connectivity."
+    },
+    {
+      "id": "q072",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.5",
+      "prompt": "Users report slow wireless transfers in a crowded apartment building. Which tool can help identify congested Wi-Fi channels?",
+      "options": [
+        "Loopback plug",
+        "Cable crimper",
+        "Toner probe",
+        "Wi-Fi analyzer"
+      ],
+      "answer": 3,
+      "explanation": "A Wi-Fi analyzer shows nearby networks and helps identify channel interference."
+    },
+    {
+      "id": "q073",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.5",
+      "prompt": "Users can reach a file server by IP address but not by its host name. Which service should be investigated?",
+      "options": ["DNS", "NTP", "PoE", "SNMP traps"],
+      "answer": 0,
+      "explanation": "If IP connectivity works but name-based access fails, DNS resolution is a likely issue."
+    },
+    {
+      "id": "q074",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.5",
+      "prompt": "Voice calls break up with noticeable jitter whenever large file transfers begin. What network change could help voice traffic?",
+      "options": [
+        "Disable the default gateway",
+        "Apply QoS prioritization to voice traffic",
+        "Change the PCs' screen resolution",
+        "Replace the keyboard switches"
+      ],
+      "answer": 1,
+      "explanation": "Quality of service (QoS) can prioritize latency-sensitive voice traffic when the link is congested."
+    },
+    {
+      "id": "q075",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.5",
+      "prompt": "A switch port repeatedly goes up and down, and replacing the switch does not help. What should be checked next?",
+      "options": [
+        "The cloud billing plan",
+        "The laptop wallpaper",
+        "The patch cable and its terminations",
+        "The user's email signature"
+      ],
+      "answer": 2,
+      "explanation": "A damaged or poorly terminated Ethernet cable can cause intermittent link flapping."
+    },
+    {
+      "id": "q076",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.5",
+      "prompt": "All devices on a small office network lose internet access several times a day, while local file sharing continues to work. What should be examined first?",
+      "options": [
+        "The workstation RAM timing",
+        "The printer's duplex setting",
+        "The file server font package",
+        "The router's WAN link and provider connection"
+      ],
+      "answer": 3,
+      "explanation": "If LAN traffic continues but internet access drops for all devices, inspect the router's WAN connection and ISP service."
+    },
+    {
+      "id": "q077",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.6",
+      "prompt": "A laser printer produces a repeating vertical streak on every page. Which consumable or component should be inspected?",
+      "options": [
+        "The drum or toner cartridge",
+        "The Wi-Fi antenna",
+        "The monitor inverter",
+        "The laptop SODIMM"
+      ],
+      "answer": 0,
+      "explanation": "A damaged or contaminated drum or toner cartridge can produce repeated streaks down printed pages."
+    },
+    {
+      "id": "q078",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.6",
+      "prompt": "An inkjet printer's output is consistently faded even though the correct paper is loaded. What should be checked first?",
+      "options": [
+        "The laser fuser temperature",
+        "Ink levels and printhead condition",
+        "The network gateway",
+        "The impact printer ribbon"
+      ],
+      "answer": 1,
+      "explanation": "Low ink or clogged printhead nozzles commonly cause faded inkjet output."
+    },
+    {
+      "id": "q079",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.6",
+      "prompt": "A print queue contains one stalled job, and every later job remains pending. What should the technician do?",
+      "options": [
+        "Replace the monitor cable",
+        "Disable the DHCP server",
+        "Clear the stuck job and restart the print spooler if needed",
+        "Reformat the printer's paper tray"
+      ],
+      "answer": 2,
+      "explanation": "A stalled job can block the queue; remove it and restart the spooler if the queue does not recover."
+    },
+    {
+      "id": "q080",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.6",
+      "prompt": "A printer repeatedly jams because paper enters the feed path at an angle. Which maintenance item is most likely needed?",
+      "options": [
+        "A new graphics card",
+        "A DNS update",
+        "A larger monitor",
+        "Clean or replace the paper pickup rollers"
+      ],
+      "answer": 3,
+      "explanation": "Worn or dirty pickup rollers can pull paper unevenly and cause repeated jams."
+    }
   ]
 }

@@ -51,7 +51,9 @@
   border-radius: 11px;
   background: #fffefa;
   color: inherit;
-  transition: border-color 150ms ease, box-shadow 150ms ease;
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease;
 }
 
 .examCard:hover,
@@ -133,7 +135,9 @@
   border-radius: 11px;
   background: #fffefa;
   color: inherit;
-  transition: border-color 150ms ease, box-shadow 150ms ease;
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease;
 }
 
 .modeSelected {
@@ -199,7 +203,9 @@
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
-  transition: background 150ms ease, transform 150ms ease;
+  transition:
+    background 150ms ease,
+    transform 150ms ease;
 }
 
 .startButton:hover:not(:disabled) {
@@ -234,5 +240,4 @@
   .startButton {
     justify-content: space-between;
   }
-
 }

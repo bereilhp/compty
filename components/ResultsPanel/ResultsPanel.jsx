@@ -14,23 +14,35 @@ export default function ResultsPanel({ questions, answers, onRetake }) {
         <div>
           <h1>Your results</h1>
         </div>
-        <button className={styles.retakeButton} onClick={onRetake} type="button">
+        <button
+          className={styles.retakeButton}
+          onClick={onRetake}
+          type="button"
+        >
           Start a new round <span aria-hidden="true">↗</span>
         </button>
       </div>
 
       <div className={styles.summaryCard}>
         <div className={styles.scoreBlock}>
-          <span className={styles.score}>{percentage}<span>%</span></span>
+          <span className={styles.score}>
+            {percentage}
+            <span>%</span>
+          </span>
           <span className={styles.scoreCaption}>Overall score</span>
         </div>
         <div className={styles.summaryDivider} />
         <div className={styles.stat}>
-          <span className={styles.statNumber}>{correctCount}<span>/{questions.length}</span></span>
+          <span className={styles.statNumber}>
+            {correctCount}
+            <span>/{questions.length}</span>
+          </span>
           <span className={styles.statCaption}>Correct</span>
         </div>
         <div className={styles.stat}>
-          <span className={styles.statNumber}>{answeredCount - correctCount}</span>
+          <span className={styles.statNumber}>
+            {answeredCount - correctCount}
+          </span>
           <span className={styles.statCaption}>To review</span>
         </div>
         {unansweredCount > 0 && (
@@ -57,23 +69,31 @@ export default function ResultsPanel({ questions, answers, onRetake }) {
           return (
             <article className={styles.reviewCard} key={question.id}>
               <div className={styles.reviewTopline}>
-                <span className={styles.reviewNumber}>QUESTION {String(index + 1).padStart(2, "0")}</span>
+                <span className={styles.reviewNumber}>
+                  QUESTION {String(index + 1).padStart(2, "0")}
+                </span>
                 <span className={styles.reviewDomain}>{question.domain}</span>
-                <span className={`${styles.resultPill} ${isCorrect ? styles.correctPill : wasSkipped ? styles.skippedPill : styles.incorrectPill}`}>
+                <span
+                  className={`${styles.resultPill} ${isCorrect ? styles.correctPill : wasSkipped ? styles.skippedPill : styles.incorrectPill}`}
+                >
                   {isCorrect ? "Correct" : wasSkipped ? "Skipped" : "Review"}
                 </span>
               </div>
               <h3 className={styles.reviewPrompt}>{question.prompt}</h3>
               <p className={styles.answerLine}>
                 <span className={styles.answerLabel}>Your answer</span>
-                <span className={isCorrect ? styles.goodAnswer : styles.badAnswer}>
+                <span
+                  className={isCorrect ? styles.goodAnswer : styles.badAnswer}
+                >
                   {wasSkipped ? "No answer" : question.options[chosenAnswer]}
                 </span>
               </p>
               {!isCorrect && (
                 <p className={styles.answerLine}>
                   <span className={styles.answerLabel}>Correct answer</span>
-                  <span className={styles.goodAnswer}>{question.options[question.answer]}</span>
+                  <span className={styles.goodAnswer}>
+                    {question.options[question.answer]}
+                  </span>
                 </p>
               )}
               <p className={styles.reviewExplanation}>{question.explanation}</p>

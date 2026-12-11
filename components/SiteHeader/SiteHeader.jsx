@@ -5,7 +5,7 @@ export default function SiteHeader() {
     <header className={styles.header}>
       <a className={styles.brand} href="/" aria-label="Compty home">
         <img className={styles.mark} src="/icon.svg" alt="" />
-        <span>compty</span>
+        <span>Compty</span>
       </a>
     </header>
   );

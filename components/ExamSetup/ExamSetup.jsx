@@ -1,7 +1,12 @@
 import { useState } from "react";
 import styles from "./ExamSetup.module.css";
 
-export default function ExamSetup({ exams, selectedExamId, onSelectExam, onStart }) {
+export default function ExamSetup({
+  exams,
+  selectedExamId,
+  onSelectExam,
+  onStart,
+}) {
   const [mode, setMode] = useState("study");
 
   return (
@@ -20,9 +25,13 @@ export default function ExamSetup({ exams, selectedExamId, onSelectExam, onStart
             onClick={() => onSelectExam(exam.id)}
             type="button"
           >
-            <span className={styles.examIcon} aria-hidden="true">A+</span>
+            <span className={styles.examIcon} aria-hidden="true">
+              A+
+            </span>
             <span className={styles.examInfo}>
-              <span className={styles.examName}>{exam.name.replace("CompTIA ", "")}</span>
+              <span className={styles.examName}>
+                {exam.name.replace("CompTIA ", "")}
+              </span>
               <span className={styles.examMeta}>
                 {exam.questionCount} questions · {exam.domains.length} domains
               </span>
@@ -42,14 +51,21 @@ export default function ExamSetup({ exams, selectedExamId, onSelectExam, onStart
           onClick={() => setMode("study")}
           type="button"
         >
-          <span className={`${styles.modeIcon} ${styles.studyIcon}`} aria-hidden="true">✳</span>
+          <span
+            className={`${styles.modeIcon} ${styles.studyIcon}`}
+            aria-hidden="true"
+          >
+            ✳
+          </span>
           <span className={styles.modeCopy}>
             <span className={styles.modeTitle}>Study mode</span>
             <span className={styles.modeDescription}>
               See the answer and explanation after each question.
             </span>
           </span>
-          <span className={styles.check} aria-hidden="true">{mode === "study" ? "✓" : ""}</span>
+          <span className={styles.check} aria-hidden="true">
+            {mode === "study" ? "✓" : ""}
+          </span>
         </button>
         <button
           aria-pressed={mode === "exam"}
@@ -57,14 +73,21 @@ export default function ExamSetup({ exams, selectedExamId, onSelectExam, onStart
           onClick={() => setMode("exam")}
           type="button"
         >
-          <span className={`${styles.modeIcon} ${styles.examModeIcon}`} aria-hidden="true">◷</span>
+          <span
+            className={`${styles.modeIcon} ${styles.examModeIcon}`}
+            aria-hidden="true"
+          >
+            ◷
+          </span>
           <span className={styles.modeCopy}>
             <span className={styles.modeTitle}>Exam mode</span>
             <span className={styles.modeDescription}>
               Answer first. Review everything at the end.
             </span>
           </span>
-          <span className={styles.check} aria-hidden="true">{mode === "exam" ? "✓" : ""}</span>
+          <span className={styles.check} aria-hidden="true">
+            {mode === "exam" ? "✓" : ""}
+          </span>
         </button>
       </div>
 
