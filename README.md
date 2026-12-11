@@ -1,6 +1,6 @@
 # Compty
 
-A simple practice site for the CompTIA A+ Core 1 (220-1201) exam. Choose Study
+A simple practice site for the CompTIA exams. Choose Study
 mode for immediate answers and explanations, or Exam mode to answer all 80
 questions before reviewing your score.
 

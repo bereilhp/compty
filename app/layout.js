@@ -4,7 +4,7 @@ import { GeistSans } from "geist/font/sans";
 export const metadata = {
   title: "Compty",
   description:
-    "Practice CompTIA A+ Core 1 with original questions, instant explanations, and full test mode.",
+    "Practice CompTIA exams with original questions, instant explanations, and full test mode.",
 };
 
 export default function RootLayout({ children }) {
