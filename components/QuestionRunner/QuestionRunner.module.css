@@ -119,7 +119,7 @@
   max-width: 720px;
   margin: 20px 0 24px;
   color: #1b292b;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
   font-size: clamp(24px, 3vw, 30px);
   font-weight: 500;
   letter-spacing: -0.5px;
