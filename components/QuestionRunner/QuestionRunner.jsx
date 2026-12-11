@@ -3,6 +3,45 @@
 import { useState } from "react";
 import styles from "./QuestionRunner.module.css";
 
+function answersMatch(selected, correct) {
+  if (Array.isArray(correct)) {
+    return (
+      Array.isArray(selected) &&
+      selected.length === correct.length &&
+      selected.every((answer) => correct.includes(answer))
+    );
+  }
+
+  return selected === correct;
+}
+
+function hasResponse(question, answer) {
+  if (question.type === "performance") {
+    return question.tasks.some((task) => answer?.[task.id] !== undefined);
+  }
+
+  return Array.isArray(answer) ? answer.length > 0 : answer !== undefined;
+}
+
+function isQuestionCorrect(question, answer) {
+  if (question.type === "performance") {
+    return question.tasks.every((task) => answer?.[task.id] === task.answer);
+  }
+
+  return answersMatch(answer, question.answer);
+}
+
+function getCorrectTaskCount(question, answer) {
+  return question.tasks.filter((task) => answer?.[task.id] === task.answer)
+    .length;
+}
+
+function getModeLabel(mode) {
+  if (mode === "quick10") return "MINI MODE";
+  if (mode === "quick30") return "SMALL MODE";
+  return mode === "study" ? "STUDY MODE" : "EXAM MODE";
+}
+
 export default function QuestionRunner({
   questions,
   mode,
@@ -11,19 +50,62 @@ export default function QuestionRunner({
 }) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState({});
+  const [checkedAnswers, setCheckedAnswers] = useState({});
   const question = questions[currentIndex];
   const selectedAnswer = answers[question.id];
+  const isPerformance = question.type === "performance";
+  const isMultipleResponse = !isPerformance && Array.isArray(question.answer);
   const isStudyMode = mode === "study";
-  const hasAnswered = selectedAnswer !== undefined;
-  const answeredCount = Object.keys(answers).length;
+  const hasSelection = hasResponse(question, selectedAnswer);
+  const needsCheck = isPerformance || isMultipleResponse;
+  const hasAnswered = isStudyMode && needsCheck
+    ? checkedAnswers[question.id] === true
+    : hasSelection;
+  const isCorrect = isQuestionCorrect(question, selectedAnswer);
+  const answeredCount = questions.filter((item) => {
+    const answer = answers[item.id];
+    const selected = hasResponse(item, answer);
+    const itemNeedsCheck =
+      item.type === "performance" || Array.isArray(item.answer);
+    return (
+      selected &&
+      (!isStudyMode || !itemNeedsCheck || checkedAnswers[item.id])
+    );
+  }).length;
   const isLastQuestion = currentIndex === questions.length - 1;
 
   function chooseAnswer(optionIndex) {
     if (isStudyMode && hasAnswered) return;
+
+    setAnswers((currentAnswers) => {
+      if (!isMultipleResponse) {
+        return { ...currentAnswers, [question.id]: optionIndex };
+      }
+
+      const currentSelection = currentAnswers[question.id] ?? [];
+      const nextSelection = currentSelection.includes(optionIndex)
+        ? currentSelection.filter((item) => item !== optionIndex)
+        : [...currentSelection, optionIndex].sort((a, b) => a - b);
+      return { ...currentAnswers, [question.id]: nextSelection };
+    });
+  }
+
+  function chooseTaskAnswer(taskId, optionIndex) {
+    if (isStudyMode && hasAnswered) return;
+
     setAnswers((currentAnswers) => ({
       ...currentAnswers,
-      [question.id]: optionIndex,
+      [question.id]: {
+        ...currentAnswers[question.id],
+        [taskId]: optionIndex,
+      },
     }));
+  }
+
+  function checkAnswer() {
+    if (hasSelection) {
+      setCheckedAnswers((current) => ({ ...current, [question.id]: true }));
+    }
   }
 
   function goNext() {
@@ -49,7 +131,7 @@ export default function QuestionRunner({
         <span
           className={`${styles.modeBadge} ${isStudyMode ? styles.studyBadge : styles.examBadge}`}
         >
-          {isStudyMode ? "STUDY MODE" : "EXAM MODE"}
+          {getModeLabel(mode)}
         </span>
       </div>
 
@@ -86,73 +168,172 @@ export default function QuestionRunner({
       <article className={styles.questionCard}>
         <div className={styles.questionMeta}>
           <span className={styles.domain}>{question.domain}</span>
+          {isPerformance ? (
+            <span className={styles.responseHint}>Performance task</span>
+          ) : (
+            isMultipleResponse && (
+              <span className={styles.responseHint}>
+                Select {question.answer.length}
+              </span>
+            )
+          )}
         </div>
         <h1 className={styles.prompt}>{question.prompt}</h1>
 
-        <div
-          aria-label="Answer choices"
-          className={styles.options}
-          role="radiogroup"
-        >
-          {question.options.map((option, optionIndex) => {
-            const isSelected = selectedAnswer === optionIndex;
-            const isCorrectAnswer = optionIndex === question.answer;
-            const showCorrect = isStudyMode && hasAnswered && isCorrectAnswer;
-            const showIncorrect =
-              isStudyMode && hasAnswered && isSelected && !isCorrectAnswer;
-            const optionClass = [
-              styles.option,
-              isSelected && (!isStudyMode || !hasAnswered)
-                ? styles.optionSelected
-                : "",
-              showCorrect ? styles.optionCorrect : "",
-              showIncorrect ? styles.optionIncorrect : "",
-            ]
-              .filter(Boolean)
-              .join(" ");
+        {isPerformance ? (
+          <>
+            <div className={styles.scenarioPanel}>
+              <p className={styles.scenarioLabel}>Scenario</p>
+              <p className={styles.scenarioText}>{question.scenario}</p>
+              {question.exhibit && (
+                <pre className={styles.exhibit}>{question.exhibit}</pre>
+              )}
+            </div>
 
-            return (
-              <button
-                aria-checked={isSelected}
-                className={optionClass}
-                disabled={isStudyMode && hasAnswered}
-                key={option}
-                onClick={() => chooseAnswer(optionIndex)}
-                role="radio"
-                type="button"
-              >
-                <span className={styles.optionLetter}>
-                  {String.fromCharCode(65 + optionIndex)}
-                </span>
-                <span className={styles.optionText}>{option}</span>
-                {showCorrect && (
-                  <span className={styles.optionMark} aria-label="Correct">
-                    ✓
+            <div className={styles.performanceTasks}>
+              {question.tasks.map((task, index) => {
+                const taskAnswer = selectedAnswer?.[task.id];
+                const taskIsCorrect = taskAnswer === task.answer;
+                const taskClass = [
+                  styles.performanceTask,
+                  isStudyMode && hasAnswered
+                    ? taskIsCorrect
+                      ? styles.taskCorrect
+                      : styles.taskIncorrect
+                    : "",
+                ]
+                  .filter(Boolean)
+                  .join(" ");
+
+                return (
+                  <label className={taskClass} key={task.id}>
+                    <span className={styles.taskPrompt}>
+                      <span className={styles.taskNumber}>
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      {task.prompt}
+                    </span>
+                    <select
+                      className={styles.taskSelect}
+                      disabled={isStudyMode && hasAnswered}
+                      onChange={(event) =>
+                        chooseTaskAnswer(task.id, Number(event.target.value))
+                      }
+                      value={taskAnswer ?? ""}
+                    >
+                      <option disabled value="">
+                        Choose a response
+                      </option>
+                      {task.options.map((option, optionIndex) => (
+                        <option key={option} value={optionIndex}>
+                          {option}
+                        </option>
+                      ))}
+                    </select>
+                    {isStudyMode && hasAnswered && (
+                      <span className={styles.taskFeedback}>
+                        {taskIsCorrect
+                          ? "Correct"
+                          : `Expected: ${task.options[task.answer]}`}
+                      </span>
+                    )}
+                  </label>
+                );
+              })}
+            </div>
+          </>
+        ) : (
+          <div
+            aria-label="Answer choices"
+            className={styles.options}
+            role={isMultipleResponse ? "group" : "radiogroup"}
+          >
+            {question.options.map((option, optionIndex) => {
+              const isSelected = isMultipleResponse
+                ? (selectedAnswer ?? []).includes(optionIndex)
+                : selectedAnswer === optionIndex;
+              const isCorrectAnswer = Array.isArray(question.answer)
+                ? question.answer.includes(optionIndex)
+                : optionIndex === question.answer;
+              const showCorrect =
+                isStudyMode && hasAnswered && isCorrectAnswer;
+              const showIncorrect =
+                isStudyMode && hasAnswered && isSelected && !isCorrectAnswer;
+              const optionClass = [
+                styles.option,
+                isSelected && (!isStudyMode || !hasAnswered)
+                  ? styles.optionSelected
+                  : "",
+                showCorrect ? styles.optionCorrect : "",
+                showIncorrect ? styles.optionIncorrect : "",
+              ]
+                .filter(Boolean)
+                .join(" ");
+
+              return (
+                <button
+                  aria-checked={isMultipleResponse ? undefined : isSelected}
+                  aria-pressed={isMultipleResponse ? isSelected : undefined}
+                  className={optionClass}
+                  disabled={isStudyMode && hasAnswered}
+                  key={option}
+                  onClick={() => chooseAnswer(optionIndex)}
+                  role={isMultipleResponse ? undefined : "radio"}
+                  type="button"
+                >
+                  <span className={styles.optionLetter}>
+                    {String.fromCharCode(65 + optionIndex)}
                   </span>
-                )}
-                {showIncorrect && (
-                  <span className={styles.optionMark} aria-label="Your answer">
-                    ×
-                  </span>
-                )}
-              </button>
-            );
-          })}
-        </div>
+                  <span className={styles.optionText}>{option}</span>
+                  {showCorrect && (
+                    <span className={styles.optionMark} aria-label="Correct">
+                      ✓
+                    </span>
+                  )}
+                  {showIncorrect && (
+                    <span className={styles.optionMark} aria-label="Your answer">
+                      ×
+                    </span>
+                  )}
+                  {isSelected && !isStudyMode && (
+                    <span className={styles.optionMark} aria-label="Selected">
+                      ✓
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+          </div>
+        )}
+
+        {isStudyMode && needsCheck && !hasAnswered && (
+          <button
+            className={`${styles.nextButton} ${styles.checkAnswerButton}`}
+            disabled={!hasSelection}
+            onClick={checkAnswer}
+            type="button"
+          >
+            Check answer <span aria-hidden="true">✓</span>
+          </button>
+        )}
 
         {isStudyMode && hasAnswered && (
           <div
-            className={`${styles.feedback} ${selectedAnswer === question.answer ? styles.feedbackCorrect : styles.feedbackIncorrect}`}
+            className={`${styles.feedback} ${isCorrect ? styles.feedbackCorrect : styles.feedbackIncorrect}`}
           >
             <span className={styles.feedbackIcon} aria-hidden="true">
-              {selectedAnswer === question.answer ? "✓" : "×"}
+              {isCorrect ? "✓" : "×"}
             </span>
             <div>
               <p className={styles.feedbackTitle}>
-                {selectedAnswer === question.answer
-                  ? "That's right"
-                  : "Not quite"}
+                {isCorrect ? "That's right" : "Not quite"}
               </p>
+              {isPerformance && !isCorrect && (
+                <p className={styles.explanation}>
+                  {getCorrectTaskCount(question, selectedAnswer)} of{" "}
+                  {question.tasks.length} task parts are correct.
+                </p>
+              )}
               <p className={styles.explanation}>{question.explanation}</p>
             </div>
           </div>
@@ -184,9 +365,7 @@ export default function QuestionRunner({
               ? isStudyMode
                 ? "See results"
                 : "Submit test"
-              : isStudyMode
-                ? "Next question"
-                : "Next question"}
+              : "Next question"}
             <span aria-hidden="true">{isLastQuestion ? "✓" : "→"}</span>
           </button>
         </div>

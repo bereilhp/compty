@@ -7,6 +7,9 @@ export default function SiteHeader() {
         <img className={styles.mark} src="/icon.svg" alt="" />
         <span>Compty</span>
       </a>
+      <span className={styles.independenceNote}>
+        Not affiliated with CompTIA
+      </span>
     </header>
   );
 }

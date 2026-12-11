@@ -1,11 +1,20 @@
 .header {
   display: flex;
   align-items: center;
-  justify-content: flex-start;
+  justify-content: space-between;
+  gap: 16px;
   width: min(100%, 1060px);
   margin: 0 auto;
   padding: 24px 0;
   border-bottom: 1px solid #e8e7e2;
+}
+
+.independenceNote {
+  max-width: 240px;
+  color: #777a80;
+  font-size: 11px;
+  line-height: 1.4;
+  text-align: right;
 }
 
 .brand {
@@ -29,5 +38,10 @@
 @media (max-width: 520px) {
   .header {
     padding: 18px 0;
+  }
+
+  .independenceNote {
+    max-width: 170px;
+    font-size: 10px;
   }
 }

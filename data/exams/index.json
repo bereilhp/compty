@@ -6,7 +6,7 @@
       "code": "220-1201",
       "version": "V15",
       "questionFile": "./comptia-a-plus-core-1.json",
-      "questionCount": 80,
+      "questionCount": 110,
       "domains": [
         { "name": "Mobile Devices", "percentage": 13 },
         { "name": "Networking", "percentage": 23 },
@@ -21,7 +21,7 @@
       "code": "220-1202",
       "version": "V15",
       "questionFile": "./comptia-a-plus-core-2.json",
-      "questionCount": 80,
+      "questionCount": 110,
       "domains": [
         { "name": "Operating Systems", "percentage": 28 },
         { "name": "Security", "percentage": 28 },

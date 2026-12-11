@@ -1052,6 +1052,542 @@
       ],
       "answer": 1,
       "explanation": "AI output can be inaccurate or inappropriate, so it should be checked against authoritative guidance and policy."
+    },
+    {
+      "id": "q081",
+      "domain": "Operating Systems",
+      "objective": "1.9",
+      "prompt": "On a Linux system, which command sets a file so its owner can read and write it, members of its group can read it, and other users have no access?",
+      "options": [
+        "chmod 640 filename",
+        "chmod 777 filename",
+        "chown 640 filename",
+        "mount 640 filename"
+      ],
+      "answer": 0,
+      "explanation": "In octal permissions, 6 is read/write, 4 is read-only, and 0 grants no permissions, so 640 matches the requested access."
+    },
+    {
+      "id": "q082",
+      "domain": "Operating Systems",
+      "objective": "1.4",
+      "prompt": "A Windows PC takes several minutes to reach the desktop after sign-in. Which built-in view can help identify applications configured to launch at startup?",
+      "options": [
+        "Task Manager's Startup apps view",
+        "Disk Management's volume list",
+        "Device Manager's printer queue",
+        "Character Map"
+      ],
+      "answer": 0,
+      "explanation": "Task Manager's Startup apps view lists programs that run at sign-in and can show their startup impact."
+    },
+    {
+      "id": "q083",
+      "domain": "Security",
+      "objective": "2.4",
+      "prompt": "A technician downloads an installer from a vendor. The vendor publishes a SHA-256 checksum on its official support site. What should the technician do to check the file's integrity?",
+      "options": [
+        "Calculate the file's SHA-256 hash and compare it with the vendor's value",
+        "Rename the installer with a .txt extension",
+        "Disable endpoint protection before opening it",
+        "Compare the file size with an unrelated download"
+      ],
+      "answer": 0,
+      "explanation": "A matching cryptographic hash indicates that the downloaded file matches the version represented by the vendor's published checksum."
+    },
+    {
+      "id": "q084",
+      "domain": "Security",
+      "objective": "2.5",
+      "prompt": "A user receives an unexpected message asking them to sign in. Which TWO details are common signs of a phishing attempt? (Select TWO.)",
+      "options": [
+        "The sender's domain is misspelled compared with the organization it claims to represent",
+        "The message is listed in the organization's approved internal directory",
+        "The message uses urgent language and links to an unfamiliar sign-in page",
+        "The user expected the message and verified it through a known support channel"
+      ],
+      "answer": [0, 2],
+      "explanation": "A lookalike sender domain and pressure to follow an unfamiliar sign-in link are common phishing indicators. Verify unexpected requests through a trusted channel."
+    },
+    {
+      "id": "q085",
+      "domain": "Security",
+      "objective": "2.10",
+      "prompt": "A technician is configuring a new SOHO router before connecting it to the internet. Which change most directly reduces the risk from its default administrative credentials?",
+      "options": [
+        "Set a unique, strong administrator password",
+        "Rename every connected computer",
+        "Enable guest access for the administrator account",
+        "Set the wireless network to an open network"
+      ],
+      "answer": 0,
+      "explanation": "Changing default administrative credentials to a unique strong password prevents attackers from relying on publicly known defaults."
+    },
+    {
+      "id": "q086",
+      "domain": "Software Troubleshooting",
+      "objective": "3.1",
+      "prompt": "A Windows PC begins crashing during startup immediately after a storage driver was updated. Which action is a reasonable first recovery step?",
+      "options": [
+        "Start Windows in Safe Mode and roll back the recently changed driver",
+        "Delete the user's documents",
+        "Disable all backups permanently",
+        "Replace the monitor before checking the driver"
+      ],
+      "answer": 0,
+      "explanation": "Safe Mode loads a limited set of drivers and services, which can allow a technician to undo a problematic driver update."
+    },
+    {
+      "id": "q087",
+      "domain": "Software Troubleshooting",
+      "objective": "3.3",
+      "prompt": "A mobile application requests Accessibility access even though that feature is unrelated to its purpose. What should the user do first?",
+      "options": [
+        "Review the app's permissions and revoke access unless it is required and trusted",
+        "Grant every requested permission to improve performance",
+        "Disable the phone's screen lock",
+        "Share the phone's unlock code with the app developer"
+      ],
+      "answer": 0,
+      "explanation": "Unexpected high-impact permissions can expose a device to misuse. Review the request and deny or revoke access when it is not needed."
+    },
+    {
+      "id": "q088",
+      "domain": "Operational Procedures",
+      "objective": "4.2",
+      "prompt": "A planned firewall change could interrupt customer access. What should the change record include before the work is approved?",
+      "options": [
+        "Impact, implementation steps, approval, and a rollback plan",
+        "Only the technician's preferred work hours",
+        "A promise that no outage is possible",
+        "The administrator password in plain text"
+      ],
+      "answer": 0,
+      "explanation": "A change record should document the expected impact, approved steps, and a recovery plan in case the change causes problems."
+    },
+    {
+      "id": "q089",
+      "domain": "Operational Procedures",
+      "objective": "4.4",
+      "prompt": "A technician is preparing to install a memory module. Which TWO actions help reduce electrostatic discharge (ESD) risk? (Select TWO.)",
+      "options": [
+        "Use a properly grounded ESD wrist strap",
+        "Place the module on an antistatic mat connected to ground",
+        "Set the module on a carpeted floor",
+        "Touch the module's contacts with bare fingers"
+      ],
+      "answer": [0, 1],
+      "explanation": "A grounded wrist strap and a grounded antistatic work surface help keep the technician and component at the same electrical potential."
+    },
+    {
+      "id": "q090",
+      "domain": "Operational Procedures",
+      "objective": "4.6",
+      "prompt": "A log file contains a customer's email address and an access token. A vendor asks the technician to share the log for troubleshooting. What should the technician do first?",
+      "options": [
+        "Remove or mask sensitive information and follow the organization's sharing policy",
+        "Post the full log in a public forum",
+        "Send the access token in a separate message",
+        "Disable the customer's account without documenting the change"
+      ],
+      "answer": 0,
+      "explanation": "Logs can contain sensitive data or credentials. Minimize and redact that information, then share only through an approved channel and according to policy."
+    },
+    {
+      "id": "q091",
+      "type": "performance",
+      "domain": "Operating Systems",
+      "objective": "1.2",
+      "prompt": "Configure the installation plan for the replacement workstation.",
+      "scenario": "A new Windows workstation uses UEFI firmware. The technician is performing a clean installation on a blank 2 TB drive and must use the organization's standard file system.",
+      "exhibit": "Boot media: approved Windows USB installer\nFirmware: UEFI\nDrive: blank 2 TB SSD\nRequired layout: standard modern Windows installation",
+      "tasks": [
+        {
+          "id": "boot",
+          "prompt": "Choose the boot method for the installation.",
+          "options": ["Boot from the approved USB installer", "Boot from a printer queue", "Boot from a Bluetooth headset"],
+          "answer": 0
+        },
+        {
+          "id": "partition",
+          "prompt": "Choose the partition style for UEFI installation.",
+          "options": ["MBR", "GPT", "FAT12 partition table"],
+          "answer": 1
+        },
+        {
+          "id": "filesystem",
+          "prompt": "Choose the standard Windows system file system.",
+          "options": ["NTFS", "ext4", "APFS"],
+          "answer": 0
+        }
+      ],
+      "explanation": "Boot from approved installation media, use GPT with UEFI, and format the Windows system volume as NTFS."
+    },
+    {
+      "id": "q092",
+      "type": "performance",
+      "domain": "Security",
+      "objective": "2.2",
+      "prompt": "Assign access for the three staff roles using least privilege.",
+      "scenario": "A shared project folder contains confidential financial documents. A reviewer only needs to read files, an analyst needs to update them, and a standard employee should not have access.",
+      "exhibit": "Available permissions: Read; Modify; Full Control\nAvailable groups: Reviewers; Analysts; All Staff",
+      "tasks": [
+        {
+          "id": "reviewer",
+          "prompt": "Choose the permission for Reviewers.",
+          "options": ["Read", "Modify", "Full Control"],
+          "answer": 0
+        },
+        {
+          "id": "analyst",
+          "prompt": "Choose the permission for Analysts.",
+          "options": ["No access", "Modify", "Full Control"],
+          "answer": 1
+        },
+        {
+          "id": "staff",
+          "prompt": "Choose the permission for All Staff.",
+          "options": ["Read", "Modify", "No access"],
+          "answer": 2
+        }
+      ],
+      "explanation": "Grant each role only the access it needs: reviewers can read, analysts can modify, and other staff have no access. Avoid unnecessary Full Control permissions."
+    },
+    {
+      "id": "q093",
+      "type": "performance",
+      "domain": "Security",
+      "objective": "2.6",
+      "prompt": "Choose the appropriate response actions for the malware incident.",
+      "scenario": "A workstation displays a ransomware note and has started renaming local files. The user reports that a shared folder is also becoming unavailable.",
+      "exhibit": "Known facts: active malware symptoms; possible network spread; incident response policy requires notification and evidence preservation.",
+      "tasks": [
+        {
+          "id": "contain",
+          "prompt": "Choose the immediate containment action.",
+          "options": ["Disconnect the workstation from wired and wireless networks", "Keep it connected to preserve convenience", "Delete the incident ticket"],
+          "answer": 0
+        },
+        {
+          "id": "notify",
+          "prompt": "Choose who to contact next.",
+          "options": ["Follow the incident plan and notify the security team", "Post the user's password in a public chat", "Ignore the report until the next maintenance window"],
+          "answer": 0
+        },
+        {
+          "id": "preserve",
+          "prompt": "Choose how to handle evidence.",
+          "options": ["Preserve relevant logs and document actions", "Wipe the system before recording symptoms", "Allow the user to keep testing files"],
+          "answer": 0
+        },
+        {
+          "id": "restore",
+          "prompt": "Choose the recovery approach after containment and authorization.",
+          "options": ["Restore from a known-good backup after the system is cleaned or rebuilt", "Pay the note without consulting policy", "Reconnect immediately and hope the malware stopped"],
+          "answer": 0
+        }
+      ],
+      "explanation": "Contain the affected endpoint, report the incident, preserve evidence and records, then use an approved clean recovery process and known-good backups."
+    },
+    {
+      "id": "q094",
+      "type": "performance",
+      "domain": "Operational Procedures",
+      "objective": "4.3",
+      "prompt": "Select the correct restore point and recovery plan.",
+      "scenario": "A file server was backed up on Sunday. The Monday incremental backup completed successfully. A user deleted a file Tuesday morning, before the next scheduled backup.",
+      "exhibit": "Sunday: full backup\nMonday: incremental backup\nTuesday: file deletion reported",
+      "tasks": [
+        {
+          "id": "restorepoint",
+          "prompt": "Choose the latest backup set needed to restore Monday's changes.",
+          "options": ["Sunday full backup only", "Sunday full backup plus Monday incremental", "Tuesday's nonexistent backup"],
+          "answer": 1
+        },
+        {
+          "id": "destination",
+          "prompt": "Choose a safe restore destination for verification.",
+          "options": ["Restore to an alternate location first", "Overwrite the entire server immediately", "Restore into a public shared folder"],
+          "answer": 0
+        },
+        {
+          "id": "verify",
+          "prompt": "Choose the final check before returning the file to the user.",
+          "options": ["Verify the restored file opens and contains the expected data", "Delete the backup catalog", "Disable future backups"],
+          "answer": 0
+        }
+      ],
+      "explanation": "An incremental backup contains changes since the previous backup, so restoring Monday's state requires the Sunday full plus Monday incremental. Verify a safe alternate restore before replacing production data."
+    },
+    {
+      "id": "q095",
+      "type": "performance",
+      "domain": "Software Troubleshooting",
+      "objective": "3.1",
+      "prompt": "Use the performance exhibit to identify the likely cause and next step.",
+      "scenario": "A Windows workstation becomes slow shortly after sign-in. The user has several browser tabs open, and no new hardware was installed.",
+      "exhibit": "Task Manager\nProcess: Browser\nMemory: 92% used\nCPU: 18%\nDisk: 24%\nStartup impact: High for two unneeded apps",
+      "tasks": [
+        {
+          "id": "resource",
+          "prompt": "Choose the resource most clearly under pressure.",
+          "options": ["Memory", "CPU", "Network link speed"],
+          "answer": 0
+        },
+        {
+          "id": "action",
+          "prompt": "Choose a reasonable immediate action.",
+          "options": ["Close unneeded tabs and applications", "Disable the system firewall", "Remove the storage drive while Windows is running"],
+          "answer": 0
+        },
+        {
+          "id": "startup",
+          "prompt": "Choose a follow-up to reduce slow sign-in.",
+          "options": ["Review and disable approved, unnecessary startup apps", "Add every app to startup", "Turn off memory diagnostics permanently"],
+          "answer": 0
+        }
+      ],
+      "explanation": "The exhibit shows memory pressure. Reduce unnecessary application load, then review high-impact startup apps with the user and organizational policy in mind."
+    },
+    {
+      "id": "q096",
+      "type": "performance",
+      "domain": "Security",
+      "objective": "2.10",
+      "prompt": "Apply the baseline security settings to the new SOHO router.",
+      "scenario": "A small office is installing a new wireless router. Staff devices support WPA3, and visitors need internet access but must not reach internal devices.",
+      "exhibit": "Requirements\nReplace factory administrator credentials\nUse modern wireless encryption\nKeep guest devices separate from office devices",
+      "tasks": [
+        {
+          "id": "admin",
+          "prompt": "Choose the administrator account action.",
+          "options": ["Set a unique, strong administrator password", "Keep the printed factory password", "Reuse a public default password"],
+          "answer": 0
+        },
+        {
+          "id": "wireless",
+          "prompt": "Choose the wireless security protocol.",
+          "options": ["Open network", "WEP", "WPA3"],
+          "answer": 2
+        },
+        {
+          "id": "guest",
+          "prompt": "Choose the guest network configuration.",
+          "options": ["Isolate guest devices from the office LAN", "Put guests on the server VLAN", "Use the router's administrator network"],
+          "answer": 0
+        }
+      ],
+      "explanation": "Replace default administrative credentials, use WPA3 when supported, and isolate guest access from internal office resources."
+    },
+    {
+      "id": "q097",
+      "type": "performance",
+      "domain": "Operational Procedures",
+      "objective": "4.5",
+      "prompt": "Choose safe handling and escalation actions for the damaged battery.",
+      "scenario": "A laptop battery is swollen, the case is separating, and a chemical odor is present. The organization requires the technician to follow its battery safety and incident procedures.",
+      "exhibit": "The organization's safety procedure requires stopping work, isolating hazards, and following the battery disposal guidance.",
+      "tasks": [
+        {
+          "id": "power",
+          "prompt": "Choose the immediate safety action.",
+          "options": ["Stop using it, keep people clear, and follow the site safety procedure", "Press the case closed", "Continue charging to finish a backup"],
+          "answer": 0
+        },
+        {
+          "id": "handling",
+          "prompt": "Choose the correct handling response.",
+          "options": ["Avoid touching or puncturing it and use the approved isolation procedure", "Puncture the cell to release gas", "Put it in ordinary office trash"],
+          "answer": 0
+        },
+        {
+          "id": "escalate",
+          "prompt": "Choose the next reporting step.",
+          "options": ["Notify the designated safety contact and arrange approved service or disposal", "Hide the device in a desk drawer", "Ship it without disclosing the damage"],
+          "answer": 0
+        }
+      ],
+      "explanation": "A swollen or leaking battery can present a fire and chemical hazard. Stop using it, keep people clear, do not puncture it, and follow the organization's safety and disposal procedures."
+    },
+    {
+      "id": "q098",
+      "type": "performance",
+      "domain": "Operating Systems",
+      "objective": "1.9",
+      "prompt": "Set the Linux file permissions to match the access requirements.",
+      "scenario": "A report file should be readable and writable by its owner, readable by its group, and inaccessible to other users.",
+      "exhibit": "Required permissions\nOwner: read, write\nGroup: read\nOthers: none",
+      "tasks": [
+        {
+          "id": "mode",
+          "prompt": "Choose the matching octal permission value.",
+          "options": ["600", "640", "777"],
+          "answer": 1
+        },
+        {
+          "id": "command",
+          "prompt": "Choose the command to apply that mode to report.txt.",
+          "options": ["chmod 640 report.txt", "chown 640 report.txt", "mount 640 report.txt"],
+          "answer": 0
+        },
+        {
+          "id": "verify",
+          "prompt": "Choose a command to verify the resulting mode and ownership.",
+          "options": ["ls -l report.txt", "ping report.txt", "mkdir report.txt"],
+          "answer": 0
+        }
+      ],
+      "explanation": "The 6 grants owner read/write, 4 grants group read, and 0 grants no access to others. chmod applies the mode, and ls -l displays the permissions."
+    },
+    {
+      "id": "q099",
+      "type": "performance",
+      "domain": "Operational Procedures",
+      "objective": "4.2",
+      "prompt": "Complete the change plan before the scheduled firewall update.",
+      "scenario": "A firewall rule change may interrupt a customer-facing application. The work is planned for an approved maintenance window, but the change record is incomplete.",
+      "exhibit": "Change record fields\nBusiness impact\nImplementation steps\nApproval\nRollback plan\nValidation steps",
+      "tasks": [
+        {
+          "id": "impact",
+          "prompt": "Choose what to document about business impact.",
+          "options": ["Affected services, users, and expected outage", "The technician's favorite tool", "Personal passwords"],
+          "answer": 0
+        },
+        {
+          "id": "rollback",
+          "prompt": "Choose the purpose of the rollback plan.",
+          "options": ["Return to the previous working configuration if validation fails", "Delete all change records", "Skip approval"],
+          "answer": 0
+        },
+        {
+          "id": "validation",
+          "prompt": "Choose an appropriate post-change validation.",
+          "options": ["Confirm required application traffic works and unrelated traffic remains restricted", "Assume success without checking", "Disable firewall logging"],
+          "answer": 0
+        }
+      ],
+      "explanation": "A complete change record identifies the impact, has approval and implementation details, and includes rollback and validation plans before work begins."
+    },
+    {
+      "id": "q100",
+      "type": "performance",
+      "domain": "Software Troubleshooting",
+      "objective": "3.2",
+      "prompt": "Choose a safe troubleshooting sequence for the mobile app problem.",
+      "scenario": "A business app started closing immediately after a phone OS update. The user needs the app for work, and its local data has not been backed up.",
+      "exhibit": "Symptoms: app closes at launch\nRecent change: OS update\nData: local drafts may not be synced",
+      "tasks": [
+        {
+          "id": "compatibility",
+          "prompt": "Choose the first investigation.",
+          "options": ["Check the app's supported OS version and vendor status", "Factory reset the phone immediately", "Delete all local app data"],
+          "answer": 0
+        },
+        {
+          "id": "data",
+          "prompt": "Choose the data protection step before reinstalling.",
+          "options": ["Confirm drafts are backed up or synced", "Turn off all account recovery", "Share the user's passcode with the vendor"],
+          "answer": 0
+        },
+        {
+          "id": "next",
+          "prompt": "Choose a reasonable next action if an app update is available.",
+          "options": ["Install the approved update and retest", "Disable the phone's screen lock", "Remove the operating system"],
+          "answer": 0
+        }
+      ],
+      "explanation": "Check compatibility and available updates, protect unsynced data before destructive actions, then apply an approved app update and retest."
+    },
+    {
+      "id": "q101",
+      "domain": "Operating Systems",
+      "objective": "1.5",
+      "prompt": "Windows reports that protected system files may be damaged. Which built-in command can scan and repair them?",
+      "options": ["sfc /scannow", "ipconfig /release", "diskpart clean", "net use"],
+      "answer": 0,
+      "explanation": "System File Checker scans protected Windows system files and attempts to repair corrupted copies."
+    },
+    {
+      "id": "q102",
+      "domain": "Operating Systems",
+      "objective": "1.9",
+      "prompt": "Which Linux command displays free and used space on mounted filesystems in a readable format?",
+      "options": ["df -h", "chmod -R", "ping -t", "lsusb -r"],
+      "answer": 0,
+      "explanation": "The df command reports filesystem space usage, and -h formats the values in readable units."
+    },
+    {
+      "id": "q103",
+      "domain": "Security",
+      "objective": "2.1",
+      "prompt": "A sign-in requires a password and a code from an authenticator app. Which security control is being used?",
+      "options": ["Multifactor authentication", "Single sign-on without authentication", "Data deduplication", "Port forwarding"],
+      "answer": 0,
+      "explanation": "A password is something the user knows and an authenticator code is something the user has, so the sign-in uses multiple factor types."
+    },
+    {
+      "id": "q104",
+      "domain": "Software Troubleshooting",
+      "objective": "3.1",
+      "prompt": "A user's Windows profile loads slowly, but the PC is otherwise responsive. Which tool should be checked for applications that run at sign-in?",
+      "options": ["Task Manager Startup apps", "Disk Management", "Character Map", "Print Management"],
+      "answer": 0,
+      "explanation": "Task Manager's Startup apps view identifies programs that launch at sign-in and can contribute to a slow profile load."
+    },
+    {
+      "id": "q105",
+      "domain": "Operational Procedures",
+      "objective": "4.7",
+      "prompt": "A user is frustrated because a business application is unavailable. What is the best first response?",
+      "options": ["Listen, acknowledge the impact, and ask focused questions", "Blame the user for the outage", "Promise an unverified restoration time", "End the conversation without documenting it"],
+      "answer": 0,
+      "explanation": "Active listening and clear questions help establish the problem while showing professionalism and empathy."
+    },
+    {
+      "id": "q106",
+      "domain": "Security",
+      "objective": "2.11",
+      "prompt": "A browser warns that a sign-in site's certificate is invalid. What should the user do?",
+      "options": ["Stop and verify the site through a trusted channel", "Ignore the warning and enter credentials", "Disable certificate checks permanently", "Install an unknown certificate from a pop-up"],
+      "answer": 0,
+      "explanation": "An invalid certificate can indicate a misconfiguration or interception. Do not enter credentials until the site is verified."
+    },
+    {
+      "id": "q107",
+      "domain": "Software Troubleshooting",
+      "objective": "3.3",
+      "prompt": "A phone displays repeated security alerts from a web page that urges the user to call a phone number. What should the user do first?",
+      "options": ["Close the page without calling and report it through an approved support channel", "Call the number and provide account credentials", "Install the file offered by the page", "Disable all phone security settings"],
+      "answer": 0,
+      "explanation": "Fake security alerts use fear and urgency to prompt unsafe actions. Close the page and use a trusted support channel."
+    },
+    {
+      "id": "q108",
+      "domain": "Operational Procedures",
+      "objective": "4.8",
+      "prompt": "A technician writes a script that will rename files in a shared folder. What is the safest first step?",
+      "options": ["Test it on a small copy of the data and review the results", "Run it on every production file immediately", "Disable backups before testing", "Allow it to run with unrestricted administrator rights"],
+      "answer": 0,
+      "explanation": "Testing in a controlled location helps catch script errors before they affect production data."
+    },
+    {
+      "id": "q109",
+      "domain": "Security",
+      "objective": "2.4",
+      "prompt": "A security tool detects a suspicious process on one workstation. What action helps contain a possible endpoint threat?",
+      "options": ["Isolate the affected endpoint according to incident procedure", "Disable security monitoring across the company", "Copy the suspicious file to every workstation", "Delete the incident alert without review"],
+      "answer": 0,
+      "explanation": "Isolating a suspected endpoint can limit spread while the security team investigates and follows the incident response plan."
+    },
+    {
+      "id": "q110",
+      "domain": "Security",
+      "objective": "2.8",
+      "prompt": "A company phone stores confidential email. Which TWO controls help protect its data if it is lost? (Select TWO.)",
+      "options": ["Enable device encryption", "Require a strong screen lock", "Disable OS and application updates", "Allow unrestricted USB debugging"],
+      "answer": [0, 1],
+      "explanation": "Device encryption protects stored data, and a strong screen lock helps prevent casual or unauthorized access."
     }
   ]
 }

@@ -1,13 +1,43 @@
 import { useState } from "react";
 import styles from "./ExamSetup.module.css";
 
+const modes = [
+  {
+    id: "quick10",
+    icon: "✦",
+    title: "Mini mode",
+    description: "A random set of 10 questions from the full bank.",
+  },
+  {
+    id: "quick30",
+    icon: "▤",
+    title: "Small mode",
+    description: "A random set of 30 questions from the full bank.",
+  },
+  {
+    id: "study",
+    icon: "✳",
+    title: "Study mode",
+    description:
+      "A random set of 90 questions from the bank, with answers and explanations as you go.",
+  },
+  {
+    id: "exam",
+    icon: "◷",
+    title: "Exam mode",
+    description:
+      "A random set of 90 questions from the bank, followed by your score and review.",
+  },
+];
+
 export default function ExamSetup({
   exams,
   selectedExamId,
   onSelectExam,
   onStart,
 }) {
-  const [mode, setMode] = useState("study");
+  const [mode, setMode] = useState("quick10");
+  const selectedMode = modes.find((item) => item.id === mode);
 
   return (
     <section className={styles.setup}>
@@ -33,7 +63,7 @@ export default function ExamSetup({
                 {exam.name.replace("CompTIA ", "")}
               </span>
               <span className={styles.examMeta}>
-                {exam.questionCount} questions · {exam.domains.length} domains
+                {exam.questionCount} in bank · {exam.domains.length} domains
               </span>
             </span>
             <span className={styles.check} aria-hidden="true">
@@ -45,50 +75,29 @@ export default function ExamSetup({
 
       <p className={styles.sectionLabel}>Mode</p>
       <div className={styles.modeGrid}>
-        <button
-          aria-pressed={mode === "study"}
-          className={`${styles.modeCard} ${mode === "study" ? styles.modeSelected : ""}`}
-          onClick={() => setMode("study")}
-          type="button"
-        >
-          <span
-            className={`${styles.modeIcon} ${styles.studyIcon}`}
-            aria-hidden="true"
+        {modes.map((item, index) => (
+          <button
+            aria-pressed={mode === item.id}
+            className={`${styles.modeCard} ${mode === item.id ? styles.modeSelected : ""}`}
+            key={item.id}
+            onClick={() => setMode(item.id)}
+            type="button"
           >
-            ✳
-          </span>
-          <span className={styles.modeCopy}>
-            <span className={styles.modeTitle}>Study mode</span>
-            <span className={styles.modeDescription}>
-              See the answer and explanation after each question.
+            <span
+              className={`${styles.modeIcon} ${index === 2 ? styles.studyIcon : styles.examModeIcon}`}
+              aria-hidden="true"
+            >
+              {item.icon}
             </span>
-          </span>
-          <span className={styles.check} aria-hidden="true">
-            {mode === "study" ? "✓" : ""}
-          </span>
-        </button>
-        <button
-          aria-pressed={mode === "exam"}
-          className={`${styles.modeCard} ${mode === "exam" ? styles.modeSelected : ""}`}
-          onClick={() => setMode("exam")}
-          type="button"
-        >
-          <span
-            className={`${styles.modeIcon} ${styles.examModeIcon}`}
-            aria-hidden="true"
-          >
-            ◷
-          </span>
-          <span className={styles.modeCopy}>
-            <span className={styles.modeTitle}>Exam mode</span>
-            <span className={styles.modeDescription}>
-              Answer first. Review everything at the end.
+            <span className={styles.modeCopy}>
+              <span className={styles.modeTitle}>{item.title}</span>
+              <span className={styles.modeDescription}>{item.description}</span>
             </span>
-          </span>
-          <span className={styles.check} aria-hidden="true">
-            {mode === "exam" ? "✓" : ""}
-          </span>
-        </button>
+            <span className={styles.check} aria-hidden="true">
+              {mode === item.id ? "✓" : ""}
+            </span>
+          </button>
+        ))}
       </div>
 
       <div className={styles.startRow}>
@@ -98,7 +107,7 @@ export default function ExamSetup({
           onClick={() => onStart(mode)}
           type="button"
         >
-          Start {mode === "study" ? "study mode" : "exam mode"}
+          Start {selectedMode.title}
           <span aria-hidden="true">→</span>
         </button>
       </div>

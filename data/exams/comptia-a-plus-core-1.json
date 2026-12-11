@@ -947,6 +947,536 @@
       ],
       "answer": 3,
       "explanation": "Worn or dirty pickup rollers can pull paper unevenly and cause repeated jams."
+    },
+    {
+      "id": "q081",
+      "domain": "Mobile Devices",
+      "objective": "1.3",
+      "prompt": "A technician needs to give a laptop internet access through a phone using a USB cable. Which phone feature should be enabled?",
+      "options": [
+        "USB tethering",
+        "Airplane mode",
+        "NFC pairing",
+        "Screen mirroring"
+      ],
+      "answer": 0,
+      "explanation": "USB tethering shares a phone's mobile data connection with a connected computer over USB."
+    },
+    {
+      "id": "q082",
+      "domain": "Mobile Devices",
+      "objective": "1.1",
+      "prompt": "A laptop touchscreen does not register finger or stylus input, but its display image is normal. Which component should be checked first?",
+      "options": [
+        "The digitizer and its connection",
+        "The wireless antenna",
+        "The cooling fan",
+        "The webcam shutter"
+      ],
+      "answer": 0,
+      "explanation": "The digitizer detects touch or stylus input; a faulty digitizer or loose connection can leave the display working while touch fails."
+    },
+    {
+      "id": "q083",
+      "domain": "Networking",
+      "objective": "2.1",
+      "prompt": "A workstation can communicate with devices on its local subnet but cannot reach a public IP address. Which network setting should be checked first?",
+      "options": [
+        "Default gateway",
+        "Screen resolution",
+        "Printer driver",
+        "Bluetooth profile"
+      ],
+      "answer": 0,
+      "explanation": "Traffic destined for another network is sent to the default gateway, so an incorrect or missing gateway can prevent internet access while local communication still works."
+    },
+    {
+      "id": "q084",
+      "domain": "Networking",
+      "objective": "2.2",
+      "prompt": "A small office is securing a wireless network. Which TWO changes provide a strong baseline for its access point? (Select TWO.)",
+      "options": [
+        "Use WPA3-Personal with a unique passphrase",
+        "Broadcast the administrator password in the lobby",
+        "Disable WPS if it is not needed",
+        "Use WEP so older devices can connect"
+      ],
+      "answer": [0, 2],
+      "explanation": "WPA3-Personal with a strong unique passphrase protects wireless traffic, and disabling unused WPS removes an additional setup method that could be abused."
+    },
+    {
+      "id": "q085",
+      "domain": "Networking",
+      "objective": "2.6",
+      "prompt": "A technician wants to confirm that a computer's local TCP/IP stack can respond before investigating its network cable. Which address should be pinged?",
+      "options": [
+        "127.0.0.1",
+        "255.255.255.255",
+        "The public DNS root address",
+        "The printer's MAC address"
+      ],
+      "answer": 0,
+      "explanation": "The IPv4 loopback address 127.0.0.1 tests the local TCP/IP stack without sending traffic over the physical network."
+    },
+    {
+      "id": "q086",
+      "domain": "Hardware",
+      "objective": "3.4",
+      "prompt": "A technician is choosing a solid-state drive that communicates over PCIe using the NVMe protocol. Which connector is commonly used for this drive in a client PC?",
+      "options": [
+        "M.2 socket",
+        "RJ-45 port",
+        "DIMM slot",
+        "SATA power connector only"
+      ],
+      "answer": 0,
+      "explanation": "Many client systems use an M.2 socket for compact PCIe NVMe SSDs; the motherboard must support the drive's interface and keying."
+    },
+    {
+      "id": "q087",
+      "domain": "Hardware",
+      "objective": "3.6",
+      "prompt": "Before installing a graphics card that requires two PCIe power plugs, which TWO checks should the technician make? (Select TWO.)",
+      "options": [
+        "Confirm the power supply has enough capacity for the system",
+        "Confirm the case has a working microphone jack",
+        "Confirm the power supply has the required PCIe power connectors",
+        "Confirm the monitor supports Bluetooth"
+      ],
+      "answer": [0, 2],
+      "explanation": "The power supply needs sufficient capacity and the correct PCIe power connectors for the card."
+    },
+    {
+      "id": "q088",
+      "domain": "Hardware",
+      "objective": "3.3",
+      "prompt": "A desktop has two memory modules and should run them in dual-channel mode. Which installation guidance should the technician follow?",
+      "options": [
+        "Use the motherboard manual's recommended paired DIMM slots",
+        "Install both modules in the same DIMM slot",
+        "Place one module in a PCIe slot",
+        "Disable memory channels in the operating system"
+      ],
+      "answer": 0,
+      "explanation": "The recommended slot pair varies by motherboard, so the system manual identifies the correct DIMM slots for dual-channel operation."
+    },
+    {
+      "id": "q089",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1",
+      "prompt": "Several isolated application environments run on one operating system and share its kernel. Which technology best describes them?",
+      "options": [
+        "Containers",
+        "Type 1 hypervisors",
+        "SAN volumes",
+        "Thin clients"
+      ],
+      "answer": 0,
+      "explanation": "Containers isolate applications and their dependencies while sharing the host operating system kernel."
+    },
+    {
+      "id": "q090",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.5",
+      "prompt": "A technician needs to locate a break in a long Ethernet cable run. Which tool is designed to find the distance and location of the cable fault?",
+      "options": [
+        "Time-domain reflectometer (TDR)",
+        "Loopback plug",
+        "Tone generator without a probe",
+        "Cable crimper"
+      ],
+      "answer": 0,
+      "explanation": "A TDR sends a signal through a cable and uses reflections to estimate the distance to a break or other fault."
+    },
+    {
+      "id": "q091",
+      "type": "performance",
+      "domain": "Networking",
+      "objective": "2.6",
+      "prompt": "Complete the wireless settings for the office access point.",
+      "scenario": "A small business is replacing its access point. Employees need a secure staff network, while visitors must have internet access without reaching office computers. All staff devices support WPA3-Personal.",
+      "exhibit": "Requirements\nStaff network name: Northstar-Staff\nGuest access: internet only\nWireless security: strongest option supported by current client devices",
+      "tasks": [
+        {
+          "id": "ssid",
+          "prompt": "Choose the staff network name.",
+          "options": ["Northstar-Guest", "Northstar-Staff", "Office-Open"],
+          "answer": 1
+        },
+        {
+          "id": "security",
+          "prompt": "Choose the wireless security setting.",
+          "options": ["WEP", "WPA2-Personal", "WPA3-Personal"],
+          "answer": 2
+        },
+        {
+          "id": "guest",
+          "prompt": "Choose how to configure visitor access.",
+          "options": ["Place guests on the staff LAN", "Enable an isolated guest network", "Disable wireless encryption"],
+          "answer": 1
+        }
+      ],
+      "explanation": "Use the requested staff SSID, choose WPA3-Personal when all clients support it, and isolate guest traffic from the staff LAN."
+    },
+    {
+      "id": "q092",
+      "type": "performance",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.5",
+      "prompt": "Diagnose the workstation's loss of network access and select the best next actions.",
+      "scenario": "A newly installed workstation can see the office Wi-Fi but cannot open internal or public sites. Other devices are working normally.",
+      "exhibit": "ipconfig /all\nIPv4 Address: 169.254.18.42\nDHCP Enabled: Yes\nDefault Gateway: (blank)",
+      "tasks": [
+        {
+          "id": "cause",
+          "prompt": "Select the most likely cause.",
+          "options": ["The workstation did not receive a DHCP lease", "The monitor has the wrong resolution", "The DNS cache is full"],
+          "answer": 0
+        },
+        {
+          "id": "first",
+          "prompt": "Choose a useful first check.",
+          "options": ["Replace the system board", "Check the wireless link and DHCP service or scope", "Change the browser homepage"],
+          "answer": 1
+        },
+        {
+          "id": "verify",
+          "prompt": "Choose a command to request a fresh DHCP lease after fixing the issue.",
+          "options": ["ipconfig /renew", "format c:", "net user"],
+          "answer": 0
+        }
+      ],
+      "explanation": "An APIPA address indicates that the client did not obtain a DHCP lease. Restore DHCP connectivity, renew the lease, and verify that the client receives valid addressing."
+    },
+    {
+      "id": "q093",
+      "type": "performance",
+      "domain": "Hardware",
+      "objective": "3.4",
+      "prompt": "Select a storage layout that meets the file-server requirements.",
+      "scenario": "A small file server has two identical 4 TB drives. The owner wants the server to remain available after either one drive fails and needs about 4 TB of usable capacity.",
+      "exhibit": "Available drives: 2 × 4 TB\nRequired fault tolerance: survive one drive failure\nTarget usable capacity: approximately 4 TB",
+      "tasks": [
+        {
+          "id": "raid",
+          "prompt": "Choose the RAID level.",
+          "options": ["RAID 0", "RAID 1", "RAID 5"],
+          "answer": 1
+        },
+        {
+          "id": "drives",
+          "prompt": "Choose the minimum number of drives for this layout.",
+          "options": ["One", "Two", "Three"],
+          "answer": 1
+        },
+        {
+          "id": "backup",
+          "prompt": "Choose the best statement about backups.",
+          "options": ["Mirroring replaces the need for backups", "Keep independent backups because RAID is not a backup", "Back up only after a drive fails"],
+          "answer": 1
+        }
+      ],
+      "explanation": "RAID 1 mirrors data across two drives, providing about half the raw capacity and continued operation after one drive fails. It does not replace independent backups."
+    },
+    {
+      "id": "q094",
+      "type": "performance",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.6",
+      "prompt": "Match each printer symptom with the most likely component to inspect.",
+      "scenario": "A help desk has three open printer tickets. The laser printer uses toner and a drum, while the office inkjet uses liquid ink.",
+      "exhibit": "Ticket A: toner smears when the page is touched\nTicket B: a dark vertical streak repeats down every page\nTicket C: inkjet text is faded and has missing lines",
+      "tasks": [
+        {
+          "id": "ticketA",
+          "prompt": "Ticket A — toner smears on the page.",
+          "options": ["Fuser assembly", "Paper pickup roller", "Ink reservoir"],
+          "answer": 0
+        },
+        {
+          "id": "ticketB",
+          "prompt": "Ticket B — a repeated vertical streak appears.",
+          "options": ["Wireless antenna", "Drum or toner cartridge", "Duplexer"],
+          "answer": 1
+        },
+        {
+          "id": "ticketC",
+          "prompt": "Ticket C — faded inkjet text has gaps.",
+          "options": ["Printhead condition or ink level", "Laser fuser temperature", "Ethernet transceiver"],
+          "answer": 0
+        }
+      ],
+      "explanation": "The fuser bonds toner to the page, a damaged drum or cartridge can create repeating streaks, and low ink or clogged nozzles can fade inkjet output."
+    },
+    {
+      "id": "q095",
+      "type": "performance",
+      "domain": "Hardware",
+      "objective": "3.6",
+      "prompt": "Choose a compatible power supply for the graphics-card upgrade.",
+      "scenario": "A workstation is being upgraded with a graphics card whose manufacturer recommends a 750 W power supply and two PCIe 8-pin power connectors.",
+      "exhibit": "Candidate PSU A: 650 W; one PCIe 8-pin connector\nCandidate PSU B: 750 W; two PCIe 8-pin connectors\nCandidate PSU C: 850 W; no PCIe graphics connectors",
+      "tasks": [
+        {
+          "id": "psu",
+          "prompt": "Select the appropriate power supply.",
+          "options": ["Candidate PSU A", "Candidate PSU B", "Candidate PSU C"],
+          "answer": 1
+        },
+        {
+          "id": "check",
+          "prompt": "Select the additional compatibility check before installation.",
+          "options": ["Confirm case clearance and card length", "Confirm the keyboard is wireless", "Confirm the printer has duplexing"],
+          "answer": 0
+        },
+        {
+          "id": "cabling",
+          "prompt": "Select the safe power connection.",
+          "options": ["Use the PSU's required PCIe connectors", "Use a SATA data cable as a power adapter", "Leave one connector unplugged"],
+          "answer": 0
+        }
+      ],
+      "explanation": "The selected supply meets the manufacturer's capacity recommendation and has the required PCIe connectors. Check physical clearance and use the correct power leads."
+    },
+    {
+      "id": "q096",
+      "type": "performance",
+      "domain": "Mobile Devices",
+      "objective": "1.2",
+      "prompt": "Set up the laptop and dock using the user's requirements.",
+      "scenario": "A hybrid employee needs one-cable docking for two external displays, wired Ethernet, and USB peripherals. The laptop and dock both support Thunderbolt 4.",
+      "exhibit": "Laptop: Thunderbolt 4 over USB-C\nDock: Thunderbolt 4; dual-display support; Ethernet; USB-A\nPower adapter: included with the dock",
+      "tasks": [
+        {
+          "id": "link",
+          "prompt": "Choose the cable connection between the laptop and dock.",
+          "options": ["Thunderbolt 4 USB-C port", "3.5 mm audio jack", "RJ-11 modem port"],
+          "answer": 0
+        },
+        {
+          "id": "power",
+          "prompt": "Choose how to power the dock for full operation.",
+          "options": ["Connect its included power adapter", "Use a passive audio cable", "Connect it to the monitor's USB hub only"],
+          "answer": 0
+        },
+        {
+          "id": "network",
+          "prompt": "Choose where to connect the wired network cable.",
+          "options": ["Dock's Ethernet port", "Dock's audio output", "Laptop's display connector"],
+          "answer": 0
+        }
+      ],
+      "explanation": "A compatible Thunderbolt 4 connection supports the dock link, the dock's adapter supplies power, and its Ethernet port provides wired networking."
+    },
+    {
+      "id": "q097",
+      "type": "performance",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2",
+      "prompt": "Match each cloud requirement to the service model that best fits.",
+      "scenario": "A company is comparing cloud services for three different needs. In each case, select the service model that gives the customer the described level of control.",
+      "exhibit": "Need A: rent virtual machines and manage the operating systems\nNeed B: deploy code to a managed runtime without managing servers\nNeed C: use a provider-managed email application through a browser",
+      "tasks": [
+        {
+          "id": "needA",
+          "prompt": "Need A — virtual machines with customer-managed operating systems.",
+          "options": ["SaaS", "PaaS", "IaaS"],
+          "answer": 2
+        },
+        {
+          "id": "needB",
+          "prompt": "Need B — managed application development runtime.",
+          "options": ["PaaS", "IaaS", "SaaS"],
+          "answer": 0
+        },
+        {
+          "id": "needC",
+          "prompt": "Need C — provider-managed email application.",
+          "options": ["IaaS", "SaaS", "PaaS"],
+          "answer": 1
+        }
+      ],
+      "explanation": "IaaS provides infrastructure to manage, PaaS provides a managed platform for deploying applications, and SaaS delivers a complete application."
+    },
+    {
+      "id": "q098",
+      "type": "performance",
+      "domain": "Networking",
+      "objective": "2.8",
+      "prompt": "Choose the right tool for each cabling job.",
+      "scenario": "A technician is cleaning up an office patch panel and needs to identify an unlabeled cable, verify a newly terminated cable, and locate a break in a long run.",
+      "exhibit": "The technician has a toner probe, a cable tester, and a time-domain reflectometer (TDR).",
+      "tasks": [
+        {
+          "id": "identify",
+          "prompt": "Identify which patch-panel cable reaches a specific wall jack.",
+          "options": ["Toner probe", "Cable crimper", "Loopback plug"],
+          "answer": 0
+        },
+        {
+          "id": "verify",
+          "prompt": "Check wire continuity and pinout after termination.",
+          "options": ["Cable tester", "Wi-Fi analyzer", "Punchdown tool"],
+          "answer": 0
+        },
+        {
+          "id": "locate",
+          "prompt": "Estimate the distance to a break in a long cable.",
+          "options": ["TDR", "Crimper", "Toner probe only"],
+          "answer": 0
+        }
+      ],
+      "explanation": "A toner probe traces a cable, a cable tester checks wiring and continuity, and a TDR estimates the distance to a cable fault."
+    },
+    {
+      "id": "q099",
+      "type": "performance",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.1",
+      "prompt": "Work through the safe diagnosis of the overheating workstation.",
+      "scenario": "A workstation shuts down during video rendering. The case is unusually hot, the CPU fan is not spinning, and dust is blocking the front intake.",
+      "exhibit": "Observed: CPU fan not spinning\nObserved: intake vents blocked by dust\nSymptom: thermal shutdown during heavy workload",
+      "tasks": [
+        {
+          "id": "first",
+          "prompt": "Choose the first safe action.",
+          "options": ["Power down the system before service", "Increase the workload to reproduce the shutdown", "Spray liquid cleaner into the running case"],
+          "answer": 0
+        },
+        {
+          "id": "repair",
+          "prompt": "Choose the most direct repair.",
+          "options": ["Clear the intake and replace or reconnect the failed CPU fan", "Replace the wireless access point", "Disable the system clock"],
+          "answer": 0
+        },
+        {
+          "id": "verify",
+          "prompt": "Choose the best verification step.",
+          "options": ["Confirm fan operation and monitor temperature under load", "Check only the desktop wallpaper", "Disconnect all case fans"],
+          "answer": 0
+        }
+      ],
+      "explanation": "Power the system down before servicing it, restore airflow and CPU cooling, then verify stable temperatures while the workstation is under a representative load."
+    },
+    {
+      "id": "q100",
+      "type": "performance",
+      "domain": "Hardware",
+      "objective": "3.3",
+      "prompt": "Select the memory modules and slots for the laptop upgrade.",
+      "scenario": "A laptop has two replaceable memory slots and supports DDR5 SODIMMs. The user wants a matched 32 GB dual-channel configuration.",
+      "exhibit": "Supported memory: DDR5 SODIMM\nSlots: two; dual-channel capable\nTarget capacity: 32 GB total",
+      "tasks": [
+        {
+          "id": "formfactor",
+          "prompt": "Choose the supported memory form factor.",
+          "options": ["DIMM", "DDR5 SODIMM", "PCIe card"],
+          "answer": 1
+        },
+        {
+          "id": "capacity",
+          "prompt": "Choose the matched module pair for the target capacity.",
+          "options": ["One 8 GB module", "Two 16 GB modules", "Two 4 GB modules"],
+          "answer": 1
+        },
+        {
+          "id": "slots",
+          "prompt": "Choose where to install the pair.",
+          "options": ["Use both supported slots as described in the service manual", "Install both modules in one slot", "Place one module in the M.2 socket"],
+          "answer": 0
+        }
+      ],
+      "explanation": "Use compatible DDR5 SODIMMs, a matched pair totaling 32 GB, and the laptop's two memory slots to enable the supported dual-channel configuration."
+    },
+    {
+      "id": "q101",
+      "domain": "Networking",
+      "objective": "2.4",
+      "prompt": "Which DNS record maps a hostname directly to an IPv6 address?",
+      "options": ["A", "AAAA", "MX", "TXT"],
+      "answer": 1,
+      "explanation": "An AAAA record maps a hostname to an IPv6 address; an A record is used for IPv4."
+    },
+    {
+      "id": "q102",
+      "domain": "Hardware",
+      "objective": "3.2",
+      "prompt": "A technician needs to carry digital video and audio from a PC to a television over one cable. Which interface is a common choice?",
+      "options": ["HDMI", "RJ-11", "PS/2", "SATA"],
+      "answer": 0,
+      "explanation": "HDMI carries digital audio and video over one connection."
+    },
+    {
+      "id": "q103",
+      "domain": "Hardware",
+      "objective": "3.5",
+      "prompt": "Which firmware interface supports Secure Boot on a modern PC?",
+      "options": ["UEFI", "VGA BIOS extension only", "POST card", "PXE cable"],
+      "answer": 0,
+      "explanation": "UEFI provides Secure Boot support to verify trusted boot components."
+    },
+    {
+      "id": "q104",
+      "domain": "Hardware",
+      "objective": "3.3",
+      "prompt": "Which memory feature can detect and correct certain common memory errors?",
+      "options": ["ECC", "XMP", "SODIMM", "DIMM heat spreader"],
+      "answer": 0,
+      "explanation": "Error-correcting code (ECC) memory can detect and correct certain memory errors, depending on the system and error type."
+    },
+    {
+      "id": "q105",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2",
+      "prompt": "A cloud service automatically adds compute capacity during a sales event and removes it when demand falls. Which cloud characteristic is being used?",
+      "options": ["Rapid elasticity", "Data sovereignty", "Cold storage", "Multitenancy only"],
+      "answer": 0,
+      "explanation": "Rapid elasticity lets cloud resources scale up or down as demand changes."
+    },
+    {
+      "id": "q106",
+      "domain": "Mobile Devices",
+      "objective": "1.1",
+      "prompt": "A phone's battery is swollen and has lifted the display. What should the technician do first?",
+      "options": ["Stop using and charging the phone, then arrange safe battery service", "Press the display back into place", "Puncture the battery to release pressure", "Run a battery calibration app"],
+      "answer": 0,
+      "explanation": "A swollen lithium-ion battery is a safety hazard. Stop using and charging the device and follow safe service and disposal procedures."
+    },
+    {
+      "id": "q107",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.2",
+      "prompt": "A storage diagnostic reports increasing reallocated sectors on a hard drive. Which TWO actions are appropriate? (Select TWO.)",
+      "options": ["Back up important data promptly", "Ignore the report until the drive becomes inaccessible", "Plan to replace the failing drive", "Run repeated defragmentation as the repair"],
+      "answer": [0, 2],
+      "explanation": "Increasing reallocated sectors can indicate a failing drive. Preserve data and replace the drive rather than relying on defragmentation."
+    },
+    {
+      "id": "q108",
+      "domain": "Networking",
+      "objective": "2.4",
+      "prompt": "A printer should keep the same IPv4 address, but the administrator wants addresses managed centrally by DHCP. What should be configured?",
+      "options": ["DHCP reservation", "New MX record", "NAT loopback", "IPv6 link-local address"],
+      "answer": 0,
+      "explanation": "A DHCP reservation assigns a consistent address to a device based on its network identifier while keeping address management centralized."
+    },
+    {
+      "id": "q109",
+      "domain": "Hardware and Network Troubleshooting",
+      "objective": "5.5",
+      "prompt": "Users can open a file server by IP address but not by its hostname. Which service should the technician investigate first?",
+      "options": ["DNS", "NTP", "NFC", "PoE"],
+      "answer": 0,
+      "explanation": "DNS resolves hostnames to IP addresses, so name-resolution failures can prevent access by hostname while IP connectivity still works."
+    },
+    {
+      "id": "q110",
+      "domain": "Networking",
+      "objective": "2.6",
+      "prompt": "A SOHO router must provide power to a ceiling-mounted access point using its Ethernet cable. Which TWO requirements must be met? (Select TWO.)",
+      "options": ["The router or an injector must support PoE", "The cable must be connected to an audio port", "The access point must support the supplied PoE standard", "The access point must use a dial-up modem"],
+      "answer": [0, 2],
+      "explanation": "Power over Ethernet requires a compatible power source and a compatible powered device using a supported PoE standard."
     }
   ]
 }

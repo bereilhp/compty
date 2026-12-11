@@ -148,6 +148,13 @@
   font-size: 10px;
 }
 
+.performanceTag {
+  color: #8a7359;
+  font-size: 8px;
+  font-weight: 750;
+  letter-spacing: 0.7px;
+}
+
 .resultPill {
   margin-left: auto;
   padding: 5px 8px;
@@ -193,6 +200,57 @@
   color: #929a98;
 }
 
+.performanceReviewList {
+  display: grid;
+  gap: 8px;
+  margin-top: 13px;
+}
+
+.reviewScenario {
+  display: grid;
+  gap: 5px;
+  margin: 12px 0;
+  padding: 12px 13px;
+  border-radius: 7px;
+  background: #f5f7f1;
+  color: #536061;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.scenarioReviewLabel {
+  color: #638077;
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.performanceReviewTask {
+  padding: 12px 13px;
+  border: 1px solid #e8e7e1;
+  border-radius: 7px;
+  background: #fffefa;
+}
+
+.performancePartCorrect {
+  border-color: #d3e2d5;
+  background: #f7faf6;
+}
+
+.performancePartReview {
+  border-color: #edddd5;
+  background: #fdf9f6;
+}
+
+.performanceReviewPrompt {
+  margin-bottom: 8px;
+  color: #394747;
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1.45;
+}
+
 .goodAnswer {
   color: #367153;
 }
@@ -218,8 +276,8 @@
 
   .summaryCard {
     flex-wrap: wrap;
-    gap: 20px 24px;
-    padding: 20px;
+    gap: 18px 20px;
+    padding: 18px;
   }
 
   .summaryDivider {
@@ -228,6 +286,7 @@
 
   .reviewTopline {
     flex-wrap: wrap;
+    gap: 8px;
   }
 
   .resultPill {
@@ -237,5 +296,22 @@
   .answerLine {
     flex-direction: column;
     gap: 2px;
+  }
+
+  .answerLabel {
+    flex: initial;
+  }
+
+  .reviewCard {
+    padding: 16px;
+  }
+
+  .reviewHeading {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .answerLine > span:last-child {
+    overflow-wrap: anywhere;
   }
 }
