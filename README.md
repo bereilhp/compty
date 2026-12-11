@@ -13,6 +13,15 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
+## Available exams
+
+| Exam | Code | Objectives | Practice questions |
+| --- | --- | --- | ---: |
+| CompTIA A+ Core 1 | 220-1201 | V15 | 80 |
+
+Core 1 questions cover Mobile Devices, Networking, Hardware, Virtualization and
+Cloud Computing, and Hardware and Network Troubleshooting.
+
 ## Question bank
 
 Exam details live in `data/exams/index.json`; each exam points to a JSON question
