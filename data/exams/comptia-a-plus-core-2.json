@@ -1,0 +1,1057 @@
+{
+  "examId": "comptia-a-plus-core-2",
+  "source": "Original practice questions written against the published CompTIA A+ Core 2 (220-1202) V15 objectives. These are not real exam questions and are not affiliated with CompTIA.",
+  "objectivesUrl": "https://lecbyo.files.cmp.optimizely.com/download/cefedfb2b8a511ef809306d06d323538",
+  "questions": [
+    {
+      "id": "q001",
+      "domain": "Operating Systems",
+      "objective": "1.1",
+      "prompt": "A USB drive must work on both Windows and macOS and store files larger than 4 GB. Which filesystem is the best fit?",
+      "options": ["NTFS", "exFAT", "ext4", "ReFS"],
+      "answer": 1,
+      "explanation": "exFAT supports large files and broad compatibility across modern desktop operating systems."
+    },
+    {
+      "id": "q002",
+      "domain": "Operating Systems",
+      "objective": "1.1",
+      "prompt": "A Linux workstation is configured with ext4. Which operating system is designed to use APFS natively?",
+      "options": ["Chrome OS", "Windows", "macOS", "Android"],
+      "answer": 2,
+      "explanation": "Apple File System (APFS) is the native filesystem used by modern macOS systems."
+    },
+    {
+      "id": "q003",
+      "domain": "Operating Systems",
+      "objective": "1.1",
+      "prompt": "A tablet can no longer receive security updates from its vendor. What is the primary concern?",
+      "options": [
+        "The device may be exposed to unpatched vulnerabilities",
+        "Its screen resolution will automatically decrease",
+        "It will stop supporting Wi-Fi",
+        "Its storage will switch to read-only"
+      ],
+      "answer": 0,
+      "explanation": "An end-of-life device may no longer receive fixes for newly discovered vulnerabilities."
+    },
+    {
+      "id": "q004",
+      "domain": "Operating Systems",
+      "objective": "1.2",
+      "prompt": "A technician is installing Windows on a new PC from a USB installer. Which action starts this installation method?",
+      "options": [
+        "Run Disk Cleanup from the desktop",
+        "Create a restore point",
+        "Connect the PC to a domain",
+        "Select the USB device in the UEFI boot menu"
+      ],
+      "answer": 3,
+      "explanation": "Choosing the USB installer as the boot device starts the installation environment."
+    },
+    {
+      "id": "q005",
+      "domain": "Operating Systems",
+      "objective": "1.2",
+      "prompt": "A new workstation uses UEFI firmware and needs several partitions on a drive larger than 2 TB. Which partition scheme should be selected?",
+      "options": ["FAT32", "GPT", "MBR", "exFAT"],
+      "answer": 1,
+      "explanation": "GPT supports UEFI booting and large drives with many partitions."
+    },
+    {
+      "id": "q006",
+      "domain": "Operating Systems",
+      "objective": "1.2",
+      "prompt": "Before performing a clean OS installation on a user's computer, what should the technician do first?",
+      "options": [
+        "Remove all existing partitions",
+        "Disable the firewall",
+        "Back up the user's files and settings",
+        "Rename the computer"
+      ],
+      "answer": 2,
+      "explanation": "A clean installation can erase existing data, so user files and settings should be backed up first."
+    },
+    {
+      "id": "q007",
+      "domain": "Operating Systems",
+      "objective": "1.3",
+      "prompt": "A company needs Windows PCs to join a domain and use BitLocker. Which edition is the most suitable?",
+      "options": [
+        "Windows Pro",
+        "Windows Home",
+        "Windows N",
+        "Windows S mode only"
+      ],
+      "answer": 0,
+      "explanation": "Windows Pro includes business features such as domain join and BitLocker that are not available in Home."
+    },
+    {
+      "id": "q008",
+      "domain": "Operating Systems",
+      "objective": "1.3",
+      "prompt": "A small office has no centralized directory and each PC manages its own user accounts. Which setup describes this arrangement?",
+      "options": [
+        "A domain",
+        "A workgroup",
+        "A forest trust",
+        "A VPN concentrator"
+      ],
+      "answer": 1,
+      "explanation": "In a workgroup, each computer manages local accounts rather than relying on a central domain directory."
+    },
+    {
+      "id": "q009",
+      "domain": "Operating Systems",
+      "objective": "1.4",
+      "prompt": "A Windows application crashed, and the technician needs to review the related system and application events. Which tool should be opened?",
+      "options": [
+        "Disk Management",
+        "Task Scheduler",
+        "Event Viewer",
+        "File Explorer"
+      ],
+      "answer": 2,
+      "explanation": "Event Viewer records application and system events that can help identify the cause of a crash."
+    },
+    {
+      "id": "q010",
+      "domain": "Operating Systems",
+      "objective": "1.4",
+      "prompt": "A cleanup task should run every Friday night without a user signing in. Which Windows tool can schedule it?",
+      "options": [
+        "Device Manager",
+        "Certificate Manager",
+        "System Information",
+        "Task Scheduler"
+      ],
+      "answer": 3,
+      "explanation": "Task Scheduler can run a program or script on a recurring schedule."
+    },
+    {
+      "id": "q011",
+      "domain": "Operating Systems",
+      "objective": "1.5",
+      "prompt": "A technician needs to view a Windows PC's IP address, gateway, and DNS servers from the command line. Which command is most useful?",
+      "options": ["ipconfig /all", "format", "hostname /flush", "robocopy"],
+      "answer": 0,
+      "explanation": "ipconfig /all displays detailed network adapter configuration, including addressing and DNS information."
+    },
+    {
+      "id": "q012",
+      "domain": "Operating Systems",
+      "objective": "1.5",
+      "prompt": "Windows reports that protected system files may be damaged. Which built-in command scans and repairs them?",
+      "options": ["net use", "sfc /scannow", "pathping", "diskpart"],
+      "answer": 1,
+      "explanation": "System File Checker scans protected Windows files and attempts to repair corrupted copies."
+    },
+    {
+      "id": "q013",
+      "domain": "Operating Systems",
+      "objective": "1.6",
+      "prompt": "A technician is checking whether a suspicious file is really an executable. Which File Explorer setting should be enabled?",
+      "options": [
+        "Hide protected operating system files",
+        "Use compact view",
+        "Show file name extensions",
+        "Group files by date"
+      ],
+      "answer": 2,
+      "explanation": "Showing extensions helps reveal the true file type, including executables with misleading names."
+    },
+    {
+      "id": "q014",
+      "domain": "Operating Systems",
+      "objective": "1.6",
+      "prompt": "A laptop should hibernate when its lid is closed while it is on battery power. Where should this behavior be configured?",
+      "options": [
+        "Indexing Options",
+        "Power Options",
+        "Internet Options",
+        "Programs and Features"
+      ],
+      "answer": 1,
+      "explanation": "Power Options includes the action to take when the laptop lid is closed."
+    },
+    {
+      "id": "q015",
+      "domain": "Operating Systems",
+      "objective": "1.7",
+      "prompt": "An employee working from home needs to reach internal company resources over the internet. Which connection should the employee use?",
+      "options": [
+        "A public DNS resolver",
+        "A metered connection",
+        "A local workgroup",
+        "A VPN"
+      ],
+      "answer": 3,
+      "explanation": "A virtual private network provides an encrypted connection to the organization's private network."
+    },
+    {
+      "id": "q016",
+      "domain": "Operating Systems",
+      "objective": "1.7",
+      "prompt": "Windows asks whether a newly connected office network is public or private. The PC must discover nearby office printers. Which profile is appropriate on the trusted office LAN?",
+      "options": ["Private", "Public", "Metered", "Airplane mode"],
+      "answer": 0,
+      "explanation": "The private profile allows discovery and sharing features suited to a trusted network."
+    },
+    {
+      "id": "q017",
+      "domain": "Operating Systems",
+      "objective": "1.8",
+      "prompt": "A Mac user wants to restore a previous version of a document from a scheduled local backup. Which macOS feature is designed for this?",
+      "options": ["Spotlight", "Mission Control", "Time Machine", "Keychain"],
+      "answer": 2,
+      "explanation": "Time Machine creates backups that can be used to restore files and earlier file versions."
+    },
+    {
+      "id": "q018",
+      "domain": "Operating Systems",
+      "objective": "1.8",
+      "prompt": "A Mac technician needs to erase and reformat an external drive. Which utility should be used?",
+      "options": [
+        "Finder",
+        "Disk Utility",
+        "Keychain Access",
+        "Mission Control"
+      ],
+      "answer": 1,
+      "explanation": "Disk Utility manages storage devices, including erasing and formatting volumes."
+    },
+    {
+      "id": "q019",
+      "domain": "Operating Systems",
+      "objective": "1.9",
+      "prompt": "A Linux administrator wants to give the owner read/write access and other users read-only access to a script. Which command changes those permissions?",
+      "options": ["grep", "mount", "chmod", "apt"],
+      "answer": 2,
+      "explanation": "chmod changes file permissions on Linux systems."
+    },
+    {
+      "id": "q020",
+      "domain": "Operating Systems",
+      "objective": "1.9",
+      "prompt": "A Linux workstation is nearly out of disk space. Which command reports free and used space on mounted filesystems?",
+      "options": ["ps", "pwd", "chown", "df"],
+      "answer": 3,
+      "explanation": "df reports available and used disk space for filesystems."
+    },
+    {
+      "id": "q021",
+      "domain": "Operating Systems",
+      "objective": "1.10",
+      "prompt": "An application requires a 64-bit OS and a dedicated GPU with 4 GB of VRAM. What should the technician verify before installation?",
+      "options": [
+        "The workstation meets the application's OS and hardware requirements",
+        "The monitor supports touchscreen input",
+        "The user has a cloud storage account",
+        "The system uses a workgroup"
+      ],
+      "answer": 0,
+      "explanation": "Checking OS compatibility and required hardware before installation helps avoid unsupported or unusable deployments."
+    },
+    {
+      "id": "q022",
+      "domain": "Operating Systems",
+      "objective": "1.10",
+      "prompt": "A software vendor provides an ISO image of an installer. What is a valid way to use this package on a workstation?",
+      "options": [
+        "Rename the ISO to .exe",
+        "Mount the ISO as a virtual drive and run its installer",
+        "Copy the ISO into the Windows registry",
+        "Convert the ISO into an email attachment"
+      ],
+      "answer": 1,
+      "explanation": "Mounting an ISO exposes its contents as a virtual disc so the installer can be launched."
+    },
+    {
+      "id": "q023",
+      "domain": "Operating Systems",
+      "objective": "1.11",
+      "prompt": "A new employee needs access to a cloud email and collaboration suite. What should an administrator assign to enable the included services?",
+      "options": [
+        "A local administrator password",
+        "A static IP address",
+        "A license for the user's account",
+        "A Windows restore point"
+      ],
+      "answer": 2,
+      "explanation": "Assigning the appropriate cloud license enables the services and features included in the subscription."
+    },
+    {
+      "id": "q024",
+      "domain": "Security",
+      "objective": "2.1",
+      "prompt": "A company requires a password and a code from an authenticator app at sign-in. Which security measure is being used?",
+      "options": [
+        "Single sign-on",
+        "Multifactor authentication",
+        "File encryption",
+        "Role-based routing"
+      ],
+      "answer": 1,
+      "explanation": "A password and an authenticator app code use two different authentication factors."
+    },
+    {
+      "id": "q025",
+      "domain": "Security",
+      "objective": "2.1",
+      "prompt": "A temporary contractor needs to read one project folder but should not install software or access payroll. Which principle should guide the account's permissions?",
+      "options": [
+        "Open access",
+        "Shared administration",
+        "Least privilege",
+        "Default deny for all users"
+      ],
+      "answer": 2,
+      "explanation": "Least privilege grants only the access needed to complete assigned work."
+    },
+    {
+      "id": "q026",
+      "domain": "Security",
+      "objective": "2.1",
+      "prompt": "A secure office entrance requires a badge and prevents a second person from following the badge holder through the door. Which physical security control supports this?",
+      "options": [
+        "Access control vestibule",
+        "Motion sensor light",
+        "Equipment cable lock",
+        "Bollard"
+      ],
+      "answer": 0,
+      "explanation": "An access control vestibule helps prevent tailgating by admitting people through a controlled entry area."
+    },
+    {
+      "id": "q027",
+      "domain": "Security",
+      "objective": "2.2",
+      "prompt": "A standard Windows user tries to install a system-wide driver and receives a prompt requiring administrator approval. Which feature is prompting for elevation?",
+      "options": [
+        "BitLocker",
+        "User Account Control",
+        "File History",
+        "Windows Sandbox"
+      ],
+      "answer": 1,
+      "explanation": "User Account Control prompts for approval or administrator credentials when an action requires elevated privileges."
+    },
+    {
+      "id": "q028",
+      "domain": "Security",
+      "objective": "2.2",
+      "prompt": "A user has Read permission on an NTFS folder but only Change permission on its network share. What is the effective access when connecting over the share?",
+      "options": ["Full Control", "Change", "No access", "Read"],
+      "answer": 3,
+      "explanation": "When accessing a shared folder remotely, the more restrictive combination of share and NTFS permissions applies; Read is the effective permission."
+    },
+    {
+      "id": "q029",
+      "domain": "Security",
+      "objective": "2.2",
+      "prompt": "A technician needs to encrypt a removable USB drive used to carry work files between offices. Which Windows feature is intended for removable-drive encryption?",
+      "options": [
+        "BitLocker To Go",
+        "Windows Defender Firewall",
+        "EFS compression",
+        "Task Scheduler"
+      ],
+      "answer": 0,
+      "explanation": "BitLocker To Go encrypts removable data drives such as USB flash drives."
+    },
+    {
+      "id": "q030",
+      "domain": "Security",
+      "objective": "2.3",
+      "prompt": "A new wireless router and its clients all support WPA3. Which setting provides the strongest listed Wi-Fi protection?",
+      "options": ["WEP", "WPA with TKIP", "WPA3", "Open authentication"],
+      "answer": 2,
+      "explanation": "WPA3 is more secure than legacy WEP or TKIP-based configurations."
+    },
+    {
+      "id": "q031",
+      "domain": "Security",
+      "objective": "2.3",
+      "prompt": "A business wants its wireless access points to validate employee credentials against a central authentication service. Which protocol is commonly used for this purpose?",
+      "options": ["FTP", "RADIUS", "SNMP", "TFTP"],
+      "answer": 1,
+      "explanation": "RADIUS centralizes authentication, authorization, and accounting for network access."
+    },
+    {
+      "id": "q032",
+      "domain": "Security",
+      "objective": "2.4",
+      "prompt": "A user's files have been renamed with an unfamiliar extension and cannot be opened. A note demands payment for a decryption key. What type of malware is most likely responsible?",
+      "options": ["Adware", "Rootkit", "Ransomware", "Keylogger"],
+      "answer": 2,
+      "explanation": "Ransomware encrypts or locks data and demands payment for its recovery."
+    },
+    {
+      "id": "q033",
+      "domain": "Security",
+      "objective": "2.4",
+      "prompt": "A security team needs endpoint software that detects suspicious behavior and can isolate a compromised workstation. Which tool category best fits?",
+      "options": [
+        "EDR",
+        "Disk defragmenter",
+        "DHCP server",
+        "Password manager"
+      ],
+      "answer": 0,
+      "explanation": "Endpoint detection and response tools monitor endpoint activity and can support investigation and containment."
+    },
+    {
+      "id": "q034",
+      "domain": "Security",
+      "objective": "2.4",
+      "prompt": "A malicious process runs inside a trusted scripting tool and leaves no obvious executable file on disk. Which malware style is most consistent with this behavior?",
+      "options": [
+        "Boot sector virus",
+        "Fileless malware",
+        "Adware",
+        "Stalkerware"
+      ],
+      "answer": 1,
+      "explanation": "Fileless malware can operate through legitimate system tools and memory rather than relying on a typical installed file."
+    },
+    {
+      "id": "q035",
+      "domain": "Security",
+      "objective": "2.5",
+      "prompt": "An employee scans a QR code on a fake parking notice and is sent to a counterfeit sign-in page. What kind of social engineering attack is this?",
+      "options": [
+        "Tailgating",
+        "Shoulder surfing",
+        "Quishing",
+        "Dumpster diving"
+      ],
+      "answer": 2,
+      "explanation": "Quishing is phishing that uses a QR code to direct a victim to a malicious destination."
+    },
+    {
+      "id": "q036",
+      "domain": "Security",
+      "objective": "2.5",
+      "prompt": "A laptop connects to a wireless network with the same name as a nearby hotel network, but the access point is controlled by an attacker. What is this attack called?",
+      "options": [
+        "Evil twin",
+        "Dictionary attack",
+        "Supply chain attack",
+        "SQL injection"
+      ],
+      "answer": 0,
+      "explanation": "An evil twin impersonates a legitimate wireless network to trick nearby users into connecting."
+    },
+    {
+      "id": "q037",
+      "domain": "Security",
+      "objective": "2.6",
+      "prompt": "A technician confirms that a home office PC is infected with malware. What should be done before attempting removal?",
+      "options": [
+        "Delete random system files",
+        "Quarantine the infected system from the network",
+        "Disable the firewall",
+        "Restore all files from the latest backup immediately"
+      ],
+      "answer": 1,
+      "explanation": "Quarantining the system limits spread and external communication while the technician remediates it."
+    },
+    {
+      "id": "q038",
+      "domain": "Security",
+      "objective": "2.6",
+      "prompt": "After isolating a malware-infected workstation, what should the technician do before running a full malware scan?",
+      "options": [
+        "Re-enable file sharing",
+        "Create a new local administrator account",
+        "Update the anti-malware definitions",
+        "Connect the PC to public Wi-Fi"
+      ],
+      "answer": 2,
+      "explanation": "Updated anti-malware definitions improve the chance that the scanner can identify current threats."
+    },
+    {
+      "id": "q039",
+      "domain": "Security",
+      "objective": "2.7",
+      "prompt": "A shared workstation is often left unattended. Which setting best reduces the chance that someone can use an unlocked session?",
+      "options": [
+        "Disable automatic screen locking",
+        "Set a short inactivity timeout that requires sign-in",
+        "Allow all users to share one account",
+        "Keep the administrator account signed in"
+      ],
+      "answer": 1,
+      "explanation": "A short screen-lock timeout protects unattended sessions from unauthorized use."
+    },
+    {
+      "id": "q040",
+      "domain": "Security",
+      "objective": "2.7",
+      "prompt": "A PC is used only for a dedicated kiosk application. Which hardening action reduces unnecessary attack surface?",
+      "options": [
+        "Enable AutoRun for all removable media",
+        "Add every employee to Administrators",
+        "Disable unused services",
+        "Turn off all security updates"
+      ],
+      "answer": 2,
+      "explanation": "Disabling services that are not required reduces the number of components that could be misused."
+    },
+    {
+      "id": "q041",
+      "domain": "Security",
+      "objective": "2.8",
+      "prompt": "A company-managed phone contains confidential email. Which combination best protects its data if it is lost?",
+      "options": [
+        "Device encryption and a strong screen lock",
+        "Developer mode and sideloading",
+        "A longer display timeout and open Wi-Fi",
+        "Turning off OS updates"
+      ],
+      "answer": 0,
+      "explanation": "Device encryption protects stored data, while a screen lock helps prevent unauthorized access."
+    },
+    {
+      "id": "q042",
+      "domain": "Security",
+      "objective": "2.9",
+      "prompt": "A business is retiring hard drives that held regulated customer records. What should it request from a certified destruction vendor?",
+      "options": [
+        "A new device driver",
+        "A domain trust",
+        "A certificate of destruction",
+        "A software license key"
+      ],
+      "answer": 2,
+      "explanation": "A certificate of destruction documents that the media was disposed of through the approved process."
+    },
+    {
+      "id": "q043",
+      "domain": "Security",
+      "objective": "2.10",
+      "prompt": "A new SOHO router is being installed. Which first configuration change most directly reduces the risk from its factory credentials?",
+      "options": [
+        "Change the default administrator password",
+        "Enable remote administration from the internet",
+        "Turn on every port-forwarding rule",
+        "Disable router firmware updates"
+      ],
+      "answer": 0,
+      "explanation": "Replacing default administrative credentials prevents attackers from relying on well-known factory passwords."
+    },
+    {
+      "id": "q044",
+      "domain": "Security",
+      "objective": "2.10",
+      "prompt": "Visitors need internet access but should not reach office computers or printers. What should the administrator configure on the wireless router?",
+      "options": [
+        "A shared administrator account",
+        "A guest network isolated from the internal LAN",
+        "Port forwarding to every workstation",
+        "A hidden administrator page with no password"
+      ],
+      "answer": 1,
+      "explanation": "An isolated guest network provides internet access without placing visitors on the internal network."
+    },
+    {
+      "id": "q045",
+      "domain": "Security",
+      "objective": "2.11",
+      "prompt": "A browser warns that a sign-in site's certificate is invalid. What is the safest action?",
+      "options": [
+        "Enter the password and dismiss the warning",
+        "Disable certificate checking",
+        "Stop and verify the site and certificate before continuing",
+        "Install an extension from an unknown site"
+      ],
+      "answer": 2,
+      "explanation": "An invalid certificate may indicate a misconfiguration or interception, so the site should be verified before sending credentials."
+    },
+    {
+      "id": "q046",
+      "domain": "Software Troubleshooting",
+      "objective": "3.1",
+      "prompt": "After a new storage driver was installed, a Windows PC begins showing blue screens during startup. What is the best next step?",
+      "options": [
+        "Roll back or remove the recently installed driver",
+        "Increase the monitor refresh rate",
+        "Clear the browser cache",
+        "Create a new email profile"
+      ],
+      "answer": 0,
+      "explanation": "A failure that starts after a driver change points to the driver; rolling it back is a useful diagnostic step."
+    },
+    {
+      "id": "q047",
+      "domain": "Software Troubleshooting",
+      "objective": "3.1",
+      "prompt": "A Windows PC displays 'No operating system found' after a user moved it. What should the technician check first?",
+      "options": [
+        "The printer spooler",
+        "Boot order and whether the system drive is detected",
+        "The screen resolution",
+        "The user's cloud storage quota"
+      ],
+      "answer": 1,
+      "explanation": "A changed boot order or disconnected system drive can prevent the PC from locating its operating system."
+    },
+    {
+      "id": "q048",
+      "domain": "Software Troubleshooting",
+      "objective": "3.1",
+      "prompt": "A Windows service fails to start after a configuration change. Which tool can show related system errors and event details?",
+      "options": ["Paint", "Disk Cleanup", "Event Viewer", "Character Map"],
+      "answer": 2,
+      "explanation": "Event Viewer can provide error details about services and related system components."
+    },
+    {
+      "id": "q049",
+      "domain": "Software Troubleshooting",
+      "objective": "3.1",
+      "prompt": "A user reports that a Windows profile takes several minutes to load, but the PC is otherwise responsive. Which investigation is most relevant?",
+      "options": [
+        "Check the profile size and network path if it is a roaming profile",
+        "Replace the monitor cable",
+        "Change the desktop wallpaper",
+        "Reinstall the keyboard driver"
+      ],
+      "answer": 0,
+      "explanation": "A large or unreachable roaming profile can delay sign-in while profile data is loaded."
+    },
+    {
+      "id": "q050",
+      "domain": "Software Troubleshooting",
+      "objective": "3.1",
+      "prompt": "A Windows PC warns that it is low on memory while many applications are open. Which action is the best initial response?",
+      "options": [
+        "Open more startup applications",
+        "Close applications that are not needed and review memory use",
+        "Disable the page file",
+        "Increase screen brightness"
+      ],
+      "answer": 1,
+      "explanation": "Closing unused applications can free memory; Task Manager can help identify processes using the most RAM."
+    },
+    {
+      "id": "q051",
+      "domain": "Software Troubleshooting",
+      "objective": "3.2",
+      "prompt": "A phone app closes immediately after launch, and the developer lists a newer minimum OS version. What should be checked first?",
+      "options": [
+        "Whether the device OS meets the application's requirements",
+        "Whether NFC is enabled",
+        "Whether the SIM card is locked",
+        "Whether the wallpaper is animated"
+      ],
+      "answer": 0,
+      "explanation": "An application may fail to start if the device's operating system is below its supported version."
+    },
+    {
+      "id": "q052",
+      "domain": "Software Troubleshooting",
+      "objective": "3.2",
+      "prompt": "A user's phone battery began draining quickly after installing a navigation app. What is a useful first diagnostic step?",
+      "options": [
+        "Remove the SIM card",
+        "Review battery usage to see whether the app is running excessively",
+        "Reset all network equipment in the office",
+        "Disable the screen lock"
+      ],
+      "answer": 1,
+      "explanation": "Battery usage settings can identify an app that is consuming unusually high power in the background."
+    },
+    {
+      "id": "q053",
+      "domain": "Software Troubleshooting",
+      "objective": "3.2",
+      "prompt": "A Bluetooth headset used to connect to a phone but now fails after being paired with a laptop. What should the user try?",
+      "options": [
+        "Clear the headset pairing and pair it again with the phone",
+        "Change the phone's DNS server",
+        "Disable cellular service",
+        "Format the phone's storage"
+      ],
+      "answer": 0,
+      "explanation": "Removing a stale pairing and pairing again can resolve connection conflicts after the headset was used with another device."
+    },
+    {
+      "id": "q054",
+      "domain": "Software Troubleshooting",
+      "objective": "3.2",
+      "prompt": "A phone's display no longer rotates when the user turns it sideways. Which setting should be checked first?",
+      "options": [
+        "Mobile hotspot",
+        "Battery saver schedule",
+        "Screen rotation lock",
+        "SIM PIN"
+      ],
+      "answer": 2,
+      "explanation": "Rotation lock prevents the display from changing orientation when the device is turned."
+    },
+    {
+      "id": "q055",
+      "domain": "Software Troubleshooting",
+      "objective": "3.2",
+      "prompt": "A mobile application update fails with a message that there is not enough space. What should the user do?",
+      "options": [
+        "Free storage space and retry the update",
+        "Disable the device passcode",
+        "Change the Wi-Fi network name",
+        "Turn on developer mode"
+      ],
+      "answer": 0,
+      "explanation": "An update may need temporary space, so freeing storage can allow it to download and install."
+    },
+    {
+      "id": "q056",
+      "domain": "Software Troubleshooting",
+      "objective": "3.3",
+      "prompt": "A phone displays frequent full-screen ads after the user installed an app from an unofficial store. What is the best first action?",
+      "options": [
+        "Grant the app administrator access",
+        "Uninstall the suspicious app and scan the device",
+        "Disable all OS updates",
+        "Share the phone's hotspot password"
+      ],
+      "answer": 1,
+      "explanation": "Unexpected ads after an unofficial installation may indicate a malicious or unwanted app; remove it and scan the device."
+    },
+    {
+      "id": "q057",
+      "domain": "Software Troubleshooting",
+      "objective": "3.3",
+      "prompt": "A mobile security alert appears in a web page and urges the user to call a number to remove a virus. What should the user do?",
+      "options": [
+        "Call the number immediately",
+        "Install the app linked in the alert",
+        "Close the page without calling or installing anything",
+        "Share the alert with all contacts"
+      ],
+      "answer": 2,
+      "explanation": "Fake security warnings are a common scam; the user should avoid the provided number and download links."
+    },
+    {
+      "id": "q058",
+      "domain": "Software Troubleshooting",
+      "objective": "3.3",
+      "prompt": "A phone has unexplained high data use and sluggish response after it was jailbroken. What is the primary concern?",
+      "options": [
+        "The device may have an unauthorized app or compromised security",
+        "The camera resolution is too high",
+        "The battery is fully charged",
+        "The screen rotation setting is disabled"
+      ],
+      "answer": 0,
+      "explanation": "Jailbreaking bypasses built-in protections and can allow unauthorized software that causes unusual traffic and slowdowns."
+    },
+    {
+      "id": "q059",
+      "domain": "Software Troubleshooting",
+      "objective": "3.3",
+      "prompt": "A user finds an unfamiliar application that is sending large amounts of data and has broad access to photos and contacts. What should the technician do first?",
+      "options": [
+        "Disable device encryption",
+        "Investigate and remove the unauthorized app, then review its permissions",
+        "Add the app to the approved list",
+        "Turn off the screen lock"
+      ],
+      "answer": 1,
+      "explanation": "Unexpected network traffic and excessive permissions warrant investigating the app and removing it if it is unauthorized."
+    },
+    {
+      "id": "q060",
+      "domain": "Software Troubleshooting",
+      "objective": "3.4",
+      "prompt": "A Windows user cannot open files, and filenames have changed while a note demands payment. What is the most likely issue?",
+      "options": [
+        "A failed display driver",
+        "Ransomware infection",
+        "A stale DHCP lease",
+        "An incorrect time zone"
+      ],
+      "answer": 1,
+      "explanation": "Encrypted files and a payment demand are common signs of ransomware."
+    },
+    {
+      "id": "q061",
+      "domain": "Software Troubleshooting",
+      "objective": "3.4",
+      "prompt": "A Windows workstation shows fake antivirus alerts even when no browser is open. What should the technician do?",
+      "options": [
+        "Treat it as a possible malware infection and run a trusted security scan",
+        "Enter payment information into the alert",
+        "Disable Windows Defender",
+        "Add the alert program to startup"
+      ],
+      "answer": 0,
+      "explanation": "Persistent fake security alerts may be caused by unwanted or malicious software and should be investigated with trusted tools."
+    },
+    {
+      "id": "q062",
+      "domain": "Software Troubleshooting",
+      "objective": "3.4",
+      "prompt": "Several unrelated Windows programs are launching without user input and the PC is making unexplained outbound connections. What is the best response?",
+      "options": [
+        "Ignore the symptoms if the PC still boots",
+        "Disconnect it from the network and investigate for malware",
+        "Create a new shortcut for each application",
+        "Disable the screen saver"
+      ],
+      "answer": 1,
+      "explanation": "Unexpected program behavior and outbound traffic can indicate compromise; isolate the PC and investigate."
+    },
+    {
+      "id": "q063",
+      "domain": "Software Troubleshooting",
+      "objective": "3.4",
+      "prompt": "A user reports that their browser's home page and search provider changed without permission. Which issue should the technician investigate?",
+      "options": [
+        "Possible browser hijacker or unwanted extension",
+        "An expired DHCP reservation",
+        "A failed RAM module",
+        "A misconfigured printer queue"
+      ],
+      "answer": 0,
+      "explanation": "Unwanted changes to browser settings can be caused by a hijacker or malicious extension."
+    },
+    {
+      "id": "q064",
+      "domain": "Operational Procedures",
+      "objective": "4.1",
+      "prompt": "A technician resolves a user's login issue. Which ticket note is most useful for the next technician?",
+      "options": [
+        "A clear symptom description, troubleshooting steps, and the resolution",
+        "The user's password",
+        "A guess about who caused the problem",
+        "Only the word 'fixed'"
+      ],
+      "answer": 0,
+      "explanation": "Clear notes about the issue, work performed, and outcome support future troubleshooting and reporting."
+    },
+    {
+      "id": "q065",
+      "domain": "Operational Procedures",
+      "objective": "4.1",
+      "prompt": "An organization needs to track each computer's assigned user, warranty, and installed configuration. Which resource is intended for this information?",
+      "options": [
+        "A guest wireless SSID",
+        "A configuration management database or asset inventory",
+        "The browser history",
+        "A printer's local queue"
+      ],
+      "answer": 1,
+      "explanation": "An asset inventory or CMDB tracks devices, configuration, ownership, warranty, and related lifecycle information."
+    },
+    {
+      "id": "q066",
+      "domain": "Operational Procedures",
+      "objective": "4.2",
+      "prompt": "Before applying a major server update, what should the change record include in case the update causes an outage?",
+      "options": [
+        "A rollback plan",
+        "A list of unrelated tickets",
+        "The technician's personal email password",
+        "A promise that no issue can occur"
+      ],
+      "answer": 0,
+      "explanation": "A rollback plan describes how to return to the prior working state if the change fails."
+    },
+    {
+      "id": "q067",
+      "domain": "Operational Procedures",
+      "objective": "4.2",
+      "prompt": "A proposed firewall change could interrupt customer access. What should happen before the change is made?",
+      "options": [
+        "Apply it immediately without notifying anyone",
+        "Obtain required review and approval through the change process",
+        "Delete the existing configuration",
+        "Ask an unrelated user to test it in production"
+      ],
+      "answer": 1,
+      "explanation": "Change management calls for review, risk assessment, and approval before a potentially disruptive change."
+    },
+    {
+      "id": "q068",
+      "domain": "Operational Procedures",
+      "objective": "4.3",
+      "prompt": "A full backup was made on Sunday. On Monday, an incremental backup was made. What does Tuesday's incremental backup normally contain?",
+      "options": [
+        "Every file on the system",
+        "Changes made since Sunday's full backup",
+        "Changes made since Monday's last backup",
+        "Only deleted files"
+      ],
+      "answer": 2,
+      "explanation": "An incremental backup captures changes since the most recent backup of any type, which was Monday's incremental."
+    },
+    {
+      "id": "q069",
+      "domain": "Operational Procedures",
+      "objective": "4.3",
+      "prompt": "Which backup plan follows the 3-2-1 rule?",
+      "options": [
+        "Three copies of data, on two types of media, with one copy offsite",
+        "Three users, two passwords, and one shared account",
+        "Three local copies on the same drive",
+        "Three full backups every day with no restore test"
+      ],
+      "answer": 0,
+      "explanation": "The 3-2-1 rule calls for three copies, two types of storage, and one offsite copy."
+    },
+    {
+      "id": "q070",
+      "domain": "Operational Procedures",
+      "objective": "4.4",
+      "prompt": "A technician is handling a memory module at an ESD-safe workstation. What should the technician use to reduce electrostatic damage?",
+      "options": [
+        "A grounded ESD strap",
+        "A plastic bag from the break room",
+        "A metal screwdriver held against the module",
+        "A wool cloth"
+      ],
+      "answer": 0,
+      "explanation": "A properly grounded ESD strap equalizes electrical potential and reduces the chance of damaging sensitive components."
+    },
+    {
+      "id": "q071",
+      "domain": "Operational Procedures",
+      "objective": "4.4",
+      "prompt": "Before opening a desktop PC to replace a fan, what safety step should the technician take?",
+      "options": [
+        "Leave the PC connected to power",
+        "Disconnect the power cable",
+        "Place the PC on a wet floor",
+        "Remove the case while the PC is running"
+      ],
+      "answer": 1,
+      "explanation": "Disconnecting power before internal repairs reduces electrical and equipment hazards."
+    },
+    {
+      "id": "q072",
+      "domain": "Operational Procedures",
+      "objective": "4.5",
+      "prompt": "A damaged battery is leaking an unknown substance. Which reference should the technician consult for handling and disposal guidance?",
+      "options": [
+        "A network topology diagram",
+        "The material safety data sheet",
+        "The end-user license agreement",
+        "The computer's boot log"
+      ],
+      "answer": 1,
+      "explanation": "A material safety data sheet provides hazard, handling, and disposal information for materials."
+    },
+    {
+      "id": "q073",
+      "domain": "Operational Procedures",
+      "objective": "4.6",
+      "prompt": "A technician is preparing to send a log file to a vendor. The file may contain customer names and account details. What should happen first?",
+      "options": [
+        "Post it publicly for faster review",
+        "Review privacy and data-handling requirements and remove unnecessary sensitive data",
+        "Send it to a personal email account",
+        "Disable the customer's account"
+      ],
+      "answer": 1,
+      "explanation": "Sensitive information should be handled according to privacy requirements and minimized before sharing."
+    },
+    {
+      "id": "q074",
+      "domain": "Operational Procedures",
+      "objective": "4.6",
+      "prompt": "An employee wants to install personal game software on a company laptop. Which document defines whether this is allowed?",
+      "options": [
+        "Acceptable use policy",
+        "Disaster recovery test",
+        "Network diagram",
+        "Hardware compatibility list"
+      ],
+      "answer": 0,
+      "explanation": "An acceptable use policy describes permitted and prohibited uses of company systems."
+    },
+    {
+      "id": "q075",
+      "domain": "Operational Procedures",
+      "objective": "4.7",
+      "prompt": "A user is frustrated because a business application is unavailable. How should the technician begin the conversation?",
+      "options": [
+        "Interrupt and immediately blame the network team",
+        "Listen, acknowledge the impact, and ask focused questions",
+        "Use technical jargon to end the discussion quickly",
+        "Promise an exact fix time before investigating"
+      ],
+      "answer": 1,
+      "explanation": "Professional support starts by listening, recognizing the user's concern, and gathering relevant facts."
+    },
+    {
+      "id": "q076",
+      "domain": "Operational Procedures",
+      "objective": "4.7",
+      "prompt": "A technician must explain a required restart to a nontechnical user. Which approach is best?",
+      "options": [
+        "Explain the reason and expected impact in plain language",
+        "Read out the system event codes without context",
+        "Ask the user to search online for instructions",
+        "Restart the computer without telling the user"
+      ],
+      "answer": 0,
+      "explanation": "Clear, respectful communication helps users understand what will happen and why."
+    },
+    {
+      "id": "q077",
+      "domain": "Operational Procedures",
+      "objective": "4.8",
+      "prompt": "A technician writes a script to rename files in a shared folder. What is the safest first way to check the script's effect?",
+      "options": [
+        "Run it on every production folder immediately",
+        "Use a test folder and review the planned changes before applying them broadly",
+        "Disable backups before testing",
+        "Allow it to run with unrestricted administrator rights"
+      ],
+      "answer": 1,
+      "explanation": "Testing in a controlled location helps catch script errors before they affect production data."
+    },
+    {
+      "id": "q078",
+      "domain": "Operational Procedures",
+      "objective": "4.8",
+      "prompt": "A script uses a loop to process every file in a directory. What is the main purpose of the loop?",
+      "options": [
+        "Repeat an action for each item that matches the script's conditions",
+        "Encrypt the entire drive automatically",
+        "Replace the operating system kernel",
+        "Assign a cloud license"
+      ],
+      "answer": 0,
+      "explanation": "Loops automate repeated actions, such as applying the same operation to each file in a set."
+    },
+    {
+      "id": "q079",
+      "domain": "Operational Procedures",
+      "objective": "4.9",
+      "prompt": "A technician needs to remotely administer a Windows workstation over an untrusted network. Which practice best protects the session?",
+      "options": [
+        "Expose Remote Desktop directly with a shared weak password",
+        "Use an approved VPN and restrict remote access to authorized accounts",
+        "Disable account lockout",
+        "Allow anonymous remote logins"
+      ],
+      "answer": 1,
+      "explanation": "Using an approved VPN and limiting access to authorized users reduces the exposure of remote administration."
+    },
+    {
+      "id": "q080",
+      "domain": "Operational Procedures",
+      "objective": "4.10",
+      "prompt": "A technician uses an AI assistant to draft troubleshooting steps. What should the technician do before applying them to a customer system?",
+      "options": [
+        "Assume the output is always correct",
+        "Verify the advice against trusted documentation and company policy",
+        "Paste customer passwords into the prompt",
+        "Disable logging so the assistant can work faster"
+      ],
+      "answer": 1,
+      "explanation": "AI output can be inaccurate or inappropriate, so it should be checked against authoritative guidance and policy."
+    }
+  ]
+}
