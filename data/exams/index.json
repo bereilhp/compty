@@ -6,7 +6,7 @@
       "code": "220-1201",
       "version": "V15",
       "questionFile": "./comptia-a-plus-core-1.json",
-      "questionCount": 110,
+      "questionCount": 560,
       "domains": [
         { "name": "Mobile Devices", "percentage": 13 },
         { "name": "Networking", "percentage": 23 },
