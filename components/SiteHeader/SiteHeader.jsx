@@ -9,6 +9,7 @@ export default function SiteHeader() {
           alt=""
           className={styles.mark}
           height={30}
+          loading="eager"
           src="/icon.svg"
           width={30}
         />
