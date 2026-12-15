@@ -16,7 +16,7 @@ const modes = [
   },
   {
     id: "study",
-    icon: "✳",
+    icon: "✎",
     title: "Study mode",
     description:
       "A random set of 90 questions from the bank, with answers and explanations as you go.",
