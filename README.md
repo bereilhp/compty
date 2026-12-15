@@ -42,12 +42,7 @@ CompTIA exam questions.
 
 Exam details live in `data/exams/index.json`; each exam points to a JSON question
 bank in `data/exams/`. The project's original questions are based on the published
-exam objectives. Core 1 also includes questions from five MockTestEngine practice
-papers supplied to the project ([1](https://www.mocktestengine.com/tests/1279/pdf),
-[2](https://www.mocktestengine.com/tests/1280/pdf),
-[3](https://www.mocktestengine.com/tests/1281/pdf),
-[4](https://www.mocktestengine.com/tests/1282/pdf),
-[5](https://www.mocktestengine.com/tests/1283/pdf)); repeats are kept. See CompTIA's [Core 1 objectives](https://assets.ctfassets.net/82ripq7fjls2/1oSdlyujpaX3GrM0rir6Ge/91afb2be72785281e8fb4c0d9a70c6f4/CompTIA-A-220-1201-Exam-Objectives-3.0.pdf)
+exam objectives. See CompTIA's [Core 1 objectives](https://assets.ctfassets.net/82ripq7fjls2/1oSdlyujpaX3GrM0rir6Ge/91afb2be72785281e8fb4c0d9a70c6f4/CompTIA-A-220-1201-Exam-Objectives-3.0.pdf)
 and [Core 2 objectives](https://assets.ctfassets.net/82ripq7fjls2/6I8WL66IBa1AUovioDGrnM/f74a7eca336fd4e4c8e723a1f893086d/CompTIA-A-220-1202-Exam-Objectives-3.0.pdf).
 They are not real exam questions. CompTIA's objectives list multiple-choice and
 performance-based questions and specify a maximum of 90 questions per exam; the
