@@ -1,7 +1,7 @@
 import PracticeApp from "@/components/PracticeApp/PracticeApp";
-import examIndex from "@/data/exams/index.json";
 import core1QuestionBank from "@/data/exams/comptia-a-plus-core-1.json";
 import core2QuestionBank from "@/data/exams/comptia-a-plus-core-2.json";
+import examIndex from "@/data/exams/index.json";
 
 export default function Home() {
   return (

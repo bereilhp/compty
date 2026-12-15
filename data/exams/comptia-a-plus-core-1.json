@@ -1,6 +1,5 @@
 {
   "examId": "comptia-a-plus-core-1",
-  "source": "Questions q001–q110 are original practice questions written against the published CompTIA A+ Core 1 (220-1201) V15 objectives. Questions q111–q560 are transcribed from five user-provided MockTestEngine.com practice papers (tests 1279–1283); repeated questions are retained. These are not real CompTIA exam questions, and this independent project is not affiliated with CompTIA.",
   "objectivesUrl": "https://assets.ctfassets.net/82ripq7fjls2/1oSdlyujpaX3GrM0rir6Ge/91afb2be72785281e8fb4c0d9a70c6f4/CompTIA-A-220-1201-Exam-Objectives-3.0.pdf",
   "questions": [
     {
@@ -22,12 +21,7 @@
       "domain": "Mobile Devices",
       "objective": "1.1",
       "prompt": "Which memory form factor is designed for most modern laptops?",
-      "options": [
-        "DIMM",
-        "SODIMM",
-        "PCIe",
-        "MicroSD"
-      ],
+      "options": ["DIMM", "SODIMM", "PCIe", "MicroSD"],
       "answer": 1,
       "explanation": "SODIMMs are shorter memory modules designed for laptops and other compact systems."
     },
@@ -64,12 +58,7 @@
       "domain": "Mobile Devices",
       "objective": "1.2",
       "prompt": "Which wireless technology is intended for a very short-range tap between a phone and a payment terminal?",
-      "options": [
-        "NFC",
-        "Wi-Fi 6",
-        "Bluetooth",
-        "5G"
-      ],
+      "options": ["NFC", "Wi-Fi 6", "Bluetooth", "5G"],
       "answer": 0,
       "explanation": "Near-field communication (NFC) works over a very short distance and is commonly used for tap-to-pay."
     },
@@ -148,12 +137,7 @@
       "domain": "Networking",
       "objective": "2.1",
       "prompt": "A user must open a secure website. Which destination port is normally used for HTTPS?",
-      "options": [
-        "25",
-        "53",
-        "443",
-        "3389"
-      ],
+      "options": ["25", "53", "443", "3389"],
       "answer": 2,
       "explanation": "HTTPS normally uses TCP port 443 for encrypted web traffic."
     },
@@ -176,12 +160,7 @@
       "domain": "Networking",
       "objective": "2.1",
       "prompt": "A newly connected workstation needs an IP address and related network settings automatically. Which protocol provides them?",
-      "options": [
-        "IMAP",
-        "DHCP",
-        "SNMP",
-        "FTP"
-      ],
+      "options": ["IMAP", "DHCP", "SNMP", "FTP"],
       "answer": 1,
       "explanation": "DHCP leases IP configuration such as an address, subnet mask, gateway, and DNS servers to clients."
     },
@@ -190,12 +169,7 @@
       "domain": "Networking",
       "objective": "2.1",
       "prompt": "Which protocol and port are commonly used for encrypted command-line administration of a server?",
-      "options": [
-        "Telnet, 23",
-        "HTTP, 80",
-        "FTP, 21",
-        "SSH, 22"
-      ],
+      "options": ["Telnet, 23", "HTTP, 80", "FTP, 21", "SSH, 22"],
       "answer": 3,
       "explanation": "SSH provides encrypted remote terminal access and commonly listens on TCP port 22."
     },
@@ -204,12 +178,7 @@
       "domain": "Networking",
       "objective": "2.1",
       "prompt": "Which email protocol keeps messages synchronized with a mail server across multiple devices?",
-      "options": [
-        "POP3",
-        "IMAP",
-        "TFTP",
-        "SNMP"
-      ],
+      "options": ["POP3", "IMAP", "TFTP", "SNMP"],
       "answer": 1,
       "explanation": "IMAP keeps mail on the server and synchronizes folders and message state between clients."
     },
@@ -218,12 +187,7 @@
       "domain": "Networking",
       "objective": "2.2",
       "prompt": "A small office is replacing its router and wants the strongest modern Wi-Fi security supported by its devices. Which should it choose?",
-      "options": [
-        "WEP",
-        "Open authentication",
-        "WPA3",
-        "WPA with TKIP"
-      ],
+      "options": ["WEP", "Open authentication", "WPA3", "WPA with TKIP"],
       "answer": 2,
       "explanation": "WPA3 is the strongest option listed and improves protection over older Wi-Fi security protocols."
     },
@@ -232,12 +196,7 @@
       "domain": "Networking",
       "objective": "2.2",
       "prompt": "A user needs higher Wi-Fi throughput nearby and has a clear line of sight to the access point. Which band is often a good choice?",
-      "options": [
-        "5 GHz",
-        "AM radio",
-        "Infrared",
-        "NFC"
-      ],
+      "options": ["5 GHz", "AM radio", "Infrared", "NFC"],
       "answer": 0,
       "explanation": "The 5 GHz band commonly offers more throughput and channels at short range, though it penetrates obstacles less effectively than 2.4 GHz."
     },
@@ -246,12 +205,7 @@
       "domain": "Networking",
       "objective": "2.3",
       "prompt": "Several computers show incorrect timestamps, which causes certificate warnings. Which network service should be checked?",
-      "options": [
-        "DHCP",
-        "File sharing",
-        "Print services",
-        "NTP"
-      ],
+      "options": ["DHCP", "File sharing", "Print services", "NTP"],
       "answer": 3,
       "explanation": "Network Time Protocol (NTP) synchronizes system clocks with a trusted time source."
     },
@@ -274,12 +228,7 @@
       "domain": "Networking",
       "objective": "2.4",
       "prompt": "An administrator wants portal.example.net to point to the existing web host name shop.example.net. Which DNS record is appropriate?",
-      "options": [
-        "MX",
-        "TXT",
-        "CNAME",
-        "PTR"
-      ],
+      "options": ["MX", "TXT", "CNAME", "PTR"],
       "answer": 2,
       "explanation": "A CNAME record creates an alias that points one hostname to another canonical hostname."
     },
@@ -288,12 +237,7 @@
       "domain": "Networking",
       "objective": "2.4",
       "prompt": "Which DNS record type commonly carries an SPF policy used to help identify authorized mail senders?",
-      "options": [
-        "TXT",
-        "A",
-        "AAAA",
-        "CNAME"
-      ],
+      "options": ["TXT", "A", "AAAA", "CNAME"],
       "answer": 0,
       "explanation": "SPF policy information is published in a DNS TXT record for the sending domain."
     },
@@ -302,12 +246,7 @@
       "domain": "Networking",
       "objective": "2.4",
       "prompt": "A switch administrator wants to separate guest Wi-Fi traffic from internal office traffic while using the same physical switch. What should be configured?",
-      "options": [
-        "A VPN client",
-        "A DHCP lease",
-        "A VLAN",
-        "An MX record"
-      ],
+      "options": ["A VPN client", "A DHCP lease", "A VLAN", "An MX record"],
       "answer": 2,
       "explanation": "VLANs logically separate broadcast domains on shared switching infrastructure."
     },
@@ -330,12 +269,7 @@
       "domain": "Networking",
       "objective": "2.5",
       "prompt": "An access point must be installed in a ceiling where there is no nearby power outlet. Which feature can supply power over its Ethernet cable?",
-      "options": [
-        "NFC",
-        "DSL",
-        "VLAN tagging",
-        "PoE"
-      ],
+      "options": ["NFC", "DSL", "VLAN tagging", "PoE"],
       "answer": 3,
       "explanation": "Power over Ethernet (PoE) can carry both network data and electrical power over a supported Ethernet connection."
     },
@@ -344,12 +278,7 @@
       "domain": "Networking",
       "objective": "2.5",
       "prompt": "A fiber internet provider installs a device that converts the optical service line into an Ethernet handoff for a customer router. What is this device?",
-      "options": [
-        "ONT",
-        "Patch panel",
-        "DSL modem",
-        "Repeater hub"
-      ],
+      "options": ["ONT", "Patch panel", "DSL modem", "Repeater hub"],
       "answer": 0,
       "explanation": "An optical network terminal (ONT) terminates the provider's fiber connection and presents a usable network handoff."
     },
@@ -386,12 +315,7 @@
       "domain": "Networking",
       "objective": "2.8",
       "prompt": "A cable run is not labeled, and a technician needs to identify which patch-panel port it reaches. Which tool is most useful?",
-      "options": [
-        "Loopback plug",
-        "Crimper",
-        "Wi-Fi analyzer",
-        "Toner probe"
-      ],
+      "options": ["Loopback plug", "Crimper", "Wi-Fi analyzer", "Toner probe"],
       "answer": 3,
       "explanation": "A toner probe follows a tone on a cable and helps identify where the cable terminates."
     },
@@ -400,12 +324,7 @@
       "domain": "Hardware",
       "objective": "3.1",
       "prompt": "Which display technology uses pixels that emit their own light, so a separate backlight is not required?",
-      "options": [
-        "OLED",
-        "TN LCD",
-        "VA LCD",
-        "CCFL LCD"
-      ],
+      "options": ["OLED", "TN LCD", "VA LCD", "CCFL LCD"],
       "answer": 0,
       "explanation": "OLED pixels emit their own light, unlike LCD panels that require a backlight."
     },
@@ -428,12 +347,7 @@
       "domain": "Hardware",
       "objective": "3.2",
       "prompt": "Which cable can carry a digital video signal and audio to a television through one connection?",
-      "options": [
-        "VGA",
-        "PS/2",
-        "HDMI",
-        "RJ-11"
-      ],
+      "options": ["VGA", "PS/2", "HDMI", "RJ-11"],
       "answer": 2,
       "explanation": "HDMI carries digital audio and video over a single cable."
     },
@@ -442,12 +356,7 @@
       "domain": "Hardware",
       "objective": "3.2",
       "prompt": "A technician is connecting a short multimode fiber jumper to an SFP transceiver that has a small push-pull duplex port. Which connector is commonly used?",
-      "options": [
-        "RJ-45",
-        "BNC",
-        "DB-9",
-        "LC"
-      ],
+      "options": ["RJ-45", "BNC", "DB-9", "LC"],
       "answer": 3,
       "explanation": "LC is a compact fiber connector commonly used with SFP transceivers and duplex fiber links."
     },
@@ -456,12 +365,7 @@
       "domain": "Hardware",
       "objective": "3.3",
       "prompt": "Which module should be ordered to add memory to a compact laptop with replaceable RAM?",
-      "options": [
-        "SODIMM",
-        "DIMM",
-        "PCIe x16",
-        "M.2 2280"
-      ],
+      "options": ["SODIMM", "DIMM", "PCIe x16", "M.2 2280"],
       "answer": 0,
       "explanation": "Laptop memory slots typically use the smaller SODIMM form factor."
     },
@@ -484,12 +388,7 @@
       "domain": "Hardware",
       "objective": "3.4",
       "prompt": "A technician wants to install a fast NVMe solid-state drive into a motherboard's M.2 socket. Which interface does that drive commonly use?",
-      "options": [
-        "IDE",
-        "SCSI only",
-        "PCIe",
-        "VGA"
-      ],
+      "options": ["IDE", "SCSI only", "PCIe", "VGA"],
       "answer": 2,
       "explanation": "NVMe drives communicate over PCIe, often through an M.2 connector."
     },
@@ -498,12 +397,7 @@
       "domain": "Hardware",
       "objective": "3.4",
       "prompt": "A workstation uses two drives in a mirror so that one drive can fail without losing the mirrored data. Which RAID level is this?",
-      "options": [
-        "RAID 0",
-        "RAID 5",
-        "RAID 10",
-        "RAID 1"
-      ],
+      "options": ["RAID 0", "RAID 5", "RAID 10", "RAID 1"],
       "answer": 3,
       "explanation": "RAID 1 mirrors data between drives and can tolerate one drive failure in a two-drive mirror."
     },
@@ -512,12 +406,7 @@
       "domain": "Hardware",
       "objective": "3.4",
       "prompt": "A small server needs striping with distributed parity and must continue operating after one drive fails. Which RAID level requires at least three drives?",
-      "options": [
-        "RAID 5",
-        "RAID 0",
-        "RAID 1",
-        "RAID 6"
-      ],
+      "options": ["RAID 5", "RAID 0", "RAID 1", "RAID 6"],
       "answer": 0,
       "explanation": "RAID 5 stripes data and distributes parity across at least three drives, tolerating one drive failure."
     },
@@ -554,12 +443,7 @@
       "domain": "Hardware",
       "objective": "3.5",
       "prompt": "Which motherboard expansion slot is most commonly used for a discrete graphics card?",
-      "options": [
-        "PCIe x1",
-        "DIMM",
-        "SATA",
-        "PCIe x16"
-      ],
+      "options": ["PCIe x1", "DIMM", "SATA", "PCIe x16"],
       "answer": 3,
       "explanation": "A graphics card typically uses a PCI Express x16 slot for its high-bandwidth connection."
     },
@@ -582,12 +466,7 @@
       "domain": "Hardware",
       "objective": "3.6",
       "prompt": "Which power-supply connector provides the main power connection to a modern ATX motherboard?",
-      "options": [
-        "SATA data",
-        "20+4-pin ATX",
-        "RJ-45",
-        "PCIe x1"
-      ],
+      "options": ["SATA data", "20+4-pin ATX", "RJ-45", "PCIe x1"],
       "answer": 1,
       "explanation": "The 20+4-pin ATX connector supplies the main power to a compatible motherboard."
     },
@@ -610,12 +489,7 @@
       "domain": "Hardware",
       "objective": "3.7",
       "prompt": "A laser printer produces pages with toner that smears until the user touches it. Which component is most likely failing?",
-      "options": [
-        "Paper tray",
-        "ADF roller",
-        "Ink cartridge",
-        "Fuser"
-      ],
+      "options": ["Paper tray", "ADF roller", "Ink cartridge", "Fuser"],
       "answer": 3,
       "explanation": "The fuser uses heat and pressure to bond toner to the paper."
     },
@@ -652,12 +526,7 @@
       "domain": "Hardware",
       "objective": "3.7",
       "prompt": "A user needs a print job to place text on both sides of each sheet automatically. Which setting should be enabled?",
-      "options": [
-        "Landscape",
-        "Collate",
-        "Draft quality",
-        "Duplex"
-      ],
+      "options": ["Landscape", "Collate", "Draft quality", "Duplex"],
       "answer": 3,
       "explanation": "Duplex printing prints on both sides of a page."
     },
@@ -666,12 +535,7 @@
       "domain": "Hardware",
       "objective": "3.8",
       "prompt": "Which printing technology forms characters by striking pins against an inked ribbon?",
-      "options": [
-        "Laser",
-        "Inkjet",
-        "Impact",
-        "Thermal"
-      ],
+      "options": ["Laser", "Inkjet", "Impact", "Thermal"],
       "answer": 2,
       "explanation": "Impact printers use pins or similar mechanisms to strike an inked ribbon against paper."
     },
@@ -680,12 +544,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1",
       "prompt": "A company runs virtual machines directly on server hardware without a general-purpose desktop operating system underneath. Which hypervisor type is this?",
-      "options": [
-        "Type 1",
-        "Type 2",
-        "Container image",
-        "Hosted application"
-      ],
+      "options": ["Type 1", "Type 2", "Container image", "Hosted application"],
       "answer": 0,
       "explanation": "A Type 1 hypervisor runs directly on the host hardware, often called bare-metal virtualization."
     },
@@ -694,12 +553,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1",
       "prompt": "A developer runs a virtual machine application on a laptop's existing desktop operating system. Which hypervisor type is being used?",
-      "options": [
-        "Type 1",
-        "Type 2",
-        "Bare-metal only",
-        "SAN"
-      ],
+      "options": ["Type 1", "Type 2", "Bare-metal only", "SAN"],
       "answer": 1,
       "explanation": "A Type 2 hypervisor runs as an application on top of a host operating system."
     },
@@ -722,12 +576,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1",
       "prompt": "A company hosts employee desktops in its data center and streams each user's desktop to a thin client. What is this approach called?",
-      "options": [
-        "SaaS",
-        "NAS",
-        "VLAN",
-        "VDI"
-      ],
+      "options": ["SaaS", "NAS", "VLAN", "VDI"],
       "answer": 3,
       "explanation": "Virtual desktop infrastructure (VDI) hosts desktop environments centrally and delivers them to user devices."
     },
@@ -736,12 +585,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2",
       "prompt": "A startup rents virtual machines, storage, and networking from a cloud provider but manages its own operating systems and applications. Which service model is this?",
-      "options": [
-        "IaaS",
-        "SaaS",
-        "PaaS",
-        "Community cloud"
-      ],
+      "options": ["IaaS", "SaaS", "PaaS", "Community cloud"],
       "answer": 0,
       "explanation": "Infrastructure as a service (IaaS) provides virtualized compute, storage, and networking resources."
     },
@@ -750,12 +594,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2",
       "prompt": "A team uses a web-based customer relationship management application managed by its provider. Which cloud model is this?",
-      "options": [
-        "IaaS",
-        "SaaS",
-        "PaaS",
-        "Private cloud"
-      ],
+      "options": ["IaaS", "SaaS", "PaaS", "Private cloud"],
       "answer": 1,
       "explanation": "Software as a service (SaaS) delivers a ready-to-use application over a network."
     },
@@ -764,12 +603,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2",
       "prompt": "A developer wants a managed cloud environment for building and deploying applications without maintaining the underlying servers. Which service model fits best?",
-      "options": [
-        "IaaS",
-        "SaaS",
-        "PaaS",
-        "Local storage"
-      ],
+      "options": ["IaaS", "SaaS", "PaaS", "Local storage"],
       "answer": 2,
       "explanation": "Platform as a service (PaaS) provides a managed development and deployment platform."
     },
@@ -792,12 +626,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2",
       "prompt": "A company is reviewing cloud charges for data sent from its cloud environment to the public internet. Which term describes this direction of traffic?",
-      "options": [
-        "Egress",
-        "Ingress",
-        "Latency",
-        "Multitenancy"
-      ],
+      "options": ["Egress", "Ingress", "Latency", "Multitenancy"],
       "answer": 0,
       "explanation": "Egress is data leaving a cloud environment; providers may meter or charge for it."
     },
@@ -1016,12 +845,7 @@
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5",
       "prompt": "Users can reach a file server by IP address but not by its host name. Which service should be investigated?",
-      "options": [
-        "DNS",
-        "NTP",
-        "PoE",
-        "SNMP traps"
-      ],
+      "options": ["DNS", "NTP", "PoE", "SNMP traps"],
       "answer": 0,
       "explanation": "If IP connectivity works but name-based access fails, DNS resolution is a likely issue."
     },
@@ -1176,10 +1000,7 @@
         "Disable WPS if it is not needed",
         "Use WEP so older devices can connect"
       ],
-      "answer": [
-        0,
-        2
-      ],
+      "answer": [0, 2],
       "explanation": "WPA3-Personal with a strong unique passphrase protects wireless traffic, and disabling unused WPS removes an additional setup method that could be abused."
     },
     {
@@ -1221,10 +1042,7 @@
         "Confirm the power supply has the required PCIe power connectors",
         "Confirm the monitor supports Bluetooth"
       ],
-      "answer": [
-        0,
-        2
-      ],
+      "answer": [0, 2],
       "explanation": "The power supply needs sufficient capacity and the correct PCIe power connectors for the card."
     },
     {
@@ -1281,21 +1099,13 @@
         {
           "id": "ssid",
           "prompt": "Choose the staff network name.",
-          "options": [
-            "Northstar-Guest",
-            "Northstar-Staff",
-            "Office-Open"
-          ],
+          "options": ["Northstar-Guest", "Northstar-Staff", "Office-Open"],
           "answer": 1
         },
         {
           "id": "security",
           "prompt": "Choose the wireless security setting.",
-          "options": [
-            "WEP",
-            "WPA2-Personal",
-            "WPA3-Personal"
-          ],
+          "options": ["WEP", "WPA2-Personal", "WPA3-Personal"],
           "answer": 2
         },
         {
@@ -1343,11 +1153,7 @@
         {
           "id": "verify",
           "prompt": "Choose a command to request a fresh DHCP lease after fixing the issue.",
-          "options": [
-            "ipconfig /renew",
-            "format c:",
-            "net user"
-          ],
+          "options": ["ipconfig /renew", "format c:", "net user"],
           "answer": 0
         }
       ],
@@ -1365,21 +1171,13 @@
         {
           "id": "raid",
           "prompt": "Choose the RAID level.",
-          "options": [
-            "RAID 0",
-            "RAID 1",
-            "RAID 5"
-          ],
+          "options": ["RAID 0", "RAID 1", "RAID 5"],
           "answer": 1
         },
         {
           "id": "drives",
           "prompt": "Choose the minimum number of drives for this layout.",
-          "options": [
-            "One",
-            "Two",
-            "Three"
-          ],
+          "options": ["One", "Two", "Three"],
           "answer": 1
         },
         {
@@ -1407,11 +1205,7 @@
         {
           "id": "ticketA",
           "prompt": "Ticket A — toner smears on the page.",
-          "options": [
-            "Fuser assembly",
-            "Paper pickup roller",
-            "Ink reservoir"
-          ],
+          "options": ["Fuser assembly", "Paper pickup roller", "Ink reservoir"],
           "answer": 0
         },
         {
@@ -1449,11 +1243,7 @@
         {
           "id": "psu",
           "prompt": "Select the appropriate power supply.",
-          "options": [
-            "Candidate PSU A",
-            "Candidate PSU B",
-            "Candidate PSU C"
-          ],
+          "options": ["Candidate PSU A", "Candidate PSU B", "Candidate PSU C"],
           "answer": 1
         },
         {
@@ -1533,31 +1323,19 @@
         {
           "id": "needA",
           "prompt": "Need A — virtual machines with customer-managed operating systems.",
-          "options": [
-            "SaaS",
-            "PaaS",
-            "IaaS"
-          ],
+          "options": ["SaaS", "PaaS", "IaaS"],
           "answer": 2
         },
         {
           "id": "needB",
           "prompt": "Need B — managed application development runtime.",
-          "options": [
-            "PaaS",
-            "IaaS",
-            "SaaS"
-          ],
+          "options": ["PaaS", "IaaS", "SaaS"],
           "answer": 0
         },
         {
           "id": "needC",
           "prompt": "Need C — provider-managed email application.",
-          "options": [
-            "IaaS",
-            "SaaS",
-            "PaaS"
-          ],
+          "options": ["IaaS", "SaaS", "PaaS"],
           "answer": 1
         }
       ],
@@ -1575,31 +1353,19 @@
         {
           "id": "identify",
           "prompt": "Identify which patch-panel cable reaches a specific wall jack.",
-          "options": [
-            "Toner probe",
-            "Cable crimper",
-            "Loopback plug"
-          ],
+          "options": ["Toner probe", "Cable crimper", "Loopback plug"],
           "answer": 0
         },
         {
           "id": "verify",
           "prompt": "Check wire continuity and pinout after termination.",
-          "options": [
-            "Cable tester",
-            "Wi-Fi analyzer",
-            "Punchdown tool"
-          ],
+          "options": ["Cable tester", "Wi-Fi analyzer", "Punchdown tool"],
           "answer": 0
         },
         {
           "id": "locate",
           "prompt": "Estimate the distance to a break in a long cable.",
-          "options": [
-            "TDR",
-            "Crimper",
-            "Toner probe only"
-          ],
+          "options": ["TDR", "Crimper", "Toner probe only"],
           "answer": 0
         }
       ],
@@ -1659,11 +1425,7 @@
         {
           "id": "formfactor",
           "prompt": "Choose the supported memory form factor.",
-          "options": [
-            "DIMM",
-            "DDR5 SODIMM",
-            "PCIe card"
-          ],
+          "options": ["DIMM", "DDR5 SODIMM", "PCIe card"],
           "answer": 1
         },
         {
@@ -1694,12 +1456,7 @@
       "domain": "Networking",
       "objective": "2.4",
       "prompt": "Which DNS record maps a hostname directly to an IPv6 address?",
-      "options": [
-        "A",
-        "AAAA",
-        "MX",
-        "TXT"
-      ],
+      "options": ["A", "AAAA", "MX", "TXT"],
       "answer": 1,
       "explanation": "An AAAA record maps a hostname to an IPv6 address; an A record is used for IPv4."
     },
@@ -1708,12 +1465,7 @@
       "domain": "Hardware",
       "objective": "3.2",
       "prompt": "A technician needs to carry digital video and audio from a PC to a television over one cable. Which interface is a common choice?",
-      "options": [
-        "HDMI",
-        "RJ-11",
-        "PS/2",
-        "SATA"
-      ],
+      "options": ["HDMI", "RJ-11", "PS/2", "SATA"],
       "answer": 0,
       "explanation": "HDMI carries digital audio and video over one connection."
     },
@@ -1722,12 +1474,7 @@
       "domain": "Hardware",
       "objective": "3.5",
       "prompt": "Which firmware interface supports Secure Boot on a modern PC?",
-      "options": [
-        "UEFI",
-        "VGA BIOS extension only",
-        "POST card",
-        "PXE cable"
-      ],
+      "options": ["UEFI", "VGA BIOS extension only", "POST card", "PXE cable"],
       "answer": 0,
       "explanation": "UEFI provides Secure Boot support to verify trusted boot components."
     },
@@ -1736,12 +1483,7 @@
       "domain": "Hardware",
       "objective": "3.3",
       "prompt": "Which memory feature can detect and correct certain common memory errors?",
-      "options": [
-        "ECC",
-        "XMP",
-        "SODIMM",
-        "DIMM heat spreader"
-      ],
+      "options": ["ECC", "XMP", "SODIMM", "DIMM heat spreader"],
       "answer": 0,
       "explanation": "Error-correcting code (ECC) memory can detect and correct certain memory errors, depending on the system and error type."
     },
@@ -1784,10 +1526,7 @@
         "Plan to replace the failing drive",
         "Run repeated defragmentation as the repair"
       ],
-      "answer": [
-        0,
-        2
-      ],
+      "answer": [0, 2],
       "explanation": "Increasing reallocated sectors can indicate a failing drive. Preserve data and replace the drive rather than relying on defragmentation."
     },
     {
@@ -1809,12 +1548,7 @@
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5",
       "prompt": "Users can open a file server by IP address but not by its hostname. Which service should the technician investigate first?",
-      "options": [
-        "DNS",
-        "NTP",
-        "NFC",
-        "PoE"
-      ],
+      "options": ["DNS", "NTP", "NFC", "PoE"],
       "answer": 0,
       "explanation": "DNS resolves hostnames to IP addresses, so name-resolution failures can prevent access by hostname while IP connectivity still works."
     },
@@ -1829,10 +1563,7 @@
         "The access point must support the supplied PoE standard",
         "The access point must use a dial-up modem"
       ],
-      "answer": [
-        0,
-        2
-      ],
+      "answer": [0, 2],
       "explanation": "Power over Ethernet requires a compatible power source and a compatible powered device using a supported PoE standard."
     },
     {
@@ -1854,12 +1585,7 @@
       "domain": "Mobile Devices",
       "objective": "1.0",
       "prompt": "A technician is ordering replacement memory for a thin laptop. Which module type is required?",
-      "options": [
-        "RIMM",
-        "DIMM",
-        "ECC UDIMM",
-        "SODIMM"
-      ],
+      "options": ["RIMM", "DIMM", "ECC UDIMM", "SODIMM"],
       "answer": 3,
       "explanation": "Laptops use small outline DIMMs, which are physically shorter than the full-size DIMMs used in desktops. A desktop DIMM will not fit the laptop slot. RIMM is an obsolete Rambus format."
     },
@@ -1882,12 +1608,7 @@
       "domain": "Mobile Devices",
       "objective": "1.0",
       "prompt": "A tablet's screen shows the image correctly, but it does not respond to touch input in one corner. Which component is the MOST likely cause?",
-      "options": [
-        "Digitizer",
-        "Video card",
-        "Inverter",
-        "Backlight"
-      ],
+      "options": ["Digitizer", "Video card", "Inverter", "Backlight"],
       "answer": 0,
       "explanation": "The digitizer is the layer that converts touch into input signals, so localized loss of touch with a normal image points to it. The inverter and backlight affect brightness, and the image itself is fine here."
     },
@@ -1924,12 +1645,7 @@
       "domain": "Mobile Devices",
       "objective": "1.0",
       "prompt": "Which of the following allows a smartphone to share its cellular data connection with other nearby devices?",
-      "options": [
-        "Screen mirroring",
-        "Mobile hotspot",
-        "Airplane mode",
-        "NFC"
-      ],
+      "options": ["Screen mirroring", "Mobile hotspot", "Airplane mode", "NFC"],
       "answer": 1,
       "explanation": "A mobile hotspot turns the phone into a Wi-Fi access point that shares its cellular data. Airplane mode disables radios, and NFC works only at a few centimeters for small data exchange. Screen mirroring sends video, not internet access."
     },
@@ -1987,10 +1703,7 @@
         "A second copy of the same password",
         "The device's IMEI number"
       ],
-      "answer": [
-        0,
-        2
-      ],
+      "answer": [0, 2],
       "explanation": "Two-factor authentication combines two different factor types, such as something you know with something you have or are. An authenticator app produces a time-based one-time code, and a fingerprint combined with a password adds an inherence factor. A repeated password is the same factor, and an IMEI or SSID is not a secret credential."
     },
     {
@@ -2012,12 +1725,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which port does SSH use by default?",
-      "options": [
-        "23",
-        "3389",
-        "25",
-        "22"
-      ],
+      "options": ["23", "3389", "25", "22"],
       "answer": 3,
       "explanation": "SSH uses TCP port 22 for encrypted remote command-line access. Telnet on 23 is the unencrypted counterpart that SSH replaces, which makes it the most tempting wrong choice."
     },
@@ -2026,12 +1734,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A user can send email but cannot retrieve it with a client configured for POP3 over its default unsecured port. Which port should the technician verify is open?",
-      "options": [
-        "25",
-        "389",
-        "110",
-        "143"
-      ],
+      "options": ["25", "389", "110", "143"],
       "answer": 2,
       "explanation": "POP3 retrieves mail on TCP 110 by default. SMTP on 25 sends mail, and IMAP on 143 is a different retrieval protocol, so neither matches a POP3 client."
     },
@@ -2040,12 +1743,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is told that a streaming application prioritizes speed over guaranteed delivery. Which transport protocol is it MOST likely using?",
-      "options": [
-        "ICMP",
-        "UDP",
-        "TCP",
-        "ARP"
-      ],
+      "options": ["ICMP", "UDP", "TCP", "ARP"],
       "answer": 1,
       "explanation": "UDP is connectionless and has no acknowledgments or retransmission, which reduces latency for streaming and voice. TCP provides reliable, ordered delivery at the cost of overhead."
     },
@@ -2061,10 +1759,7 @@
         "FTP control channel",
         "FTP data channel in active mode"
       ],
-      "answer": [
-        3,
-        4
-      ],
+      "answer": [3, 4],
       "explanation": "FTP uses port 21 for control and port 20 for data in active mode. SFTP runs over SSH on port 22, and Telnet uses 23. TFTP uses UDP port 69."
     },
     {
@@ -2072,12 +1767,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A user cannot browse to a Windows file share by name, but can connect using the server's IP address. Which service is MOST likely failing?",
-      "options": [
-        "DNS",
-        "NTP",
-        "DHCP",
-        "SMTP"
-      ],
+      "options": ["DNS", "NTP", "DHCP", "SMTP"],
       "answer": 0,
       "explanation": "If the IP address works but the name does not, the network path and file service are fine and name resolution is failing. DHCP failure would have prevented the client from getting an address in the first place."
     },
@@ -2114,12 +1804,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is installing a fiber internet service. Which device converts the optical signal at the customer premises into an Ethernet connection?",
-      "options": [
-        "Cable modem",
-        "Patch panel",
-        "ONT",
-        "DSL modem"
-      ],
+      "options": ["Cable modem", "Patch panel", "ONT", "DSL modem"],
       "answer": 2,
       "explanation": "The optical network terminal sits at the customer's building and terminates the fiber, presenting Ethernet to the router. A DSL or cable modem handles copper or coax services instead."
     },
@@ -2128,12 +1813,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which wireless standard operates ONLY in the 5 GHz band?",
-      "options": [
-        "802.11n",
-        "802.11g",
-        "802.11ax (Wi-Fi 6)",
-        "802.11ac"
-      ],
+      "options": ["802.11n", "802.11g", "802.11ax (Wi-Fi 6)", "802.11ac"],
       "answer": 3,
       "explanation": "802.11ac (Wi-Fi 5) is 5 GHz only. 802.11n works in both 2.4 and 5 GHz, so it is a common trap, while b and g are 2.4 GHz only."
     },
@@ -2226,12 +1906,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which address falls within a private IPv4 range?",
-      "options": [
-        "172.20.14.9",
-        "11.0.0.5",
-        "192.169.1.1",
-        "172.32.0.1"
-      ],
+      "options": ["172.20.14.9", "11.0.0.5", "192.169.1.1", "172.32.0.1"],
       "answer": 0,
       "explanation": "Private ranges are 10.0.0.0/8, 172.16.0.0/12 (172.16 through 172.31), and 192.168.0.0/16. 172.32.0.1 sits just outside the 172.16/12 block."
     },
@@ -2240,12 +1915,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which DNS record type should be created so that mail for a domain is delivered to the correct mail servers?",
-      "options": [
-        "PTR",
-        "CNAME",
-        "MX",
-        "AAAA"
-      ],
+      "options": ["PTR", "CNAME", "MX", "AAAA"],
       "answer": 2,
       "explanation": "An MX record identifies the mail exchangers for a domain. A CNAME maps an alias to another name and cannot designate mail routing."
     },
@@ -2254,12 +1924,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "An administrator wants to publish a policy that tells receiving mail servers which hosts may send email for the domain. Which DNS record type is used?",
-      "options": [
-        "A",
-        "TXT",
-        "AAAA",
-        "SRV"
-      ],
+      "options": ["A", "TXT", "AAAA", "SRV"],
       "answer": 1,
       "explanation": "SPF, DKIM, and DMARC policies are published as TXT records. A and AAAA records only map names to IPv4 and IPv6 addresses."
     },
@@ -2268,12 +1933,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A company wants remote workers to reach internal resources over the internet through an encrypted tunnel. Which technology should be implemented?",
-      "options": [
-        "VLAN",
-        "VPN",
-        "DHCP relay",
-        "DMZ"
-      ],
+      "options": ["VLAN", "VPN", "DHCP relay", "DMZ"],
       "answer": 1,
       "explanation": "A VPN builds an encrypted tunnel across a public network so remote users can reach private resources. A VLAN segments a local network and does not encrypt remote traffic."
     },
@@ -2324,12 +1984,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which Ethernet cable category is the MINIMUM that supports 10 Gbps up to 55 meters?",
-      "options": [
-        "Cat 3",
-        "Cat 5e",
-        "Cat 6",
-        "Cat 5"
-      ],
+      "options": ["Cat 3", "Cat 5e", "Cat 6", "Cat 5"],
       "answer": 2,
       "explanation": "Cat 6 supports 10 Gbps over short runs up to about 55 meters, while Cat 6a supports 100 meters. Cat 5e tops out at 1 Gbps."
     },
@@ -2338,12 +1993,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician must connect a building's fiber backbone using connectors with a push-pull latching mechanism and a small square form factor. Which connector is described?",
-      "options": [
-        "F-type",
-        "RJ45",
-        "ST",
-        "SC"
-      ],
+      "options": ["F-type", "RJ45", "ST", "SC"],
       "answer": 3,
       "explanation": "The SC connector is square and uses a push-pull latch. The ST connector is round and uses a twist-lock bayonet, and an F-type is a coaxial connector."
     },
@@ -2366,17 +2016,8 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which TWO connectors can carry both digital video and audio in a single cable? (Choose TWO.)",
-      "options": [
-        "DisplayPort",
-        "DVI-D",
-        "HDMI",
-        "USB Type-A",
-        "VGA"
-      ],
-      "answer": [
-        0,
-        2
-      ],
+      "options": ["DisplayPort", "DVI-D", "HDMI", "USB Type-A", "VGA"],
+      "answer": [0, 2],
       "explanation": "HDMI and DisplayPort both carry digital video along with audio. VGA is analog video only, and DVI-D carries digital video without audio in standard use, which makes it the likely trap."
     },
     {
@@ -2398,12 +2039,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which type of RAM includes extra circuitry to detect and correct single-bit memory errors?",
-      "options": [
-        "SODIMM",
-        "Registered-only",
-        "ECC",
-        "Dual-channel"
-      ],
+      "options": ["SODIMM", "Registered-only", "ECC", "Dual-channel"],
       "answer": 2,
       "explanation": "ECC (error-correcting code) memory can detect and correct single-bit errors, which suits servers. Dual-channel is a configuration that improves bandwidth and has no error correction."
     },
@@ -2440,12 +2076,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician has four 2 TB drives. How much usable capacity does a RAID 5 array provide?",
-      "options": [
-        "8 TB usable",
-        "6 TB",
-        "4 TB usable",
-        "2 TB usable"
-      ],
+      "options": ["8 TB usable", "6 TB", "4 TB usable", "2 TB usable"],
       "answer": 1,
       "explanation": "RAID 5 uses the equivalent of one drive for parity, leaving the capacity of n minus 1 drives. Four 2 TB drives give 6 TB. RAID 10 would give 4 TB."
     },
@@ -2461,10 +2092,7 @@
         "RAID 6",
         "RAID 5"
       ],
-      "answer": [
-        1,
-        3
-      ],
+      "answer": [1, 3],
       "explanation": "RAID 6 uses double parity to survive any two failures, and RAID 10 can survive multiple failures as long as both drives in a mirrored pair do not fail. RAID 5 tolerates only one failure, and RAID 0 has no redundancy."
     },
     {
@@ -2472,12 +2100,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which storage type provides the highest throughput by connecting directly to the PCIe bus?",
-      "options": [
-        "7200 RPM HDD",
-        "NVMe SSD",
-        "Hybrid SSHD",
-        "SATA SSD"
-      ],
+      "options": ["7200 RPM HDD", "NVMe SSD", "Hybrid SSHD", "SATA SSD"],
       "answer": 1,
       "explanation": "NVMe SSDs use the PCIe lanes and a protocol designed for flash, giving much higher speeds than SATA devices that are capped around 600 MB per second."
     },
@@ -2528,12 +2151,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A small form factor build requires a motherboard that is 170 mm by 170 mm. Which form factor is it?",
-      "options": [
-        "Mini-ITX",
-        "ATX",
-        "E-ATX",
-        "Micro-ATX"
-      ],
+      "options": ["Mini-ITX", "ATX", "E-ATX", "Micro-ATX"],
       "answer": 0,
       "explanation": "Mini-ITX boards measure 170 by 170 mm. Micro-ATX is 244 mm square, and ATX is larger still."
     },
@@ -2542,12 +2160,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician is installing a high-end graphics card on a motherboard. Which expansion slot should be used?",
-      "options": [
-        "PCIe x1",
-        "PCI",
-        "M.2 key E",
-        "PCIe x16"
-      ],
+      "options": ["PCIe x1", "PCI", "M.2 key E", "PCIe x16"],
       "answer": 3,
       "explanation": "Graphics cards use the PCIe x16 slot for the widest data path. A PCIe x1 slot has too few lanes, and PCI is a legacy bus."
     },
@@ -2570,12 +2183,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which power connector supplies the motherboard with its main power on a modern ATX system?",
-      "options": [
-        "15-pin SATA",
-        "24-pin ATX",
-        "6-pin SATA",
-        "4-pin Molex"
-      ],
+      "options": ["15-pin SATA", "24-pin ATX", "6-pin SATA", "4-pin Molex"],
       "answer": 1,
       "explanation": "The 24-pin ATX connector provides main power to the motherboard. A Molex connector feeds legacy peripherals, and the 15-pin SATA connector powers drives."
     },
@@ -2598,12 +2206,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which laser printer step applies the toner to the paper, bonding it with heat and pressure?",
-      "options": [
-        "Developing",
-        "Fusing",
-        "Exposing",
-        "Charging"
-      ],
+      "options": ["Developing", "Fusing", "Exposing", "Charging"],
       "answer": 1,
       "explanation": "In the laser process, fusing uses heated rollers to melt toner into the page. Developing is when toner is attracted to the drum image."
     },
@@ -2612,12 +2215,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "An accounting department prints multipart forms and needs carbon copies. Which printer type is required?",
-      "options": [
-        "Impact",
-        "Inkjet",
-        "Thermal",
-        "Laser"
-      ],
+      "options": ["Impact", "Inkjet", "Thermal", "Laser"],
       "answer": 0,
       "explanation": "Impact printers strike a ribbon against the paper and can produce carbon copies on multipart forms. Inkjet, thermal, and laser printers do not use pressure to make multiple copies."
     },
@@ -2626,12 +2224,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "A developer needs an isolated environment to test untrusted software without affecting the host. Which concept BEST meets this need?",
-      "options": [
-        "Cloud storage",
-        "RAID",
-        "Sandbox",
-        "Dual boot"
-      ],
+      "options": ["Cloud storage", "RAID", "Sandbox", "Dual boot"],
       "answer": 2,
       "explanation": "A sandbox runs code in an isolated environment, often a virtual machine, so problems cannot spread to the host. Dual boot shares the same hardware directly and does not isolate software."
     },
@@ -2640,12 +2233,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "A company runs a hypervisor directly on server hardware with no host operating system. Which type is this?",
-      "options": [
-        "Type 3",
-        "Containerized",
-        "Type 2",
-        "Type 1"
-      ],
+      "options": ["Type 3", "Containerized", "Type 2", "Type 1"],
       "answer": 3,
       "explanation": "A Type 1 or bare-metal hypervisor runs directly on the hardware. A Type 2 hypervisor runs as an application on top of a host operating system."
     },
@@ -2661,10 +2249,7 @@
         "Resources are shared among multiple customers",
         "Capacity can scale up or down on demand"
       ],
-      "answer": [
-        3,
-        4
-      ],
+      "answer": [3, 4],
       "explanation": "Public clouds use multitenancy, so many customers share the provider's pooled resources, and rapid elasticity lets them add or remove capacity as needed. Customer-owned hardware and fixed capacity describe traditional or private deployments."
     },
     {
@@ -2686,12 +2271,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "Which technology packages an application with its dependencies and shares the host operating system kernel rather than running a full guest OS?",
-      "options": [
-        "Container",
-        "Emulator",
-        "Virtual machine",
-        "Hypervisor"
-      ],
+      "options": ["Container", "Emulator", "Virtual machine", "Hypervisor"],
       "answer": 0,
       "explanation": "Containers isolate applications while sharing the host kernel, which makes them lighter than virtual machines. Each virtual machine runs a complete guest operating system."
     },
@@ -2700,12 +2280,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "A company uses a vendor-hosted email application accessed through a web browser, with no servers to maintain. Which cloud service model is this?",
-      "options": [
-        "IaaS offering",
-        "SaaS",
-        "DaaS offering",
-        "PaaS offering"
-      ],
+      "options": ["IaaS offering", "SaaS", "DaaS offering", "PaaS offering"],
       "answer": 1,
       "explanation": "In Software as a Service, the provider manages everything and the customer uses the application. IaaS provides virtual machines and storage that the customer must administer."
     },
@@ -2714,12 +2289,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "A development team wants to deploy applications on a provider's managed platform without managing operating systems or servers. Which model fits?",
-      "options": [
-        "SaaS",
-        "IaaS",
-        "On-premises",
-        "PaaS"
-      ],
+      "options": ["SaaS", "IaaS", "On-premises", "PaaS"],
       "answer": 3,
       "explanation": "Platform as a Service gives developers a managed runtime for building and deploying applications. IaaS would require the team to manage the guest operating system."
     },
@@ -2728,12 +2298,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "A company needs virtual servers, networking, and storage from a provider, but wants to install and manage its own operating systems. Which model is described?",
-      "options": [
-        "FaaS offering",
-        "SaaS offering",
-        "IaaS",
-        "PaaS offering"
-      ],
+      "options": ["FaaS offering", "SaaS offering", "IaaS", "PaaS offering"],
       "answer": 2,
       "explanation": "Infrastructure as a Service provides the basic compute, storage, and network building blocks, leaving the customer responsible for operating systems and above."
     },
@@ -2742,12 +2307,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "A business keeps sensitive workloads in its own data center and uses a provider's public cloud for seasonal demand. Which deployment model is this?",
-      "options": [
-        "Hybrid",
-        "Private",
-        "Community",
-        "Public"
-      ],
+      "options": ["Hybrid", "Private", "Community", "Public"],
       "answer": 0,
       "explanation": "A hybrid cloud combines private infrastructure with public cloud services. It lets the company burst into the public cloud when needed."
     },
@@ -2966,12 +2526,7 @@
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.0",
       "prompt": "A monitor shows a faint ghost of a logo that remains on screen even after the content changes. Which condition is described?",
-      "options": [
-        "Dead pixel",
-        "Burn-in",
-        "Flicker",
-        "Backlight bleed"
-      ],
+      "options": ["Dead pixel", "Burn-in", "Flicker", "Backlight bleed"],
       "answer": 1,
       "explanation": "Burn-in is a persistent image retention that occurs when static content is displayed for long periods, especially on OLED and older plasma panels. A dead pixel is a single dark spot."
     },
@@ -2987,10 +2542,7 @@
         "A time and date reset after shutdown",
         "Dead pixels on the monitor"
       ],
-      "answer": [
-        1,
-        2
-      ],
+      "answer": [1, 2],
       "explanation": "Mechanical drive failure shows up as clicking or grinding from the heads and platters and as growing reallocated sector counts reported by SMART. Garbled prints, dead pixels, and clock resets belong to printers, displays, and the CMOS battery."
     },
     {
@@ -3138,12 +2690,7 @@
       "domain": "Mobile Devices",
       "objective": "1.0",
       "prompt": "A user's laptop shows no Wi-Fi networks, although the access point works for other devices. A technician opens the case and sees the wireless card is a small module in a slot beside the SSD. Which form factor is MOST likely used?",
-      "options": [
-        "Mini-DIN",
-        "ExpressCard",
-        "SODIMM",
-        "M.2"
-      ],
+      "options": ["Mini-DIN", "ExpressCard", "SODIMM", "M.2"],
       "answer": 3,
       "explanation": "Modern laptop wireless cards use the M.2 form factor, typically a key E module with two antenna leads. A SODIMM holds memory, and ExpressCard is an older external expansion standard."
     },
@@ -3166,12 +2713,7 @@
       "domain": "Mobile Devices",
       "objective": "1.0",
       "prompt": "A user wants to make contactless payments by tapping a smartphone on a terminal. Which technology enables this?",
-      "options": [
-        "Bluetooth",
-        "NFC",
-        "Infrared",
-        "Cellular 5G"
-      ],
+      "options": ["Bluetooth", "NFC", "Infrared", "Cellular 5G"],
       "answer": 1,
       "explanation": "Near-field communication works over a few centimeters and is used for contactless payments and tag reading. Bluetooth has a longer range and requires pairing."
     },
@@ -3208,12 +2750,7 @@
       "domain": "Mobile Devices",
       "objective": "1.0",
       "prompt": "Which port should a technician look for on a modern thin laptop to charge the device, connect an external display, and move data with a single connector?",
-      "options": [
-        "eSATA",
-        "Micro-B USB 2.0",
-        "Mini-DIN",
-        "USB-C"
-      ],
+      "options": ["eSATA", "Micro-B USB 2.0", "Mini-DIN", "USB-C"],
       "answer": 3,
       "explanation": "USB-C can deliver power, carry video via alternate modes or Thunderbolt, and transfer data. eSATA transfers storage data only, and Micro-B is limited to older devices."
     },
@@ -3229,10 +2766,7 @@
         "Webcam module",
         "Wi-Fi antenna leads"
       ],
-      "answer": [
-        3,
-        4
-      ],
+      "answer": [3, 4],
       "explanation": "The lid holds the panel, webcam, microphone, and the wireless antenna leads routed from the card in the base. Memory and storage live in the base, and the keyboard cable runs inside the base too."
     },
     {
@@ -3296,12 +2830,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is configuring a firewall to allow remote desktop sessions to a Windows server. Which port should be opened?",
-      "options": [
-        "445",
-        "5900",
-        "3389",
-        "137-139"
-      ],
+      "options": ["445", "5900", "3389", "137-139"],
       "answer": 2,
       "explanation": "Remote Desktop Protocol uses TCP port 3389. SMB on 445 provides file sharing, and LDAP on 389 handles directory queries."
     },
@@ -3310,12 +2839,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is troubleshooting a client that cannot receive an IP address automatically. Which pair of UDP ports is used by DHCP?",
-      "options": [
-        "161 and 162",
-        "67 and 68",
-        "137 and 139",
-        "20 and 21"
-      ],
+      "options": ["161 and 162", "67 and 68", "137 and 139", "20 and 21"],
       "answer": 1,
       "explanation": "DHCP servers listen on UDP 67, and clients use UDP 68. The 137 to 139 range belongs to NetBIOS, and 161 and 162 are SNMP."
     },
@@ -3324,12 +2848,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is listing which ports provide Windows file sharing over SMB without NetBIOS in modern networks. Which port is it?",
-      "options": [
-        "139",
-        "1433",
-        "143",
-        "445"
-      ],
+      "options": ["139", "1433", "143", "445"],
       "answer": 3,
       "explanation": "Modern SMB runs directly over TCP port 445. Ports 137 to 139 are the legacy NetBIOS over TCP/IP ports."
     },
@@ -3338,17 +2857,8 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which TWO of the following protocols use TCP port 143 or 110 to retrieve mail from a server? (Choose TWO.)",
-      "options": [
-        "POP3",
-        "IMAP",
-        "SMTP",
-        "NTP",
-        "SNMP"
-      ],
-      "answer": [
-        0,
-        1
-      ],
+      "options": ["POP3", "IMAP", "SMTP", "NTP", "SNMP"],
+      "answer": [0, 1],
       "explanation": "IMAP uses port 143 and POP3 uses port 110 for mail retrieval. SMTP sends mail on port 25, and SNMP and NTP are management and time protocols."
     },
     {
@@ -3356,12 +2866,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A network administrator needs a single device that can connect different networks and route packets between them. Which device should be used?",
-      "options": [
-        "Router",
-        "Hub",
-        "Patch panel",
-        "Unmanaged switch"
-      ],
+      "options": ["Router", "Hub", "Patch panel", "Unmanaged switch"],
       "answer": 0,
       "explanation": "Routers forward traffic between different networks based on IP addresses. An unmanaged switch connects hosts inside a single network."
     },
@@ -3370,12 +2875,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A cabling contractor needs a passive device in the wiring closet to terminate horizontal runs from wall jacks and connect them to a switch with short patch cables. Which device is this?",
-      "options": [
-        "Access point",
-        "Managed switch",
-        "Patch panel",
-        "Modem"
-      ],
+      "options": ["Access point", "Managed switch", "Patch panel", "Modem"],
       "answer": 2,
       "explanation": "A patch panel provides organized termination points for permanent cable runs. It has no active circuitry and does not forward traffic."
     },
@@ -3412,12 +2912,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A user complains that a cordless peripheral stops working when a microwave oven is on. Which wireless band is MOST likely affected?",
-      "options": [
-        "6 GHz band",
-        "5 GHz band",
-        "2.4 GHz",
-        "60 GHz band"
-      ],
+      "options": ["6 GHz band", "5 GHz band", "2.4 GHz", "60 GHz band"],
       "answer": 2,
       "explanation": "Microwave ovens emit noise around 2.4 GHz, which interferes with Wi-Fi, Bluetooth, and other devices on that band. 5 and 6 GHz are much less affected."
     },
@@ -3426,12 +2921,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A company wants to authenticate users, authorize their access, and log their activity on network devices. Which service provides this?",
-      "options": [
-        "SMTP",
-        "AAA",
-        "NTP",
-        "DHCP"
-      ],
+      "options": ["SMTP", "AAA", "NTP", "DHCP"],
       "answer": 1,
       "explanation": "Authentication, authorization, and accounting are provided by AAA servers such as RADIUS or TACACS+. DHCP assigns addresses."
     },
@@ -3454,12 +2944,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "An organization wants a device that watches network traffic for suspicious activity and actively blocks attacks. Which device is described?",
-      "options": [
-        "IDS",
-        "IPS",
-        "Unmanaged switch",
-        "Proxy server"
-      ],
+      "options": ["IDS", "IPS", "Unmanaged switch", "Proxy server"],
       "answer": 1,
       "explanation": "An intrusion prevention system sits inline and can drop or block malicious traffic as it is detected. An intrusion detection system only alerts an administrator, which makes it the tempting alternative."
     },
@@ -3468,12 +2953,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is planning an IPv6 deployment and needs to identify an address type. Which prefix indicates a link-local IPv6 address?",
-      "options": [
-        "FE80::/10",
-        "FF02::/16",
-        "2001:db8::/32",
-        "FC00::/7"
-      ],
+      "options": ["FE80::/10", "FF02::/16", "2001:db8::/32", "FC00::/7"],
       "answer": 0,
       "explanation": "Link-local IPv6 addresses begin with FE80 and are valid only on the local segment. FC00::/7 is unique local, and FF00::/8 is multicast."
     },
@@ -3496,12 +2976,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A web server must be reachable by IPv6 clients. Which DNS record should be created?",
-      "options": [
-        "AAAA",
-        "CNAME",
-        "A",
-        "MX"
-      ],
+      "options": ["AAAA", "CNAME", "A", "MX"],
       "answer": 0,
       "explanation": "An AAAA record maps a hostname to an IPv6 address, which IPv6 clients need to find the server. An A record maps only to an IPv4 address, so IPv6-only clients could not use it."
     },
@@ -3510,12 +2985,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is asked to separate guest, staff, and security cameras on one managed switch without buying additional switches. Which feature should be used?",
-      "options": [
-        "PoE",
-        "Spanning tree",
-        "VLAN",
-        "Port mirroring"
-      ],
+      "options": ["PoE", "Spanning tree", "VLAN", "Port mirroring"],
       "answer": 2,
       "explanation": "VLANs divide a switch into logically separate broadcast domains. Port mirroring copies traffic for analysis and does not isolate networks."
     },
@@ -3524,12 +2994,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which internet connection type uses existing telephone lines and offers asymmetric speeds?",
-      "options": [
-        "Cable",
-        "DSL",
-        "Satellite",
-        "Fiber"
-      ],
+      "options": ["Cable", "DSL", "Satellite", "Fiber"],
       "answer": 1,
       "explanation": "DSL transmits data over telephone copper wiring and is typically asymmetric. Cable uses coaxial lines shared with television."
     },
@@ -3538,12 +3003,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is installing a LAN in a data center that includes storage devices accessed at block level over a dedicated network. Which network type is described?",
-      "options": [
-        "MAN",
-        "WLAN",
-        "PAN",
-        "SAN"
-      ],
+      "options": ["MAN", "WLAN", "PAN", "SAN"],
       "answer": 3,
       "explanation": "A storage area network connects servers to storage devices at block level. A PAN covers an individual's personal devices."
     },
@@ -3552,12 +3012,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A user needs a tool to determine which of several unlabeled wall jacks connects to a specific patch panel port. Which tool should be used?",
-      "options": [
-        "Loopback plug",
-        "Network tap",
-        "Crimper",
-        "Toner probe"
-      ],
+      "options": ["Loopback plug", "Network tap", "Crimper", "Toner probe"],
       "answer": 3,
       "explanation": "A tone generator and probe trace a cable by following the signal through the wiring. A loopback plug tests a port and does not locate cables."
     },
@@ -3580,12 +3035,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician needs to terminate a patch cable by attaching an RJ45 plug. Which tool is required?",
-      "options": [
-        "Toner probe",
-        "Crimper",
-        "Cable tester",
-        "Punchdown tool"
-      ],
+      "options": ["Toner probe", "Crimper", "Cable tester", "Punchdown tool"],
       "answer": 1,
       "explanation": "A crimper secures the plug to the cable ends by pressing the contacts onto the conductors. A cable tester verifies wiring afterward."
     },
@@ -3608,12 +3058,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A customer needs gigabit Ethernet over 100 meters in a new office build, and wants the least expensive cable that supports it. Which should be installed?",
-      "options": [
-        "Coax RG-6",
-        "Cat 5e",
-        "Cat 3",
-        "Cat 5"
-      ],
+      "options": ["Coax RG-6", "Cat 5e", "Cat 3", "Cat 5"],
       "answer": 1,
       "explanation": "Cat 5e supports 1 Gbps up to 100 meters. Cat 5 was rated for 100 Mbps, and Cat 3 is a telephone-grade cable."
     },
@@ -3636,12 +3081,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician is connecting a small fiber connector with a clip mechanism commonly used on SFP transceivers. Which connector is described?",
-      "options": [
-        "LC",
-        "SC",
-        "F-type",
-        "ST"
-      ],
+      "options": ["LC", "SC", "F-type", "ST"],
       "answer": 0,
       "explanation": "LC is a small form-factor connector used on SFP modules and dense equipment. ST is a round bayonet type, and SC is a larger square type."
     },
@@ -3664,12 +3104,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A telephone line must be connected to a DSL modem. Which connector is used on the phone line?",
-      "options": [
-        "RJ11",
-        "BNC",
-        "F-type",
-        "RJ45"
-      ],
+      "options": ["RJ11", "BNC", "F-type", "RJ45"],
       "answer": 0,
       "explanation": "RJ11 is a 6-position connector used for telephone and DSL lines. RJ45 is larger and used for Ethernet."
     },
@@ -3692,12 +3127,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician is installing a new SATA SSD in a desktop and needs to connect the data cable. What is the MAXIMUM theoretical speed of SATA III?",
-      "options": [
-        "12 Gbps",
-        "6 Gbps",
-        "3 Gbps",
-        "1.5 Gbps"
-      ],
+      "options": ["12 Gbps", "6 Gbps", "3 Gbps", "1.5 Gbps"],
       "answer": 1,
       "explanation": "SATA III supports 6 Gbps, or about 600 MB per second. SATA II is 3 Gbps, and SATA I is 1.5 Gbps."
     },
@@ -3734,12 +3164,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician has two 1 TB drives configured in RAID 0. What is the usable capacity?",
-      "options": [
-        "0.5 TB",
-        "3 TB",
-        "1 TB",
-        "2 TB"
-      ],
+      "options": ["0.5 TB", "3 TB", "1 TB", "2 TB"],
       "answer": 3,
       "explanation": "RAID 0 stripes data across drives and provides the full combined capacity, but with no fault tolerance. RAID 1 would provide only 1 TB."
     },
@@ -3762,17 +3187,8 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which TWO components are responsible for processing instructions and handling graphics calculations directly in a typical desktop? (Choose TWO.)",
-      "options": [
-        "Power supply",
-        "RAM",
-        "CPU",
-        "Chipset fan",
-        "GPU"
-      ],
-      "answer": [
-        2,
-        4
-      ],
+      "options": ["Power supply", "RAM", "CPU", "Chipset fan", "GPU"],
+      "answer": [2, 4],
       "explanation": "The CPU executes general instructions, and the GPU handles graphics workloads. RAM temporarily stores data, and the power supply provides electricity."
     },
     {
@@ -3892,12 +3308,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A 3D printer using spools of plastic that is heated and extruded layer by layer is BEST described as which type?",
-      "options": [
-        "FDM",
-        "Impact",
-        "SLA",
-        "Thermal transfer"
-      ],
+      "options": ["FDM", "Impact", "SLA", "Thermal transfer"],
       "answer": 0,
       "explanation": "Fused deposition modeling melts filament and deposits it layer by layer. SLA printers cure liquid resin with light."
     },
@@ -4025,10 +3436,7 @@
         "Number of virtual CPU cores",
         "Keyboard layout"
       ],
-      "answer": [
-        2,
-        3
-      ],
+      "answer": [2, 3],
       "explanation": "A database VM is limited mostly by memory and CPU allocation, and by storage speed. Peripheral settings do not influence guest performance."
     },
     {
@@ -4148,12 +3556,7 @@
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.0",
       "prompt": "A PC intermittently loses power and restarts without a blue screen. The fans of the power supply are working. Which component should the technician test FIRST?",
-      "options": [
-        "Keyboard",
-        "Sound card",
-        "Optical drive",
-        "Power supply"
-      ],
+      "options": ["Keyboard", "Sound card", "Optical drive", "Power supply"],
       "answer": 3,
       "explanation": "Sudden shutdowns without warnings point to an unstable power supply. A power supply tester or multimeter can measure outputs."
     },
@@ -4309,10 +3712,7 @@
         "Update the network settings",
         "Replace the pickup rollers or separation pad"
       ],
-      "answer": [
-        1,
-        4
-      ],
+      "answer": [1, 4],
       "explanation": "Multiple feeds are mechanical: humid or stuck paper and worn rollers. Fresh paper and replacing worn rollers or pads address both. Drivers, toner, and network settings do not move paper."
     },
     {
@@ -4418,12 +3818,7 @@
       "domain": "Mobile Devices",
       "objective": "1.0",
       "prompt": "A technician is ordering replacement memory for a thin laptop. Which module type is required?",
-      "options": [
-        "RIMM",
-        "DIMM",
-        "SODIMM",
-        "ECC UDIMM"
-      ],
+      "options": ["RIMM", "DIMM", "SODIMM", "ECC UDIMM"],
       "answer": 2,
       "explanation": "Laptops use small outline DIMMs, which are physically shorter than the full-size DIMMs used in desktops. A desktop DIMM will not fit the laptop slot. RIMM is an obsolete Rambus format."
     },
@@ -4446,12 +3841,7 @@
       "domain": "Mobile Devices",
       "objective": "1.0",
       "prompt": "A tablet's screen shows the image correctly, but it does not respond to touch input in one corner. Which component is the MOST likely cause?",
-      "options": [
-        "Backlight",
-        "Video card",
-        "Inverter",
-        "Digitizer"
-      ],
+      "options": ["Backlight", "Video card", "Inverter", "Digitizer"],
       "answer": 3,
       "explanation": "The digitizer is the layer that converts touch into input signals, so localized loss of touch with a normal image points to it. The inverter and backlight affect brightness, and the image itself is fine here."
     },
@@ -4488,12 +3878,7 @@
       "domain": "Mobile Devices",
       "objective": "1.0",
       "prompt": "Which port should a technician look for on a modern thin laptop to charge the device, connect an external display, and move data with a single connector?",
-      "options": [
-        "eSATA",
-        "USB-C",
-        "Mini-DIN",
-        "Micro-B USB 2.0"
-      ],
+      "options": ["eSATA", "USB-C", "Mini-DIN", "Micro-B USB 2.0"],
       "answer": 1,
       "explanation": "USB-C can deliver power, carry video via alternate modes or Thunderbolt, and transfer data. eSATA transfers storage data only, and Micro-B is limited to older devices."
     },
@@ -4509,10 +3894,7 @@
         "SODIMM memory",
         "M.2 SSD"
       ],
-      "answer": [
-        1,
-        2
-      ],
+      "answer": [1, 2],
       "explanation": "The lid holds the panel, webcam, microphone, and the wireless antenna leads routed from the card in the base. Memory and storage live in the base, and the keyboard cable runs inside the base too."
     },
     {
@@ -4576,12 +3958,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which port does SSH use by default?",
-      "options": [
-        "25",
-        "3389",
-        "22",
-        "23"
-      ],
+      "options": ["25", "3389", "22", "23"],
       "answer": 2,
       "explanation": "SSH uses TCP port 22 for encrypted remote command-line access. Telnet on 23 is the unencrypted counterpart that SSH replaces, which makes it the most tempting wrong choice."
     },
@@ -4590,12 +3967,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A user can send email but cannot retrieve it with a client configured for POP3 over its default unsecured port. Which port should the technician verify is open?",
-      "options": [
-        "143",
-        "389",
-        "25",
-        "110"
-      ],
+      "options": ["143", "389", "25", "110"],
       "answer": 3,
       "explanation": "POP3 retrieves mail on TCP 110 by default. SMTP on 25 sends mail, and IMAP on 143 is a different retrieval protocol, so neither matches a POP3 client."
     },
@@ -4604,12 +3976,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is told that a streaming application prioritizes speed over guaranteed delivery. Which transport protocol is it MOST likely using?",
-      "options": [
-        "TCP",
-        "ICMP",
-        "UDP",
-        "ARP"
-      ],
+      "options": ["TCP", "ICMP", "UDP", "ARP"],
       "answer": 2,
       "explanation": "UDP is connectionless and has no acknowledgments or retransmission, which reduces latency for streaming and voice. TCP provides reliable, ordered delivery at the cost of overhead."
     },
@@ -4625,10 +3992,7 @@
         "TFTP session",
         "SFTP session"
       ],
-      "answer": [
-        0,
-        1
-      ],
+      "answer": [0, 1],
       "explanation": "FTP uses port 21 for control and port 20 for data in active mode. SFTP runs over SSH on port 22, and Telnet uses 23. TFTP uses UDP port 69."
     },
     {
@@ -4636,12 +4000,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A user cannot browse to a Windows file share by name, but can connect using the server's IP address. Which service is MOST likely failing?",
-      "options": [
-        "DHCP",
-        "DNS",
-        "NTP",
-        "SMTP"
-      ],
+      "options": ["DHCP", "DNS", "NTP", "SMTP"],
       "answer": 1,
       "explanation": "If the IP address works but the name does not, the network path and file service are fine and name resolution is failing. DHCP failure would have prevented the client from getting an address in the first place."
     },
@@ -4678,12 +4037,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is installing a fiber internet service. Which device converts the optical signal at the customer premises into an Ethernet connection?",
-      "options": [
-        "ONT",
-        "Cable modem",
-        "Patch panel",
-        "DSL modem"
-      ],
+      "options": ["ONT", "Cable modem", "Patch panel", "DSL modem"],
       "answer": 0,
       "explanation": "The optical network terminal sits at the customer's building and terminates the fiber, presenting Ethernet to the router. A DSL or cable modem handles copper or coax services instead."
     },
@@ -4692,12 +4046,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which wireless standard operates ONLY in the 5 GHz band?",
-      "options": [
-        "802.11g",
-        "802.11ax (Wi-Fi 6)",
-        "802.11n",
-        "802.11ac"
-      ],
+      "options": ["802.11g", "802.11ax (Wi-Fi 6)", "802.11n", "802.11ac"],
       "answer": 3,
       "explanation": "802.11ac (Wi-Fi 5) is 5 GHz only. 802.11n works in both 2.4 and 5 GHz, so it is a common trap, while b and g are 2.4 GHz only."
     },
@@ -4734,12 +4083,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "An organization wants a device that watches network traffic for suspicious activity and actively blocks attacks. Which device is described?",
-      "options": [
-        "IPS",
-        "Proxy server",
-        "Unmanaged switch",
-        "IDS"
-      ],
+      "options": ["IPS", "Proxy server", "Unmanaged switch", "IDS"],
       "answer": 0,
       "explanation": "An intrusion prevention system sits inline and can drop or block malicious traffic as it is detected. An intrusion detection system only alerts an administrator, which makes it the tempting alternative."
     },
@@ -4748,12 +4092,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is planning an IPv6 deployment and needs to identify an address type. Which prefix indicates a link-local IPv6 address?",
-      "options": [
-        "FF02::/16",
-        "FC00::/7",
-        "FE80::/10",
-        "2001:db8::/32"
-      ],
+      "options": ["FF02::/16", "FC00::/7", "FE80::/10", "2001:db8::/32"],
       "answer": 2,
       "explanation": "Link-local IPv6 addresses begin with FE80 and are valid only on the local segment. FC00::/7 is unique local, and FF00::/8 is multicast."
     },
@@ -4776,12 +4115,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A web server must be reachable by IPv6 clients. Which DNS record should be created?",
-      "options": [
-        "AAAA",
-        "MX",
-        "A",
-        "CNAME"
-      ],
+      "options": ["AAAA", "MX", "A", "CNAME"],
       "answer": 0,
       "explanation": "An AAAA record maps a hostname to an IPv6 address, which IPv6 clients need to find the server. An A record maps only to an IPv4 address, so IPv6-only clients could not use it."
     },
@@ -4790,12 +4124,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is asked to separate guest, staff, and security cameras on one managed switch without buying additional switches. Which feature should be used?",
-      "options": [
-        "Spanning tree",
-        "Port mirroring",
-        "PoE",
-        "VLAN"
-      ],
+      "options": ["Spanning tree", "Port mirroring", "PoE", "VLAN"],
       "answer": 3,
       "explanation": "VLANs divide a switch into logically separate broadcast domains. Port mirroring copies traffic for analysis and does not isolate networks."
     },
@@ -4804,12 +4133,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which internet connection type uses existing telephone lines and offers asymmetric speeds?",
-      "options": [
-        "Satellite",
-        "DSL",
-        "Fiber",
-        "Cable"
-      ],
+      "options": ["Satellite", "DSL", "Fiber", "Cable"],
       "answer": 1,
       "explanation": "DSL transmits data over telephone copper wiring and is typically asymmetric. Cable uses coaxial lines shared with television."
     },
@@ -4818,12 +4142,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is installing a LAN in a data center that includes storage devices accessed at block level over a dedicated network. Which network type is described?",
-      "options": [
-        "WLAN",
-        "PAN",
-        "SAN",
-        "MAN"
-      ],
+      "options": ["WLAN", "PAN", "SAN", "MAN"],
       "answer": 2,
       "explanation": "A storage area network connects servers to storage devices at block level. A PAN covers an individual's personal devices."
     },
@@ -4832,12 +4151,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A user needs a tool to determine which of several unlabeled wall jacks connects to a specific patch panel port. Which tool should be used?",
-      "options": [
-        "Network tap",
-        "Crimper",
-        "Toner probe",
-        "Loopback plug"
-      ],
+      "options": ["Network tap", "Crimper", "Toner probe", "Loopback plug"],
       "answer": 2,
       "explanation": "A tone generator and probe trace a cable by following the signal through the wiring. A loopback plug tests a port and does not locate cables."
     },
@@ -4860,12 +4174,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician needs to terminate a patch cable by attaching an RJ45 plug. Which tool is required?",
-      "options": [
-        "Crimper",
-        "Punchdown tool",
-        "Toner probe",
-        "Cable tester"
-      ],
+      "options": ["Crimper", "Punchdown tool", "Toner probe", "Cable tester"],
       "answer": 0,
       "explanation": "A crimper secures the plug to the cable ends by pressing the contacts onto the conductors. A cable tester verifies wiring afterward."
     },
@@ -4888,12 +4197,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which Ethernet cable category is the MINIMUM that supports 10 Gbps up to 55 meters?",
-      "options": [
-        "Cat 5e",
-        "Cat 3",
-        "Cat 5",
-        "Cat 6"
-      ],
+      "options": ["Cat 5e", "Cat 3", "Cat 5", "Cat 6"],
       "answer": 3,
       "explanation": "Cat 6 supports 10 Gbps over short runs up to about 55 meters, while Cat 6a supports 100 meters. Cat 5e tops out at 1 Gbps."
     },
@@ -4902,12 +4206,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician must connect a building's fiber backbone using connectors with a push-pull latching mechanism and a small square form factor. Which connector is described?",
-      "options": [
-        "SC",
-        "F-type",
-        "ST",
-        "RJ45"
-      ],
+      "options": ["SC", "F-type", "ST", "RJ45"],
       "answer": 0,
       "explanation": "The SC connector is square and uses a push-pull latch. The ST connector is round and uses a twist-lock bayonet, and an F-type is a coaxial connector."
     },
@@ -4930,17 +4229,8 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which TWO connectors can carry both digital video and audio in a single cable? (Choose TWO.)",
-      "options": [
-        "USB Type-A",
-        "HDMI",
-        "VGA",
-        "DVI-D",
-        "DisplayPort"
-      ],
-      "answer": [
-        1,
-        4
-      ],
+      "options": ["USB Type-A", "HDMI", "VGA", "DVI-D", "DisplayPort"],
+      "answer": [1, 4],
       "explanation": "HDMI and DisplayPort both carry digital video along with audio. VGA is analog video only, and DVI-D carries digital video without audio in standard use, which makes it the likely trap."
     },
     {
@@ -4962,12 +4252,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which type of RAM includes extra circuitry to detect and correct single-bit memory errors?",
-      "options": [
-        "SODIMM",
-        "ECC",
-        "Registered-only",
-        "Dual-channel"
-      ],
+      "options": ["SODIMM", "ECC", "Registered-only", "Dual-channel"],
       "answer": 1,
       "explanation": "ECC (error-correcting code) memory can detect and correct single-bit errors, which suits servers. Dual-channel is a configuration that improves bandwidth and has no error correction."
     },
@@ -5004,12 +4289,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician has four 2 TB drives. How much usable capacity does a RAID 5 array provide?",
-      "options": [
-        "8 TB usable",
-        "4 TB usable",
-        "2 TB usable",
-        "6 TB"
-      ],
+      "options": ["8 TB usable", "4 TB usable", "2 TB usable", "6 TB"],
       "answer": 3,
       "explanation": "RAID 5 uses the equivalent of one drive for parity, leaving the capacity of n minus 1 drives. Four 2 TB drives give 6 TB. RAID 10 would give 4 TB."
     },
@@ -5025,10 +4305,7 @@
         "RAID 1 with two drives",
         "RAID 0"
       ],
-      "answer": [
-        0,
-        1
-      ],
+      "answer": [0, 1],
       "explanation": "RAID 6 uses double parity to survive any two failures, and RAID 10 can survive multiple failures as long as both drives in a mirrored pair do not fail. RAID 5 tolerates only one failure, and RAID 0 has no redundancy."
     },
     {
@@ -5050,17 +4327,8 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which TWO components are responsible for processing instructions and handling graphics calculations directly in a typical desktop? (Choose TWO.)",
-      "options": [
-        "CPU",
-        "RAM",
-        "GPU",
-        "Power supply",
-        "Chipset fan"
-      ],
-      "answer": [
-        0,
-        2
-      ],
+      "options": ["CPU", "RAM", "GPU", "Power supply", "Chipset fan"],
+      "answer": [0, 2],
       "explanation": "The CPU executes general instructions, and the GPU handles graphics workloads. RAM temporarily stores data, and the power supply provides electricity."
     },
     {
@@ -5180,12 +4448,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A 3D printer using spools of plastic that is heated and extruded layer by layer is BEST described as which type?",
-      "options": [
-        "FDM",
-        "SLA",
-        "Impact",
-        "Thermal transfer"
-      ],
+      "options": ["FDM", "SLA", "Impact", "Thermal transfer"],
       "answer": 0,
       "explanation": "Fused deposition modeling melts filament and deposits it layer by layer. SLA printers cure liquid resin with light."
     },
@@ -5194,12 +4457,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "A developer needs an isolated environment to test untrusted software without affecting the host. Which concept BEST meets this need?",
-      "options": [
-        "Dual boot",
-        "Sandbox",
-        "RAID",
-        "Cloud storage"
-      ],
+      "options": ["Dual boot", "Sandbox", "RAID", "Cloud storage"],
       "answer": 1,
       "explanation": "A sandbox runs code in an isolated environment, often a virtual machine, so problems cannot spread to the host. Dual boot shares the same hardware directly and does not isolate software."
     },
@@ -5208,12 +4466,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "A company runs a hypervisor directly on server hardware with no host operating system. Which type is this?",
-      "options": [
-        "Type 2",
-        "Containerized",
-        "Type 1",
-        "Type 3"
-      ],
+      "options": ["Type 2", "Containerized", "Type 1", "Type 3"],
       "answer": 2,
       "explanation": "A Type 1 or bare-metal hypervisor runs directly on the hardware. A Type 2 hypervisor runs as an application on top of a host operating system."
     },
@@ -5229,10 +4482,7 @@
         "Capacity can scale up or down on demand",
         "Access is limited to a single on-premises network"
       ],
-      "answer": [
-        1,
-        3
-      ],
+      "answer": [1, 3],
       "explanation": "Public clouds use multitenancy, so many customers share the provider's pooled resources, and rapid elasticity lets them add or remove capacity as needed. Customer-owned hardware and fixed capacity describe traditional or private deployments."
     },
     {
@@ -5254,12 +4504,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "Which technology packages an application with its dependencies and shares the host operating system kernel rather than running a full guest OS?",
-      "options": [
-        "Emulator",
-        "Virtual machine",
-        "Container",
-        "Hypervisor"
-      ],
+      "options": ["Emulator", "Virtual machine", "Container", "Hypervisor"],
       "answer": 2,
       "explanation": "Containers isolate applications while sharing the host kernel, which makes them lighter than virtual machines. Each virtual machine runs a complete guest operating system."
     },
@@ -5317,10 +4562,7 @@
         "Memory allocated to the VM",
         "Keyboard layout"
       ],
-      "answer": [
-        2,
-        3
-      ],
+      "answer": [2, 3],
       "explanation": "A database VM is limited mostly by memory and CPU allocation, and by storage speed. Peripheral settings do not influence guest performance."
     },
     {
@@ -5601,10 +4843,7 @@
         "Replace the pickup rollers or separation pad",
         "Update the network settings"
       ],
-      "answer": [
-        0,
-        3
-      ],
+      "answer": [0, 3],
       "explanation": "Multiple feeds are mechanical: humid or stuck paper and worn rollers. Fresh paper and replacing worn rollers or pads address both. Drivers, toner, and network settings do not move paper."
     },
     {
@@ -5724,12 +4963,7 @@
       "domain": "Mobile Devices",
       "objective": "1.0",
       "prompt": "A user's laptop shows no Wi-Fi networks, although the access point works for other devices. A technician opens the case and sees the wireless card is a small module in a slot beside the SSD. Which form factor is MOST likely used?",
-      "options": [
-        "M.2",
-        "ExpressCard",
-        "Mini-DIN",
-        "SODIMM"
-      ],
+      "options": ["M.2", "ExpressCard", "Mini-DIN", "SODIMM"],
       "answer": 0,
       "explanation": "Modern laptop wireless cards use the M.2 form factor, typically a key E module with two antenna leads. A SODIMM holds memory, and ExpressCard is an older external expansion standard."
     },
@@ -5766,12 +5000,7 @@
       "domain": "Mobile Devices",
       "objective": "1.0",
       "prompt": "A user wants to make contactless payments by tapping a smartphone on a terminal. Which technology enables this?",
-      "options": [
-        "NFC",
-        "Cellular 5G",
-        "Bluetooth",
-        "Infrared"
-      ],
+      "options": ["NFC", "Cellular 5G", "Bluetooth", "Infrared"],
       "answer": 0,
       "explanation": "Near-field communication works over a few centimeters and is used for contactless payments and tag reading. Bluetooth has a longer range and requires pairing."
     },
@@ -5801,10 +5030,7 @@
         "The Wi-Fi network SSID",
         "Authenticator app generating a time-based code"
       ],
-      "answer": [
-        1,
-        4
-      ],
+      "answer": [1, 4],
       "explanation": "Two-factor authentication combines two different factor types, such as something you know with something you have or are. An authenticator app produces a time-based one-time code, and a fingerprint combined with a password adds an inherence factor. A repeated password is the same factor, and an IMEI or SSID is not a secret credential."
     },
     {
@@ -5826,12 +5052,7 @@
       "domain": "Mobile Devices",
       "objective": "1.0",
       "prompt": "Which of the following allows a smartphone to share its cellular data connection with other nearby devices?",
-      "options": [
-        "Screen mirroring",
-        "Airplane mode",
-        "Mobile hotspot",
-        "NFC"
-      ],
+      "options": ["Screen mirroring", "Airplane mode", "Mobile hotspot", "NFC"],
       "answer": 2,
       "explanation": "A mobile hotspot turns the phone into a Wi-Fi access point that shares its cellular data. Airplane mode disables radios, and NFC works only at a few centimeters for small data exchange. Screen mirroring sends video, not internet access."
     },
@@ -5896,12 +5117,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is configuring a firewall to allow remote desktop sessions to a Windows server. Which port should be opened?",
-      "options": [
-        "137-139",
-        "5900",
-        "445",
-        "3389"
-      ],
+      "options": ["137-139", "5900", "445", "3389"],
       "answer": 3,
       "explanation": "Remote Desktop Protocol uses TCP port 3389. SMB on 445 provides file sharing, and LDAP on 389 handles directory queries."
     },
@@ -5910,12 +5126,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A cabling contractor needs a passive device in the wiring closet to terminate horizontal runs from wall jacks and connect them to a switch with short patch cables. Which device is this?",
-      "options": [
-        "Patch panel",
-        "Managed switch",
-        "Modem",
-        "Access point"
-      ],
+      "options": ["Patch panel", "Managed switch", "Modem", "Access point"],
       "answer": 0,
       "explanation": "A patch panel provides organized termination points for permanent cable runs. It has no active circuitry and does not forward traffic."
     },
@@ -5952,12 +5163,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A network administrator needs a single device that can connect different networks and route packets between them. Which device should be used?",
-      "options": [
-        "Router",
-        "Hub",
-        "Patch panel",
-        "Unmanaged switch"
-      ],
+      "options": ["Router", "Hub", "Patch panel", "Unmanaged switch"],
       "answer": 0,
       "explanation": "Routers forward traffic between different networks based on IP addresses. An unmanaged switch connects hosts inside a single network."
     },
@@ -5966,12 +5172,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which address falls within a private IPv4 range?",
-      "options": [
-        "11.0.0.5",
-        "172.20.14.9",
-        "172.32.0.1",
-        "192.169.1.1"
-      ],
+      "options": ["11.0.0.5", "172.20.14.9", "172.32.0.1", "192.169.1.1"],
       "answer": 1,
       "explanation": "Private ranges are 10.0.0.0/8, 172.16.0.0/12 (172.16 through 172.31), and 192.168.0.0/16. 172.32.0.1 sits just outside the 172.16/12 block."
     },
@@ -5980,12 +5181,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A user complains that a cordless peripheral stops working when a microwave oven is on. Which wireless band is MOST likely affected?",
-      "options": [
-        "6 GHz band",
-        "5 GHz band",
-        "2.4 GHz",
-        "60 GHz band"
-      ],
+      "options": ["6 GHz band", "5 GHz band", "2.4 GHz", "60 GHz band"],
       "answer": 2,
       "explanation": "Microwave ovens emit noise around 2.4 GHz, which interferes with Wi-Fi, Bluetooth, and other devices on that band. 5 and 6 GHz are much less affected."
     },
@@ -6008,12 +5204,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A company wants to authenticate users, authorize their access, and log their activity on network devices. Which service provides this?",
-      "options": [
-        "DHCP",
-        "NTP",
-        "SMTP",
-        "AAA"
-      ],
+      "options": ["DHCP", "NTP", "SMTP", "AAA"],
       "answer": 3,
       "explanation": "Authentication, authorization, and accounting are provided by AAA servers such as RADIUS or TACACS+. DHCP assigns addresses."
     },
@@ -6022,17 +5213,8 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which TWO of the following protocols use TCP port 143 or 110 to retrieve mail from a server? (Choose TWO.)",
-      "options": [
-        "POP3",
-        "NTP",
-        "IMAP",
-        "SNMP",
-        "SMTP"
-      ],
-      "answer": [
-        0,
-        2
-      ],
+      "options": ["POP3", "NTP", "IMAP", "SNMP", "SMTP"],
+      "answer": [0, 2],
       "explanation": "IMAP uses port 143 and POP3 uses port 110 for mail retrieval. SMTP sends mail on port 25, and SNMP and NTP are management and time protocols."
     },
     {
@@ -6082,12 +5264,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which DNS record type should be created so that mail for a domain is delivered to the correct mail servers?",
-      "options": [
-        "PTR",
-        "CNAME",
-        "MX",
-        "AAAA"
-      ],
+      "options": ["PTR", "CNAME", "MX", "AAAA"],
       "answer": 2,
       "explanation": "An MX record identifies the mail exchangers for a domain. A CNAME maps an alias to another name and cannot designate mail routing."
     },
@@ -6096,12 +5273,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A company wants remote workers to reach internal resources over the internet through an encrypted tunnel. Which technology should be implemented?",
-      "options": [
-        "DHCP relay",
-        "VLAN",
-        "DMZ",
-        "VPN"
-      ],
+      "options": ["DHCP relay", "VLAN", "DMZ", "VPN"],
       "answer": 3,
       "explanation": "A VPN builds an encrypted tunnel across a public network so remote users can reach private resources. A VLAN segments a local network and does not encrypt remote traffic."
     },
@@ -6110,12 +5282,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is listing which ports provide Windows file sharing over SMB without NetBIOS in modern networks. Which port is it?",
-      "options": [
-        "1433",
-        "445",
-        "143",
-        "139"
-      ],
+      "options": ["1433", "445", "143", "139"],
       "answer": 1,
       "explanation": "Modern SMB runs directly over TCP port 445. Ports 137 to 139 are the legacy NetBIOS over TCP/IP ports."
     },
@@ -6124,12 +5291,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is troubleshooting a client that cannot receive an IP address automatically. Which pair of UDP ports is used by DHCP?",
-      "options": [
-        "67 and 68",
-        "20 and 21",
-        "161 and 162",
-        "137 and 139"
-      ],
+      "options": ["67 and 68", "20 and 21", "161 and 162", "137 and 139"],
       "answer": 0,
       "explanation": "DHCP servers listen on UDP 67, and clients use UDP 68. The 137 to 139 range belongs to NetBIOS, and 161 and 162 are SNMP."
     },
@@ -6138,12 +5300,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "An administrator wants to publish a policy that tells receiving mail servers which hosts may send email for the domain. Which DNS record type is used?",
-      "options": [
-        "SRV",
-        "A",
-        "TXT",
-        "AAAA"
-      ],
+      "options": ["SRV", "A", "TXT", "AAAA"],
       "answer": 2,
       "explanation": "SPF, DKIM, and DMARC policies are published as TXT records. A and AAAA records only map names to IPv4 and IPv6 addresses."
     },
@@ -6166,12 +5323,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician is installing a high-end graphics card on a motherboard. Which expansion slot should be used?",
-      "options": [
-        "PCIe x1",
-        "M.2 key E",
-        "PCI",
-        "PCIe x16"
-      ],
+      "options": ["PCIe x1", "M.2 key E", "PCI", "PCIe x16"],
       "answer": 3,
       "explanation": "Graphics cards use the PCIe x16 slot for the widest data path. A PCIe x1 slot has too few lanes, and PCI is a legacy bus."
     },
@@ -6180,12 +5332,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which laser printer step applies the toner to the paper, bonding it with heat and pressure?",
-      "options": [
-        "Exposing",
-        "Fusing",
-        "Developing",
-        "Charging"
-      ],
+      "options": ["Exposing", "Fusing", "Developing", "Charging"],
       "answer": 1,
       "explanation": "In the laser process, fusing uses heated rollers to melt toner into the page. Developing is when toner is attracted to the drum image."
     },
@@ -6236,12 +5383,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "An accounting department prints multipart forms and needs carbon copies. Which printer type is required?",
-      "options": [
-        "Inkjet",
-        "Impact",
-        "Laser",
-        "Thermal"
-      ],
+      "options": ["Inkjet", "Impact", "Laser", "Thermal"],
       "answer": 1,
       "explanation": "Impact printers strike a ribbon against the paper and can produce carbon copies on multipart forms. Inkjet, thermal, and laser printers do not use pressure to make multiple copies."
     },
@@ -6264,12 +5406,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A customer needs gigabit Ethernet over 100 meters in a new office build, and wants the least expensive cable that supports it. Which should be installed?",
-      "options": [
-        "Cat 3",
-        "Cat 5",
-        "Cat 5e",
-        "Coax RG-6"
-      ],
+      "options": ["Cat 3", "Cat 5", "Cat 5e", "Coax RG-6"],
       "answer": 2,
       "explanation": "Cat 5e supports 1 Gbps up to 100 meters. Cat 5 was rated for 100 Mbps, and Cat 3 is a telephone-grade cable."
     },
@@ -6278,12 +5415,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician is connecting a small fiber connector with a clip mechanism commonly used on SFP transceivers. Which connector is described?",
-      "options": [
-        "SC",
-        "ST",
-        "F-type",
-        "LC"
-      ],
+      "options": ["SC", "ST", "F-type", "LC"],
       "answer": 3,
       "explanation": "LC is a small form-factor connector used on SFP modules and dense equipment. ST is a round bayonet type, and SC is a larger square type."
     },
@@ -6306,12 +5438,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician has two 1 TB drives configured in RAID 0. What is the usable capacity?",
-      "options": [
-        "2 TB",
-        "3 TB",
-        "1 TB",
-        "0.5 TB"
-      ],
+      "options": ["2 TB", "3 TB", "1 TB", "0.5 TB"],
       "answer": 0,
       "explanation": "RAID 0 stripes data across drives and provides the full combined capacity, but with no fault tolerance. RAID 1 would provide only 1 TB."
     },
@@ -6348,12 +5475,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A small form factor build requires a motherboard that is 170 mm by 170 mm. Which form factor is it?",
-      "options": [
-        "Micro-ATX",
-        "Mini-ITX",
-        "E-ATX",
-        "ATX"
-      ],
+      "options": ["Micro-ATX", "Mini-ITX", "E-ATX", "ATX"],
       "answer": 1,
       "explanation": "Mini-ITX boards measure 170 by 170 mm. Micro-ATX is 244 mm square, and ATX is larger still."
     },
@@ -6404,12 +5526,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A telephone line must be connected to a DSL modem. Which connector is used on the phone line?",
-      "options": [
-        "F-type",
-        "RJ45",
-        "BNC",
-        "RJ11"
-      ],
+      "options": ["F-type", "RJ45", "BNC", "RJ11"],
       "answer": 3,
       "explanation": "RJ11 is a 6-position connector used for telephone and DSL lines. RJ45 is larger and used for Ethernet."
     },
@@ -6418,12 +5535,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which storage type provides the highest throughput by connecting directly to the PCIe bus?",
-      "options": [
-        "SATA SSD",
-        "Hybrid SSHD",
-        "NVMe SSD",
-        "7200 RPM HDD"
-      ],
+      "options": ["SATA SSD", "Hybrid SSHD", "NVMe SSD", "7200 RPM HDD"],
       "answer": 2,
       "explanation": "NVMe SSDs use the PCIe lanes and a protocol designed for flash, giving much higher speeds than SATA devices that are capped around 600 MB per second."
     },
@@ -6446,12 +5558,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician is installing a new SATA SSD in a desktop and needs to connect the data cable. What is the MAXIMUM theoretical speed of SATA III?",
-      "options": [
-        "6 Gbps",
-        "3 Gbps",
-        "1.5 Gbps",
-        "12 Gbps"
-      ],
+      "options": ["6 Gbps", "3 Gbps", "1.5 Gbps", "12 Gbps"],
       "answer": 0,
       "explanation": "SATA III supports 6 Gbps, or about 600 MB per second. SATA II is 3 Gbps, and SATA I is 1.5 Gbps."
     },
@@ -6460,12 +5567,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which power connector supplies the motherboard with its main power on a modern ATX system?",
-      "options": [
-        "15-pin SATA",
-        "4-pin Molex",
-        "24-pin ATX",
-        "6-pin SATA"
-      ],
+      "options": ["15-pin SATA", "4-pin Molex", "24-pin ATX", "6-pin SATA"],
       "answer": 2,
       "explanation": "The 24-pin ATX connector provides main power to the motherboard. A Molex connector feeds legacy peripherals, and the 15-pin SATA connector powers drives."
     },
@@ -6474,12 +5576,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "A business keeps sensitive workloads in its own data center and uses a provider's public cloud for seasonal demand. Which deployment model is this?",
-      "options": [
-        "Community",
-        "Private",
-        "Public",
-        "Hybrid"
-      ],
+      "options": ["Community", "Private", "Public", "Hybrid"],
       "answer": 3,
       "explanation": "A hybrid cloud combines private infrastructure with public cloud services. It lets the company burst into the public cloud when needed."
     },
@@ -6488,12 +5585,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "A company needs virtual servers, networking, and storage from a provider, but wants to install and manage its own operating systems. Which model is described?",
-      "options": [
-        "IaaS",
-        "FaaS offering",
-        "PaaS offering",
-        "SaaS offering"
-      ],
+      "options": ["IaaS", "FaaS offering", "PaaS offering", "SaaS offering"],
       "answer": 0,
       "explanation": "Infrastructure as a Service provides the basic compute, storage, and network building blocks, leaving the customer responsible for operating systems and above."
     },
@@ -6516,12 +5608,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "A company uses a vendor-hosted email application accessed through a web browser, with no servers to maintain. Which cloud service model is this?",
-      "options": [
-        "IaaS offering",
-        "PaaS offering",
-        "DaaS offering",
-        "SaaS"
-      ],
+      "options": ["IaaS offering", "PaaS offering", "DaaS offering", "SaaS"],
       "answer": 3,
       "explanation": "In Software as a Service, the provider manages everything and the customer uses the application. IaaS provides virtual machines and storage that the customer must administer."
     },
@@ -6600,12 +5687,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "A development team wants to deploy applications on a provider's managed platform without managing operating systems or servers. Which model fits?",
-      "options": [
-        "SaaS",
-        "On-premises",
-        "IaaS",
-        "PaaS"
-      ],
+      "options": ["SaaS", "On-premises", "IaaS", "PaaS"],
       "answer": 3,
       "explanation": "Platform as a Service gives developers a managed runtime for building and deploying applications. IaaS would require the team to manage the guest operating system."
     },
@@ -6642,12 +5724,7 @@
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.0",
       "prompt": "A PC intermittently loses power and restarts without a blue screen. The fans of the power supply are working. Which component should the technician test FIRST?",
-      "options": [
-        "Sound card",
-        "Optical drive",
-        "Keyboard",
-        "Power supply"
-      ],
+      "options": ["Sound card", "Optical drive", "Keyboard", "Power supply"],
       "answer": 3,
       "explanation": "Sudden shutdowns without warnings point to an unstable power supply. A power supply tester or multimeter can measure outputs."
     },
@@ -6859,10 +5936,7 @@
         "Dead pixels on the monitor",
         "A rising count of reallocated sectors in SMART data"
       ],
-      "answer": [
-        0,
-        4
-      ],
+      "answer": [0, 4],
       "explanation": "Mechanical drive failure shows up as clicking or grinding from the heads and platters and as growing reallocated sector counts reported by SMART. Garbled prints, dead pixels, and clock resets belong to printers, displays, and the CMOS battery."
     },
     {
@@ -6926,12 +6000,7 @@
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.0",
       "prompt": "A monitor shows a faint ghost of a logo that remains on screen even after the content changes. Which condition is described?",
-      "options": [
-        "Backlight bleed",
-        "Dead pixel",
-        "Burn-in",
-        "Flicker"
-      ],
+      "options": ["Backlight bleed", "Dead pixel", "Burn-in", "Flicker"],
       "answer": 2,
       "explanation": "Burn-in is a persistent image retention that occurs when static content is displayed for long periods, especially on OLED and older plasma panels. A dead pixel is a single dark spot."
     },
@@ -6968,12 +6037,7 @@
       "domain": "Mobile Devices",
       "objective": "1.0",
       "prompt": "Which of the following allows a smartphone to share its cellular data connection with other nearby devices?",
-      "options": [
-        "Screen mirroring",
-        "NFC",
-        "Mobile hotspot",
-        "Airplane mode"
-      ],
+      "options": ["Screen mirroring", "NFC", "Mobile hotspot", "Airplane mode"],
       "answer": 2,
       "explanation": "A mobile hotspot turns the phone into a Wi-Fi access point that shares its cellular data. Airplane mode disables radios, and NFC works only at a few centimeters for small data exchange. Screen mirroring sends video, not internet access."
     },
@@ -6996,12 +6060,7 @@
       "domain": "Mobile Devices",
       "objective": "1.0",
       "prompt": "A user wants to make contactless payments by tapping a smartphone on a terminal. Which technology enables this?",
-      "options": [
-        "NFC",
-        "Infrared",
-        "Cellular 5G",
-        "Bluetooth"
-      ],
+      "options": ["NFC", "Infrared", "Cellular 5G", "Bluetooth"],
       "answer": 0,
       "explanation": "Near-field communication works over a few centimeters and is used for contactless payments and tag reading. Bluetooth has a longer range and requires pairing."
     },
@@ -7010,12 +6069,7 @@
       "domain": "Mobile Devices",
       "objective": "1.0",
       "prompt": "A user's laptop shows no Wi-Fi networks, although the access point works for other devices. A technician opens the case and sees the wireless card is a small module in a slot beside the SSD. Which form factor is MOST likely used?",
-      "options": [
-        "Mini-DIN",
-        "M.2",
-        "SODIMM",
-        "ExpressCard"
-      ],
+      "options": ["Mini-DIN", "M.2", "SODIMM", "ExpressCard"],
       "answer": 1,
       "explanation": "Modern laptop wireless cards use the M.2 form factor, typically a key E module with two antenna leads. A SODIMM holds memory, and ExpressCard is an older external expansion standard."
     },
@@ -7073,10 +6127,7 @@
         "Authenticator app generating a time-based code",
         "Fingerprint scan paired with a password"
       ],
-      "answer": [
-        3,
-        4
-      ],
+      "answer": [3, 4],
       "explanation": "Two-factor authentication combines two different factor types, such as something you know with something you have or are. An authenticator app produces a time-based one-time code, and a fingerprint combined with a password adds an inherence factor. A repeated password is the same factor, and an IMEI or SSID is not a secret credential."
     },
     {
@@ -7091,10 +6142,7 @@
         "Wi-Fi antenna leads",
         "M.2 SSD"
       ],
-      "answer": [
-        1,
-        3
-      ],
+      "answer": [1, 3],
       "explanation": "The lid holds the panel, webcam, microphone, and the wireless antenna leads routed from the card in the base. Memory and storage live in the base, and the keyboard cable runs inside the base too."
     },
     {
@@ -7144,12 +6192,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A user cannot browse to a Windows file share by name, but can connect using the server's IP address. Which service is MOST likely failing?",
-      "options": [
-        "DNS",
-        "SMTP",
-        "DHCP",
-        "NTP"
-      ],
+      "options": ["DNS", "SMTP", "DHCP", "NTP"],
       "answer": 0,
       "explanation": "If the IP address works but the name does not, the network path and file service are fine and name resolution is failing. DHCP failure would have prevented the client from getting an address in the first place."
     },
@@ -7158,12 +6201,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which DNS record type should be created so that mail for a domain is delivered to the correct mail servers?",
-      "options": [
-        "AAAA",
-        "CNAME",
-        "MX",
-        "PTR"
-      ],
+      "options": ["AAAA", "CNAME", "MX", "PTR"],
       "answer": 2,
       "explanation": "An MX record identifies the mail exchangers for a domain. A CNAME maps an alias to another name and cannot designate mail routing."
     },
@@ -7200,12 +6238,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A cabling contractor needs a passive device in the wiring closet to terminate horizontal runs from wall jacks and connect them to a switch with short patch cables. Which device is this?",
-      "options": [
-        "Patch panel",
-        "Modem",
-        "Managed switch",
-        "Access point"
-      ],
+      "options": ["Patch panel", "Modem", "Managed switch", "Access point"],
       "answer": 0,
       "explanation": "A patch panel provides organized termination points for permanent cable runs. It has no active circuitry and does not forward traffic."
     },
@@ -7214,12 +6247,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is troubleshooting a client that cannot receive an IP address automatically. Which pair of UDP ports is used by DHCP?",
-      "options": [
-        "137 and 139",
-        "67 and 68",
-        "20 and 21",
-        "161 and 162"
-      ],
+      "options": ["137 and 139", "67 and 68", "20 and 21", "161 and 162"],
       "answer": 1,
       "explanation": "DHCP servers listen on UDP 67, and clients use UDP 68. The 137 to 139 range belongs to NetBIOS, and 161 and 162 are SNMP."
     },
@@ -7228,12 +6256,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is told that a streaming application prioritizes speed over guaranteed delivery. Which transport protocol is it MOST likely using?",
-      "options": [
-        "UDP",
-        "ARP",
-        "TCP",
-        "ICMP"
-      ],
+      "options": ["UDP", "ARP", "TCP", "ICMP"],
       "answer": 0,
       "explanation": "UDP is connectionless and has no acknowledgments or retransmission, which reduces latency for streaming and voice. TCP provides reliable, ordered delivery at the cost of overhead."
     },
@@ -7242,12 +6265,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A company wants remote workers to reach internal resources over the internet through an encrypted tunnel. Which technology should be implemented?",
-      "options": [
-        "VLAN",
-        "DHCP relay",
-        "DMZ",
-        "VPN"
-      ],
+      "options": ["VLAN", "DHCP relay", "DMZ", "VPN"],
       "answer": 3,
       "explanation": "A VPN builds an encrypted tunnel across a public network so remote users can reach private resources. A VLAN segments a local network and does not encrypt remote traffic."
     },
@@ -7256,12 +6274,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is asked to separate guest, staff, and security cameras on one managed switch without buying additional switches. Which feature should be used?",
-      "options": [
-        "Spanning tree",
-        "PoE",
-        "VLAN",
-        "Port mirroring"
-      ],
+      "options": ["Spanning tree", "PoE", "VLAN", "Port mirroring"],
       "answer": 2,
       "explanation": "VLANs divide a switch into logically separate broadcast domains. Port mirroring copies traffic for analysis and does not isolate networks."
     },
@@ -7312,17 +6325,8 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which TWO of the following protocols use TCP port 143 or 110 to retrieve mail from a server? (Choose TWO.)",
-      "options": [
-        "NTP",
-        "SMTP",
-        "IMAP",
-        "SNMP",
-        "POP3"
-      ],
-      "answer": [
-        2,
-        4
-      ],
+      "options": ["NTP", "SMTP", "IMAP", "SNMP", "POP3"],
+      "answer": [2, 4],
       "explanation": "IMAP uses port 143 and POP3 uses port 110 for mail retrieval. SMTP sends mail on port 25, and SNMP and NTP are management and time protocols."
     },
     {
@@ -7330,12 +6334,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "An organization wants a device that watches network traffic for suspicious activity and actively blocks attacks. Which device is described?",
-      "options": [
-        "Unmanaged switch",
-        "Proxy server",
-        "IPS",
-        "IDS"
-      ],
+      "options": ["Unmanaged switch", "Proxy server", "IPS", "IDS"],
       "answer": 2,
       "explanation": "An intrusion prevention system sits inline and can drop or block malicious traffic as it is detected. An intrusion detection system only alerts an administrator, which makes it the tempting alternative."
     },
@@ -7344,12 +6343,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which port does SSH use by default?",
-      "options": [
-        "23",
-        "22",
-        "25",
-        "3389"
-      ],
+      "options": ["23", "22", "25", "3389"],
       "answer": 1,
       "explanation": "SSH uses TCP port 22 for encrypted remote command-line access. Telnet on 23 is the unencrypted counterpart that SSH replaces, which makes it the most tempting wrong choice."
     },
@@ -7372,12 +6366,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A technician is installing a LAN in a data center that includes storage devices accessed at block level over a dedicated network. Which network type is described?",
-      "options": [
-        "PAN",
-        "MAN",
-        "WLAN",
-        "SAN"
-      ],
+      "options": ["PAN", "MAN", "WLAN", "SAN"],
       "answer": 3,
       "explanation": "A storage area network connects servers to storage devices at block level. A PAN covers an individual's personal devices."
     },
@@ -7386,12 +6375,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "A company wants to authenticate users, authorize their access, and log their activity on network devices. Which service provides this?",
-      "options": [
-        "DHCP",
-        "SMTP",
-        "AAA",
-        "NTP"
-      ],
+      "options": ["DHCP", "SMTP", "AAA", "NTP"],
       "answer": 2,
       "explanation": "Authentication, authorization, and accounting are provided by AAA servers such as RADIUS or TACACS+. DHCP assigns addresses."
     },
@@ -7428,12 +6412,7 @@
       "domain": "Networking",
       "objective": "2.0",
       "prompt": "Which wireless standard operates ONLY in the 5 GHz band?",
-      "options": [
-        "802.11ax (Wi-Fi 6)",
-        "802.11n",
-        "802.11g",
-        "802.11ac"
-      ],
+      "options": ["802.11ax (Wi-Fi 6)", "802.11n", "802.11g", "802.11ac"],
       "answer": 3,
       "explanation": "802.11ac (Wi-Fi 5) is 5 GHz only. 802.11n works in both 2.4 and 5 GHz, so it is a common trap, while b and g are 2.4 GHz only."
     },
@@ -7456,12 +6435,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician must connect a building's fiber backbone using connectors with a push-pull latching mechanism and a small square form factor. Which connector is described?",
-      "options": [
-        "F-type",
-        "ST",
-        "SC",
-        "RJ45"
-      ],
+      "options": ["F-type", "ST", "SC", "RJ45"],
       "answer": 2,
       "explanation": "The SC connector is square and uses a push-pull latch. The ST connector is round and uses a twist-lock bayonet, and an F-type is a coaxial connector."
     },
@@ -7470,12 +6444,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which power connector supplies the motherboard with its main power on a modern ATX system?",
-      "options": [
-        "4-pin Molex",
-        "24-pin ATX",
-        "6-pin SATA",
-        "15-pin SATA"
-      ],
+      "options": ["4-pin Molex", "24-pin ATX", "6-pin SATA", "15-pin SATA"],
       "answer": 1,
       "explanation": "The 24-pin ATX connector provides main power to the motherboard. A Molex connector feeds legacy peripherals, and the 15-pin SATA connector powers drives."
     },
@@ -7484,12 +6453,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A customer needs gigabit Ethernet over 100 meters in a new office build, and wants the least expensive cable that supports it. Which should be installed?",
-      "options": [
-        "Cat 5e",
-        "Coax RG-6",
-        "Cat 3",
-        "Cat 5"
-      ],
+      "options": ["Cat 5e", "Coax RG-6", "Cat 3", "Cat 5"],
       "answer": 0,
       "explanation": "Cat 5e supports 1 Gbps up to 100 meters. Cat 5 was rated for 100 Mbps, and Cat 3 is a telephone-grade cable."
     },
@@ -7505,10 +6469,7 @@
         "RAID 0",
         "RAID 6"
       ],
-      "answer": [
-        0,
-        4
-      ],
+      "answer": [0, 4],
       "explanation": "RAID 6 uses double parity to survive any two failures, and RAID 10 can survive multiple failures as long as both drives in a mirrored pair do not fail. RAID 5 tolerates only one failure, and RAID 0 has no redundancy."
     },
     {
@@ -7516,12 +6477,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician is installing a new SATA SSD in a desktop and needs to connect the data cable. What is the MAXIMUM theoretical speed of SATA III?",
-      "options": [
-        "3 Gbps",
-        "1.5 Gbps",
-        "12 Gbps",
-        "6 Gbps"
-      ],
+      "options": ["3 Gbps", "1.5 Gbps", "12 Gbps", "6 Gbps"],
       "answer": 3,
       "explanation": "SATA III supports 6 Gbps, or about 600 MB per second. SATA II is 3 Gbps, and SATA I is 1.5 Gbps."
     },
@@ -7558,12 +6514,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which type of RAM includes extra circuitry to detect and correct single-bit memory errors?",
-      "options": [
-        "SODIMM",
-        "Dual-channel",
-        "ECC",
-        "Registered-only"
-      ],
+      "options": ["SODIMM", "Dual-channel", "ECC", "Registered-only"],
       "answer": 2,
       "explanation": "ECC (error-correcting code) memory can detect and correct single-bit errors, which suits servers. Dual-channel is a configuration that improves bandwidth and has no error correction."
     },
@@ -7572,12 +6523,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A 3D printer using spools of plastic that is heated and extruded layer by layer is BEST described as which type?",
-      "options": [
-        "SLA",
-        "FDM",
-        "Impact",
-        "Thermal transfer"
-      ],
+      "options": ["SLA", "FDM", "Impact", "Thermal transfer"],
       "answer": 1,
       "explanation": "Fused deposition modeling melts filament and deposits it layer by layer. SLA printers cure liquid resin with light."
     },
@@ -7586,12 +6532,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A telephone line must be connected to a DSL modem. Which connector is used on the phone line?",
-      "options": [
-        "RJ11",
-        "BNC",
-        "RJ45",
-        "F-type"
-      ],
+      "options": ["RJ11", "BNC", "RJ45", "F-type"],
       "answer": 0,
       "explanation": "RJ11 is a 6-position connector used for telephone and DSL lines. RJ45 is larger and used for Ethernet."
     },
@@ -7642,12 +6583,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which laser printer step applies the toner to the paper, bonding it with heat and pressure?",
-      "options": [
-        "Developing",
-        "Charging",
-        "Fusing",
-        "Exposing"
-      ],
+      "options": ["Developing", "Charging", "Fusing", "Exposing"],
       "answer": 2,
       "explanation": "In the laser process, fusing uses heated rollers to melt toner into the page. Developing is when toner is attracted to the drum image."
     },
@@ -7684,17 +6620,8 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "Which TWO connectors can carry both digital video and audio in a single cable? (Choose TWO.)",
-      "options": [
-        "DVI-D",
-        "HDMI",
-        "DisplayPort",
-        "VGA",
-        "USB Type-A"
-      ],
-      "answer": [
-        1,
-        2
-      ],
+      "options": ["DVI-D", "HDMI", "DisplayPort", "VGA", "USB Type-A"],
+      "answer": [1, 2],
       "explanation": "HDMI and DisplayPort both carry digital video along with audio. VGA is analog video only, and DVI-D carries digital video without audio in standard use, which makes it the likely trap."
     },
     {
@@ -7702,12 +6629,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician is connecting a small fiber connector with a clip mechanism commonly used on SFP transceivers. Which connector is described?",
-      "options": [
-        "SC",
-        "ST",
-        "F-type",
-        "LC"
-      ],
+      "options": ["SC", "ST", "F-type", "LC"],
       "answer": 3,
       "explanation": "LC is a small form-factor connector used on SFP modules and dense equipment. ST is a round bayonet type, and SC is a larger square type."
     },
@@ -7716,12 +6638,7 @@
       "domain": "Hardware",
       "objective": "3.0",
       "prompt": "A technician is installing a high-end graphics card on a motherboard. Which expansion slot should be used?",
-      "options": [
-        "PCIe x1",
-        "M.2 key E",
-        "PCIe x16",
-        "PCI"
-      ],
+      "options": ["PCIe x1", "M.2 key E", "PCIe x16", "PCI"],
       "answer": 2,
       "explanation": "Graphics cards use the PCIe x16 slot for the widest data path. A PCIe x1 slot has too few lanes, and PCI is a legacy bus."
     },
@@ -7758,12 +6675,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "A development team wants to deploy applications on a provider's managed platform without managing operating systems or servers. Which model fits?",
-      "options": [
-        "IaaS",
-        "SaaS",
-        "PaaS",
-        "On-premises"
-      ],
+      "options": ["IaaS", "SaaS", "PaaS", "On-premises"],
       "answer": 2,
       "explanation": "Platform as a Service gives developers a managed runtime for building and deploying applications. IaaS would require the team to manage the guest operating system."
     },
@@ -7772,12 +6684,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "A developer needs an isolated environment to test untrusted software without affecting the host. Which concept BEST meets this need?",
-      "options": [
-        "Sandbox",
-        "Dual boot",
-        "RAID",
-        "Cloud storage"
-      ],
+      "options": ["Sandbox", "Dual boot", "RAID", "Cloud storage"],
       "answer": 0,
       "explanation": "A sandbox runs code in an isolated environment, often a virtual machine, so problems cannot spread to the host. Dual boot shares the same hardware directly and does not isolate software."
     },
@@ -7786,12 +6693,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "A business keeps sensitive workloads in its own data center and uses a provider's public cloud for seasonal demand. Which deployment model is this?",
-      "options": [
-        "Private",
-        "Hybrid",
-        "Community",
-        "Public"
-      ],
+      "options": ["Private", "Hybrid", "Community", "Public"],
       "answer": 1,
       "explanation": "A hybrid cloud combines private infrastructure with public cloud services. It lets the company burst into the public cloud when needed."
     },
@@ -7828,12 +6730,7 @@
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.0",
       "prompt": "Which technology packages an application with its dependencies and shares the host operating system kernel rather than running a full guest OS?",
-      "options": [
-        "Container",
-        "Virtual machine",
-        "Hypervisor",
-        "Emulator"
-      ],
+      "options": ["Container", "Virtual machine", "Hypervisor", "Emulator"],
       "answer": 0,
       "explanation": "Containers isolate applications while sharing the host kernel, which makes them lighter than virtual machines. Each virtual machine runs a complete guest operating system."
     },
@@ -7877,10 +6774,7 @@
         "Capacity is fixed when the contract is signed",
         "Access is limited to a single on-premises network"
       ],
-      "answer": [
-        1,
-        2
-      ],
+      "answer": [1, 2],
       "explanation": "Public clouds use multitenancy, so many customers share the provider's pooled resources, and rapid elasticity lets them add or remove capacity as needed. Customer-owned hardware and fixed capacity describe traditional or private deployments."
     },
     {
@@ -7986,12 +6880,7 @@
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.0",
       "prompt": "A monitor shows a faint ghost of a logo that remains on screen even after the content changes. Which condition is described?",
-      "options": [
-        "Dead pixel",
-        "Backlight bleed",
-        "Flicker",
-        "Burn-in"
-      ],
+      "options": ["Dead pixel", "Backlight bleed", "Flicker", "Burn-in"],
       "answer": 3,
       "explanation": "Burn-in is a persistent image retention that occurs when static content is displayed for long periods, especially on OLED and older plasma panels. A dead pixel is a single dark spot."
     },
@@ -8000,12 +6889,7 @@
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.0",
       "prompt": "A PC intermittently loses power and restarts without a blue screen. The fans of the power supply are working. Which component should the technician test FIRST?",
-      "options": [
-        "Keyboard",
-        "Sound card",
-        "Power supply",
-        "Optical drive"
-      ],
+      "options": ["Keyboard", "Sound card", "Power supply", "Optical drive"],
       "answer": 2,
       "explanation": "Sudden shutdowns without warnings point to an unstable power supply. A power supply tester or multimeter can measure outputs."
     },

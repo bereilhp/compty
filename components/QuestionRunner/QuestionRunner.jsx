@@ -58,9 +58,10 @@ export default function QuestionRunner({
   const isStudyMode = mode === "study";
   const hasSelection = hasResponse(question, selectedAnswer);
   const needsCheck = isPerformance || isMultipleResponse;
-  const hasAnswered = isStudyMode && needsCheck
-    ? checkedAnswers[question.id] === true
-    : hasSelection;
+  const hasAnswered =
+    isStudyMode && needsCheck
+      ? checkedAnswers[question.id] === true
+      : hasSelection;
   const isCorrect = isQuestionCorrect(question, selectedAnswer);
   const answeredCount = questions.filter((item) => {
     const answer = answers[item.id];
@@ -68,8 +69,7 @@ export default function QuestionRunner({
     const itemNeedsCheck =
       item.type === "performance" || Array.isArray(item.answer);
     return (
-      selected &&
-      (!isStudyMode || !itemNeedsCheck || checkedAnswers[item.id])
+      selected && (!isStudyMode || !itemNeedsCheck || checkedAnswers[item.id])
     );
   }).length;
   const isLastQuestion = currentIndex === questions.length - 1;
@@ -243,11 +243,8 @@ export default function QuestionRunner({
             </div>
           </>
         ) : (
-          <div
-            aria-label="Answer choices"
-            className={styles.options}
-            role={isMultipleResponse ? "group" : "radiogroup"}
-          >
+          <fieldset className={styles.options}>
+            <legend className={styles.optionsLegend}>Answer choices</legend>
             {question.options.map((option, optionIndex) => {
               const isSelected = isMultipleResponse
                 ? (selectedAnswer ?? []).includes(optionIndex)
@@ -255,8 +252,7 @@ export default function QuestionRunner({
               const isCorrectAnswer = Array.isArray(question.answer)
                 ? question.answer.includes(optionIndex)
                 : optionIndex === question.answer;
-              const showCorrect =
-                isStudyMode && hasAnswered && isCorrectAnswer;
+              const showCorrect = isStudyMode && hasAnswered && isCorrectAnswer;
               const showIncorrect =
                 isStudyMode && hasAnswered && isSelected && !isCorrectAnswer;
               const optionClass = [
@@ -272,13 +268,11 @@ export default function QuestionRunner({
 
               return (
                 <button
-                  aria-checked={isMultipleResponse ? undefined : isSelected}
-                  aria-pressed={isMultipleResponse ? isSelected : undefined}
+                  aria-pressed={isSelected}
                   className={optionClass}
                   disabled={isStudyMode && hasAnswered}
                   key={option}
                   onClick={() => chooseAnswer(optionIndex)}
-                  role={isMultipleResponse ? undefined : "radio"}
                   type="button"
                 >
                   <span className={styles.optionLetter}>
@@ -286,24 +280,24 @@ export default function QuestionRunner({
                   </span>
                   <span className={styles.optionText}>{option}</span>
                   {showCorrect && (
-                    <span className={styles.optionMark} aria-label="Correct">
+                    <span aria-hidden="true" className={styles.optionMark}>
                       ✓
                     </span>
                   )}
                   {showIncorrect && (
-                    <span className={styles.optionMark} aria-label="Your answer">
+                    <span aria-hidden="true" className={styles.optionMark}>
                       ×
                     </span>
                   )}
                   {isSelected && !isStudyMode && (
-                    <span className={styles.optionMark} aria-label="Selected">
+                    <span aria-hidden="true" className={styles.optionMark}>
                       ✓
                     </span>
                   )}
                 </button>
               );
             })}
-          </div>
+          </fieldset>
         )}
 
         {isStudyMode && needsCheck && !hasAnswered && (

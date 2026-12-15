@@ -33,10 +33,8 @@ The setup screen lists modes in this order:
 Every mode samples without repeats within a session. Question banks include
 single-answer, multiple-response, and original performance-based tasks. PBQ-style
 items use short simulated configuration or troubleshooting scenarios with
-multiple task parts; the results award partial credit by task part. Core 1 also
-includes 450 questions transcribed from five MockTestEngine practice papers;
-repeated questions are retained. All materials are for practice and are not real
-CompTIA exam questions.
+multiple task parts; the results award partial credit by task part. All materials
+are for practice and are not real CompTIA exam questions.
 
 ## Question bank
 

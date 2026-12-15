@@ -133,7 +133,9 @@ export default function ResultsPanel({ questions, answers, onRetake }) {
                 </span>
                 <span className={styles.reviewDomain}>{question.domain}</span>
                 {question.type === "performance" && (
-                  <span className={styles.performanceTag}>PERFORMANCE TASK</span>
+                  <span className={styles.performanceTag}>
+                    PERFORMANCE TASK
+                  </span>
                 )}
                 <span
                   className={`${styles.resultPill} ${result.fullyCorrect ? styles.correctPill : wasSkipped ? styles.skippedPill : styles.incorrectPill}`}
@@ -184,7 +186,9 @@ export default function ResultsPanel({ questions, answers, onRetake }) {
                           </p>
                           {!taskIsCorrect && (
                             <p className={styles.answerLine}>
-                              <span className={styles.answerLabel}>Expected</span>
+                              <span className={styles.answerLabel}>
+                                Expected
+                              </span>
                               <span className={styles.goodAnswer}>
                                 {task.options[task.answer]}
                               </span>
@@ -201,7 +205,9 @@ export default function ResultsPanel({ questions, answers, onRetake }) {
                     <span className={styles.answerLabel}>Your answer</span>
                     <span
                       className={
-                        result.fullyCorrect ? styles.goodAnswer : styles.badAnswer
+                        result.fullyCorrect
+                          ? styles.goodAnswer
+                          : styles.badAnswer
                       }
                     >
                       {formatAnswer(question, chosenAnswer)}

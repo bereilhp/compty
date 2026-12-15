@@ -1,6 +1,5 @@
 {
   "examId": "comptia-a-plus-core-2",
-  "source": "Original practice questions written against the published CompTIA A+ Core 2 (220-1202) V15 objectives. These are not real exam questions and are not affiliated with CompTIA.",
   "objectivesUrl": "https://lecbyo.files.cmp.optimizely.com/download/cefedfb2b8a511ef809306d06d323538",
   "questions": [
     {
@@ -1205,7 +1204,11 @@
         {
           "id": "boot",
           "prompt": "Choose the boot method for the installation.",
-          "options": ["Boot from the approved USB installer", "Boot from a printer queue", "Boot from a Bluetooth headset"],
+          "options": [
+            "Boot from the approved USB installer",
+            "Boot from a printer queue",
+            "Boot from a Bluetooth headset"
+          ],
           "answer": 0
         },
         {
@@ -1265,25 +1268,41 @@
         {
           "id": "contain",
           "prompt": "Choose the immediate containment action.",
-          "options": ["Disconnect the workstation from wired and wireless networks", "Keep it connected to preserve convenience", "Delete the incident ticket"],
+          "options": [
+            "Disconnect the workstation from wired and wireless networks",
+            "Keep it connected to preserve convenience",
+            "Delete the incident ticket"
+          ],
           "answer": 0
         },
         {
           "id": "notify",
           "prompt": "Choose who to contact next.",
-          "options": ["Follow the incident plan and notify the security team", "Post the user's password in a public chat", "Ignore the report until the next maintenance window"],
+          "options": [
+            "Follow the incident plan and notify the security team",
+            "Post the user's password in a public chat",
+            "Ignore the report until the next maintenance window"
+          ],
           "answer": 0
         },
         {
           "id": "preserve",
           "prompt": "Choose how to handle evidence.",
-          "options": ["Preserve relevant logs and document actions", "Wipe the system before recording symptoms", "Allow the user to keep testing files"],
+          "options": [
+            "Preserve relevant logs and document actions",
+            "Wipe the system before recording symptoms",
+            "Allow the user to keep testing files"
+          ],
           "answer": 0
         },
         {
           "id": "restore",
           "prompt": "Choose the recovery approach after containment and authorization.",
-          "options": ["Restore from a known-good backup after the system is cleaned or rebuilt", "Pay the note without consulting policy", "Reconnect immediately and hope the malware stopped"],
+          "options": [
+            "Restore from a known-good backup after the system is cleaned or rebuilt",
+            "Pay the note without consulting policy",
+            "Reconnect immediately and hope the malware stopped"
+          ],
           "answer": 0
         }
       ],
@@ -1301,19 +1320,31 @@
         {
           "id": "restorepoint",
           "prompt": "Choose the latest backup set needed to restore Monday's changes.",
-          "options": ["Sunday full backup only", "Sunday full backup plus Monday incremental", "Tuesday's nonexistent backup"],
+          "options": [
+            "Sunday full backup only",
+            "Sunday full backup plus Monday incremental",
+            "Tuesday's nonexistent backup"
+          ],
           "answer": 1
         },
         {
           "id": "destination",
           "prompt": "Choose a safe restore destination for verification.",
-          "options": ["Restore to an alternate location first", "Overwrite the entire server immediately", "Restore into a public shared folder"],
+          "options": [
+            "Restore to an alternate location first",
+            "Overwrite the entire server immediately",
+            "Restore into a public shared folder"
+          ],
           "answer": 0
         },
         {
           "id": "verify",
           "prompt": "Choose the final check before returning the file to the user.",
-          "options": ["Verify the restored file opens and contains the expected data", "Delete the backup catalog", "Disable future backups"],
+          "options": [
+            "Verify the restored file opens and contains the expected data",
+            "Delete the backup catalog",
+            "Disable future backups"
+          ],
           "answer": 0
         }
       ],
@@ -1337,13 +1368,21 @@
         {
           "id": "action",
           "prompt": "Choose a reasonable immediate action.",
-          "options": ["Close unneeded tabs and applications", "Disable the system firewall", "Remove the storage drive while Windows is running"],
+          "options": [
+            "Close unneeded tabs and applications",
+            "Disable the system firewall",
+            "Remove the storage drive while Windows is running"
+          ],
           "answer": 0
         },
         {
           "id": "startup",
           "prompt": "Choose a follow-up to reduce slow sign-in.",
-          "options": ["Review and disable approved, unnecessary startup apps", "Add every app to startup", "Turn off memory diagnostics permanently"],
+          "options": [
+            "Review and disable approved, unnecessary startup apps",
+            "Add every app to startup",
+            "Turn off memory diagnostics permanently"
+          ],
           "answer": 0
         }
       ],
@@ -1361,7 +1400,11 @@
         {
           "id": "admin",
           "prompt": "Choose the administrator account action.",
-          "options": ["Set a unique, strong administrator password", "Keep the printed factory password", "Reuse a public default password"],
+          "options": [
+            "Set a unique, strong administrator password",
+            "Keep the printed factory password",
+            "Reuse a public default password"
+          ],
           "answer": 0
         },
         {
@@ -1373,7 +1416,11 @@
         {
           "id": "guest",
           "prompt": "Choose the guest network configuration.",
-          "options": ["Isolate guest devices from the office LAN", "Put guests on the server VLAN", "Use the router's administrator network"],
+          "options": [
+            "Isolate guest devices from the office LAN",
+            "Put guests on the server VLAN",
+            "Use the router's administrator network"
+          ],
           "answer": 0
         }
       ],
@@ -1391,19 +1438,31 @@
         {
           "id": "power",
           "prompt": "Choose the immediate safety action.",
-          "options": ["Stop using it, keep people clear, and follow the site safety procedure", "Press the case closed", "Continue charging to finish a backup"],
+          "options": [
+            "Stop using it, keep people clear, and follow the site safety procedure",
+            "Press the case closed",
+            "Continue charging to finish a backup"
+          ],
           "answer": 0
         },
         {
           "id": "handling",
           "prompt": "Choose the correct handling response.",
-          "options": ["Avoid touching or puncturing it and use the approved isolation procedure", "Puncture the cell to release gas", "Put it in ordinary office trash"],
+          "options": [
+            "Avoid touching or puncturing it and use the approved isolation procedure",
+            "Puncture the cell to release gas",
+            "Put it in ordinary office trash"
+          ],
           "answer": 0
         },
         {
           "id": "escalate",
           "prompt": "Choose the next reporting step.",
-          "options": ["Notify the designated safety contact and arrange approved service or disposal", "Hide the device in a desk drawer", "Ship it without disclosing the damage"],
+          "options": [
+            "Notify the designated safety contact and arrange approved service or disposal",
+            "Hide the device in a desk drawer",
+            "Ship it without disclosing the damage"
+          ],
           "answer": 0
         }
       ],
@@ -1427,13 +1486,21 @@
         {
           "id": "command",
           "prompt": "Choose the command to apply that mode to report.txt.",
-          "options": ["chmod 640 report.txt", "chown 640 report.txt", "mount 640 report.txt"],
+          "options": [
+            "chmod 640 report.txt",
+            "chown 640 report.txt",
+            "mount 640 report.txt"
+          ],
           "answer": 0
         },
         {
           "id": "verify",
           "prompt": "Choose a command to verify the resulting mode and ownership.",
-          "options": ["ls -l report.txt", "ping report.txt", "mkdir report.txt"],
+          "options": [
+            "ls -l report.txt",
+            "ping report.txt",
+            "mkdir report.txt"
+          ],
           "answer": 0
         }
       ],
@@ -1451,19 +1518,31 @@
         {
           "id": "impact",
           "prompt": "Choose what to document about business impact.",
-          "options": ["Affected services, users, and expected outage", "The technician's favorite tool", "Personal passwords"],
+          "options": [
+            "Affected services, users, and expected outage",
+            "The technician's favorite tool",
+            "Personal passwords"
+          ],
           "answer": 0
         },
         {
           "id": "rollback",
           "prompt": "Choose the purpose of the rollback plan.",
-          "options": ["Return to the previous working configuration if validation fails", "Delete all change records", "Skip approval"],
+          "options": [
+            "Return to the previous working configuration if validation fails",
+            "Delete all change records",
+            "Skip approval"
+          ],
           "answer": 0
         },
         {
           "id": "validation",
           "prompt": "Choose an appropriate post-change validation.",
-          "options": ["Confirm required application traffic works and unrelated traffic remains restricted", "Assume success without checking", "Disable firewall logging"],
+          "options": [
+            "Confirm required application traffic works and unrelated traffic remains restricted",
+            "Assume success without checking",
+            "Disable firewall logging"
+          ],
           "answer": 0
         }
       ],
@@ -1481,19 +1560,31 @@
         {
           "id": "compatibility",
           "prompt": "Choose the first investigation.",
-          "options": ["Check the app's supported OS version and vendor status", "Factory reset the phone immediately", "Delete all local app data"],
+          "options": [
+            "Check the app's supported OS version and vendor status",
+            "Factory reset the phone immediately",
+            "Delete all local app data"
+          ],
           "answer": 0
         },
         {
           "id": "data",
           "prompt": "Choose the data protection step before reinstalling.",
-          "options": ["Confirm drafts are backed up or synced", "Turn off all account recovery", "Share the user's passcode with the vendor"],
+          "options": [
+            "Confirm drafts are backed up or synced",
+            "Turn off all account recovery",
+            "Share the user's passcode with the vendor"
+          ],
           "answer": 0
         },
         {
           "id": "next",
           "prompt": "Choose a reasonable next action if an app update is available.",
-          "options": ["Install the approved update and retest", "Disable the phone's screen lock", "Remove the operating system"],
+          "options": [
+            "Install the approved update and retest",
+            "Disable the phone's screen lock",
+            "Remove the operating system"
+          ],
           "answer": 0
         }
       ],
@@ -1504,7 +1595,12 @@
       "domain": "Operating Systems",
       "objective": "1.5",
       "prompt": "Windows reports that protected system files may be damaged. Which built-in command can scan and repair them?",
-      "options": ["sfc /scannow", "ipconfig /release", "diskpart clean", "net use"],
+      "options": [
+        "sfc /scannow",
+        "ipconfig /release",
+        "diskpart clean",
+        "net use"
+      ],
       "answer": 0,
       "explanation": "System File Checker scans protected Windows system files and attempts to repair corrupted copies."
     },
@@ -1522,7 +1618,12 @@
       "domain": "Security",
       "objective": "2.1",
       "prompt": "A sign-in requires a password and a code from an authenticator app. Which security control is being used?",
-      "options": ["Multifactor authentication", "Single sign-on without authentication", "Data deduplication", "Port forwarding"],
+      "options": [
+        "Multifactor authentication",
+        "Single sign-on without authentication",
+        "Data deduplication",
+        "Port forwarding"
+      ],
       "answer": 0,
       "explanation": "A password is something the user knows and an authenticator code is something the user has, so the sign-in uses multiple factor types."
     },
@@ -1531,7 +1632,12 @@
       "domain": "Software Troubleshooting",
       "objective": "3.1",
       "prompt": "A user's Windows profile loads slowly, but the PC is otherwise responsive. Which tool should be checked for applications that run at sign-in?",
-      "options": ["Task Manager Startup apps", "Disk Management", "Character Map", "Print Management"],
+      "options": [
+        "Task Manager Startup apps",
+        "Disk Management",
+        "Character Map",
+        "Print Management"
+      ],
       "answer": 0,
       "explanation": "Task Manager's Startup apps view identifies programs that launch at sign-in and can contribute to a slow profile load."
     },
@@ -1540,7 +1646,12 @@
       "domain": "Operational Procedures",
       "objective": "4.7",
       "prompt": "A user is frustrated because a business application is unavailable. What is the best first response?",
-      "options": ["Listen, acknowledge the impact, and ask focused questions", "Blame the user for the outage", "Promise an unverified restoration time", "End the conversation without documenting it"],
+      "options": [
+        "Listen, acknowledge the impact, and ask focused questions",
+        "Blame the user for the outage",
+        "Promise an unverified restoration time",
+        "End the conversation without documenting it"
+      ],
       "answer": 0,
       "explanation": "Active listening and clear questions help establish the problem while showing professionalism and empathy."
     },
@@ -1549,7 +1660,12 @@
       "domain": "Security",
       "objective": "2.11",
       "prompt": "A browser warns that a sign-in site's certificate is invalid. What should the user do?",
-      "options": ["Stop and verify the site through a trusted channel", "Ignore the warning and enter credentials", "Disable certificate checks permanently", "Install an unknown certificate from a pop-up"],
+      "options": [
+        "Stop and verify the site through a trusted channel",
+        "Ignore the warning and enter credentials",
+        "Disable certificate checks permanently",
+        "Install an unknown certificate from a pop-up"
+      ],
       "answer": 0,
       "explanation": "An invalid certificate can indicate a misconfiguration or interception. Do not enter credentials until the site is verified."
     },
@@ -1558,7 +1674,12 @@
       "domain": "Software Troubleshooting",
       "objective": "3.3",
       "prompt": "A phone displays repeated security alerts from a web page that urges the user to call a phone number. What should the user do first?",
-      "options": ["Close the page without calling and report it through an approved support channel", "Call the number and provide account credentials", "Install the file offered by the page", "Disable all phone security settings"],
+      "options": [
+        "Close the page without calling and report it through an approved support channel",
+        "Call the number and provide account credentials",
+        "Install the file offered by the page",
+        "Disable all phone security settings"
+      ],
       "answer": 0,
       "explanation": "Fake security alerts use fear and urgency to prompt unsafe actions. Close the page and use a trusted support channel."
     },
@@ -1567,7 +1688,12 @@
       "domain": "Operational Procedures",
       "objective": "4.8",
       "prompt": "A technician writes a script that will rename files in a shared folder. What is the safest first step?",
-      "options": ["Test it on a small copy of the data and review the results", "Run it on every production file immediately", "Disable backups before testing", "Allow it to run with unrestricted administrator rights"],
+      "options": [
+        "Test it on a small copy of the data and review the results",
+        "Run it on every production file immediately",
+        "Disable backups before testing",
+        "Allow it to run with unrestricted administrator rights"
+      ],
       "answer": 0,
       "explanation": "Testing in a controlled location helps catch script errors before they affect production data."
     },
@@ -1576,7 +1702,12 @@
       "domain": "Security",
       "objective": "2.4",
       "prompt": "A security tool detects a suspicious process on one workstation. What action helps contain a possible endpoint threat?",
-      "options": ["Isolate the affected endpoint according to incident procedure", "Disable security monitoring across the company", "Copy the suspicious file to every workstation", "Delete the incident alert without review"],
+      "options": [
+        "Isolate the affected endpoint according to incident procedure",
+        "Disable security monitoring across the company",
+        "Copy the suspicious file to every workstation",
+        "Delete the incident alert without review"
+      ],
       "answer": 0,
       "explanation": "Isolating a suspected endpoint can limit spread while the security team investigates and follows the incident response plan."
     },
@@ -1585,7 +1716,12 @@
       "domain": "Security",
       "objective": "2.8",
       "prompt": "A company phone stores confidential email. Which TWO controls help protect its data if it is lost? (Select TWO.)",
-      "options": ["Enable device encryption", "Require a strong screen lock", "Disable OS and application updates", "Allow unrestricted USB debugging"],
+      "options": [
+        "Enable device encryption",
+        "Require a strong screen lock",
+        "Disable OS and application updates",
+        "Allow unrestricted USB debugging"
+      ],
       "answer": [0, 1],
       "explanation": "Device encryption protects stored data, and a strong screen lock helps prevent casual or unauthorized access."
     }

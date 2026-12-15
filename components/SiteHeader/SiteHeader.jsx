@@ -1,10 +1,17 @@
+import Image from "next/image";
 import styles from "./SiteHeader.module.css";
 
 export default function SiteHeader() {
   return (
     <header className={styles.header}>
       <a className={styles.brand} href="/" aria-label="Compty home">
-        <img className={styles.mark} src="/icon.svg" alt="" />
+        <Image
+          alt=""
+          className={styles.mark}
+          height={30}
+          src="/icon.svg"
+          width={30}
+        />
         <span>Compty</span>
       </a>
       <div className={styles.headerActions}>
@@ -18,7 +25,13 @@ export default function SiteHeader() {
           rel="noreferrer"
           target="_blank"
         >
-          <img className={styles.githubMark} src="/gh-logo.svg" alt="" />
+          <Image
+            alt=""
+            className={styles.githubMark}
+            height={25}
+            src="/gh-logo.svg"
+            width={25}
+          />
         </a>
       </div>
     </header>
