@@ -28,6 +28,20 @@
         { "name": "Software Troubleshooting", "percentage": 23 },
         { "name": "Operational Procedures", "percentage": 21 }
       ]
+    },
+    {
+      "id": "comptia-server-plus",
+      "name": "CompTIA Server+",
+      "code": "SK0-005",
+      "version": "V5",
+      "questionFile": "./comptia-server-plus.json",
+      "questionCount": 13,
+      "domains": [
+        { "name": "Server Hardware Installation and Management", "percentage": 18 },
+        { "name": "Server Administration", "percentage": 30 },
+        { "name": "Security and Disaster Recovery", "percentage": 24 },
+        { "name": "Troubleshooting", "percentage": 28 }
+      ]
     }
   ]
 }

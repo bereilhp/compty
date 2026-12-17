@@ -1,0 +1,206 @@
+{
+  "examId": "comptia-server-plus",
+  "objectivesUrl": "https://comptiacdn.azureedge.net/webcontent/docs/default-source/exam-objectives/comptia-server-sk0-005-exam-objectives-%285-0%29.pdf",
+  "questions": [
+    {
+      "id": "q001",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.2",
+      "prompt": "A virtualization host needs both strong read/write performance and drive fault tolerance. Storage efficiency is less important than performance. Which RAID level is the best fit?",
+      "options": ["RAID 0", "RAID 1", "RAID 5", "RAID 10"],
+      "answer": 3,
+      "explanation": "RAID 10 combines mirroring and striping, providing strong performance and redundancy at the cost of using half the raw capacity."
+    },
+    {
+      "id": "q002",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.1",
+      "prompt": "A rack server has two power supplies. The organization wants the server to remain powered if one electrical circuit fails. How should the power supplies be connected?",
+      "options": [
+        "Connect both supplies to the same PDU outlet",
+        "Connect each supply to a different UPS-protected circuit",
+        "Connect one supply to a network switch",
+        "Leave the secondary supply disconnected until maintenance"
+      ],
+      "answer": 1,
+      "explanation": "Connecting redundant power supplies to separate protected circuits reduces the chance that one circuit failure will power off the server."
+    },
+    {
+      "id": "q003",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.2",
+      "prompt": "A company is deploying a storage area network (SAN). Which two technologies are commonly used to connect servers to a SAN? (Select two.)",
+      "options": ["SMB", "NFS", "iSCSI", "Fibre Channel"],
+      "answer": [2, 3],
+      "explanation": "iSCSI and Fibre Channel are common SAN transport technologies. SMB and NFS are file-sharing protocols commonly associated with NAS."
+    },
+    {
+      "id": "q004",
+      "domain": "Server Administration",
+      "objective": "2.2",
+      "prompt": "A server can reach a web application by IP address, but users cannot reach it by its fully qualified domain name. Which service should the administrator check first?",
+      "options": ["DNS", "NTP", "DHCP", "SNMP"],
+      "answer": 0,
+      "explanation": "DNS resolves host names to IP addresses. Successful access by IP but not by name points first to name resolution."
+    },
+    {
+      "id": "q005",
+      "domain": "Server Administration",
+      "objective": "2.4",
+      "prompt": "In an active-passive server cluster, what should happen when the active node fails and the passive node detects the failure?",
+      "options": [
+        "The passive node takes over the workload",
+        "Both nodes permanently stop accepting requests",
+        "The active node automatically becomes a passive node without a restart",
+        "The cluster deletes its shared data to prevent conflicts"
+      ],
+      "answer": 0,
+      "explanation": "In an active-passive cluster, the standby node assumes the workload after a failure is detected, providing failover."
+    },
+    {
+      "id": "q006",
+      "domain": "Server Administration",
+      "objective": "2.3",
+      "prompt": "A storage team wants to measure how many read and write operations a disk can service each second. Which metric should it monitor?",
+      "options": ["IOPS", "Uptime", "CPU temperature", "Packet loss"],
+      "answer": 0,
+      "explanation": "Input/output operations per second (IOPS) measures the number of read and write operations a storage device handles each second."
+    },
+    {
+      "id": "q007",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.5",
+      "prompt": "An administrator is hardening a server that only provides an internal file service. Which two actions reduce its attack surface? (Select two.)",
+      "options": [
+        "Disable unused server roles and services",
+        "Open every inbound port to simplify troubleshooting",
+        "Close unneeded inbound ports in the host firewall",
+        "Install additional applications so updates can be tested locally"
+      ],
+      "answer": [0, 2],
+      "explanation": "Disabling unused services and closing unneeded ports reduce the number of components and network paths an attacker can target."
+    },
+    {
+      "id": "q008",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.7",
+      "prompt": "A server has a Sunday full backup and daily differential backups. To restore the latest data after a Wednesday failure, which backup set is needed?",
+      "options": [
+        "The Sunday full backup and Wednesday differential backup",
+        "The Sunday full backup and every daily differential backup",
+        "The Wednesday differential backup only",
+        "The Sunday full backup only"
+      ],
+      "answer": 0,
+      "explanation": "A differential backup contains changes since the last full backup, so restoration needs that full backup and the latest differential."
+    },
+    {
+      "id": "q009",
+      "domain": "Troubleshooting",
+      "objective": "4.2",
+      "prompt": "A server randomly crashes under memory load. Its diagnostics report uncorrectable ECC memory errors. What should the administrator investigate first?",
+      "options": ["A failing memory module", "A stale DNS record", "An expired application license", "A full system log partition"],
+      "answer": 0,
+      "explanation": "Uncorrectable ECC errors indicate that the memory subsystem cannot correct detected errors. The affected memory modules and their seating should be checked."
+    },
+    {
+      "id": "q010",
+      "domain": "Troubleshooting",
+      "objective": "4.5",
+      "prompt": "Users report slow file transfers to a server. Switch counters show increasing errors on the server's network port, and the link negotiated at 100 Mbps instead of 10 Gbps. What should the technician inspect first?",
+      "options": ["The network cable and transceiver", "The server's DNS search suffix", "The backup retention schedule", "The CPU scheduling policy"],
+      "answer": 0,
+      "explanation": "A mismatched negotiated link speed and increasing interface errors point to a physical link problem. Inspect the cable, transceiver, and port before changing server software settings."
+    },
+    {
+      "id": "q011",
+      "type": "performance",
+      "domain": "Server Administration",
+      "objective": "2.2",
+      "prompt": "Configure the server's network settings using the requirements in the exhibit.",
+      "scenario": "A newly installed server must use a static IPv4 configuration on the application subnet. Select the correct value for each setting.",
+      "exhibit": "Subnet: 10.20.4.0/24\nAssigned server address: 10.20.4.25\nDefault gateway: 10.20.4.1\nDNS resolver: 10.20.4.10",
+      "tasks": [
+        {
+          "id": "address",
+          "prompt": "IPv4 address",
+          "options": ["10.20.4.1", "10.20.4.10", "10.20.4.25", "10.20.5.25"],
+          "answer": 2
+        },
+        {
+          "id": "gateway",
+          "prompt": "Default gateway",
+          "options": ["10.20.4.1", "10.20.4.10", "10.20.4.25", "10.20.5.1"],
+          "answer": 0
+        },
+        {
+          "id": "dns",
+          "prompt": "DNS server",
+          "options": ["10.20.4.1", "10.20.4.10", "10.20.4.25", "10.20.5.10"],
+          "answer": 1
+        }
+      ],
+      "explanation": "Assign the server its reserved address, use the router interface as the default gateway, and point name-resolution queries to the listed DNS resolver."
+    },
+    {
+      "id": "q012",
+      "type": "performance",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.7",
+      "prompt": "Choose the backups needed to restore the server to its latest available state.",
+      "scenario": "A disk fails Wednesday morning. The backup schedule uses a full backup on Sunday and incremental backups each night. The Tuesday incremental completed successfully; the Wednesday incremental had not started.",
+      "exhibit": "Available backups\nSunday 01:00 — Full\nMonday 01:00 — Incremental\nTuesday 01:00 — Incremental\nWednesday 01:00 — Not available",
+      "tasks": [
+        {
+          "id": "full",
+          "prompt": "Select the base backup",
+          "options": ["Sunday full", "Monday incremental", "Tuesday incremental", "No backup is needed"],
+          "answer": 0
+        },
+        {
+          "id": "firstIncremental",
+          "prompt": "Select the first incremental to apply",
+          "options": ["Sunday full", "Monday incremental", "Tuesday incremental", "Wednesday incremental"],
+          "answer": 1
+        },
+        {
+          "id": "lastIncremental",
+          "prompt": "Select the final incremental to apply",
+          "options": ["Sunday full", "Monday incremental", "Tuesday incremental", "Wednesday incremental"],
+          "answer": 2
+        }
+      ],
+      "explanation": "An incremental restore starts with the last full backup, then applies each subsequent incremental backup in order through the latest successful one."
+    },
+    {
+      "id": "q013",
+      "type": "performance",
+      "domain": "Troubleshooting",
+      "objective": "4.3",
+      "prompt": "Recover the degraded RAID 10 array using the server's maintenance information.",
+      "scenario": "The controller reports one failed drive in a RAID 10 array. The array remains online in a degraded state. The replacement drive is controller-compatible, and this chassis supports hot swapping.",
+      "exhibit": "Controller status\nArray: Data01 — RAID 10 — Degraded\nFailed member: Bay 3\nOther drives: Online\nReplacement: 1.2 TB SAS, same or greater capacity",
+      "tasks": [
+        {
+          "id": "identify",
+          "prompt": "Before removing a drive, identify the failed member by",
+          "options": ["Confirming the controller's bay 3 status indicator", "Choosing a drive at random", "Formatting all array members", "Disabling the storage controller"],
+          "answer": 0
+        },
+        {
+          "id": "replace",
+          "prompt": "Because hot swap is supported, replace",
+          "options": ["The failed drive in bay 3 with the compatible replacement", "Every drive in the array at once", "The controller cache battery only", "A healthy drive in another bay"],
+          "answer": 0
+        },
+        {
+          "id": "verify",
+          "prompt": "After replacement, verify that",
+          "options": ["The array rebuild completes and returns to optimal", "The new drive is formatted as a separate volume", "The array remains degraded until the next outage", "All data is deleted before service resumes"],
+          "answer": 0
+        }
+      ],
+      "explanation": "Confirm the failed bay, replace only the failed member with a compatible drive, then monitor the rebuild and verify that the array returns to an optimal state."
+    }
+  ]
+}
