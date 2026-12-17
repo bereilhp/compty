@@ -202,5 +202,1058 @@
       ],
       "explanation": "Confirm the failed bay, replace only the failed member with a compatible drive, then monitor the rebuild and verify that the array returns to an optimal state."
     }
+,
+    {
+      "id": "q014",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.1",
+      "prompt": "A technician is installing a heavy server in a tall rack. Which practice best reduces the risk of injury and rack instability?",
+      "options": [
+        "Install the server at the top of the rack while working alone",
+        "Use a second person or lift, and install heavier equipment in the lower rack positions",
+        "Remove all other equipment before checking the rack's load rating",
+        "Place the server on extended rails before attaching the rack's stabilizers"
+      ],
+      "answer": 1,
+      "explanation": "Heavy equipment should be lifted with assistance or a suitable lift and placed low in the rack to reduce injury risk and keep the rack stable."
+    },
+    {
+      "id": "q015",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.1",
+      "prompt": "A data center needs a fiber connection between buildings several kilometers apart. Which fiber type is the best fit?",
+      "options": [
+        "Multimode fiber",
+        "Single-mode fiber",
+        "Copper twisted pair",
+        "eSATA"
+      ],
+      "answer": 1,
+      "explanation": "Single-mode fiber supports longer distances than multimode fiber and is suited to links between buildings."
+    },
+    {
+      "id": "q016",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.1",
+      "prompt": "A server is being expanded with a network adapter. What should the administrator check before purchasing the card?",
+      "options": [
+        "Whether the adapter appears on the server's hardware compatibility list",
+        "Whether the server's DNS cache is empty",
+        "Whether the operating system page file is on the boot volume",
+        "Whether the server has a public IP address"
+      ],
+      "answer": 0,
+      "explanation": "Checking the hardware compatibility list helps confirm that the server model and its firmware support the adapter."
+    },
+    {
+      "id": "q017",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.2",
+      "prompt": "An array must remain online if any two drives fail. Which RAID level meets this requirement?",
+      "options": [
+        "RAID 0",
+        "RAID 1",
+        "RAID 5",
+        "RAID 6"
+      ],
+      "answer": 3,
+      "explanation": "RAID 6 stores dual parity and can tolerate the failure of any two member drives."
+    },
+    {
+      "id": "q018",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.2",
+      "prompt": "A server uses eight 2 TB drives in a RAID 10 array. Approximately how much raw capacity is available before filesystem overhead?",
+      "options": [
+        "4 TB",
+        "8 TB",
+        "14 TB",
+        "16 TB"
+      ],
+      "answer": 1,
+      "explanation": "RAID 10 mirrors half of the raw capacity, so eight 2 TB drives provide approximately 8 TB of usable capacity."
+    },
+    {
+      "id": "q019",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.2",
+      "prompt": "A database workload performs frequent, sustained writes. Which SSD characteristic should receive particular attention when selecting replacement drives?",
+      "options": [
+        "Write endurance",
+        "Monitor refresh rate",
+        "Optical connector type",
+        "Rotational speed"
+      ],
+      "answer": 0,
+      "explanation": "Write endurance describes how much data an SSD is rated to write over its service life and matters for sustained write-heavy workloads."
+    },
+    {
+      "id": "q020",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.2",
+      "prompt": "A team needs shared block storage that servers can present as local disks. Which solution is the best fit?",
+      "options": [
+        "A NAS share accessed over SMB",
+        "A SAN LUN accessed over iSCSI",
+        "A printer queue",
+        "A network home directory"
+      ],
+      "answer": 1,
+      "explanation": "A SAN presents block storage, and iSCSI is a common protocol for connecting servers to SAN storage over IP networks."
+    },
+    {
+      "id": "q021",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.3",
+      "prompt": "A server's operating system is unresponsive, but an administrator needs to view its console and power-cycle it remotely. Which capability is most useful?",
+      "options": [
+        "Out-of-band management",
+        "A file share",
+        "A DNS zone transfer",
+        "Disk deduplication"
+      ],
+      "answer": 0,
+      "explanation": "Out-of-band management provides remote console and power controls independently of the server's operating system."
+    },
+    {
+      "id": "q022",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.3",
+      "prompt": "A technician replaces a hot-swappable server power supply. What should be verified before removing the failed unit?",
+      "options": [
+        "The replacement has arrived and the chassis supports hot swapping",
+        "The server's filesystem has been converted to NTFS",
+        "The failed supply is disconnected from the storage network",
+        "Every server in the rack is powered off"
+      ],
+      "answer": 0,
+      "explanation": "Confirming hot-swap support and having a compatible replacement ready helps keep the server protected by its redundant supply during replacement."
+    },
+    {
+      "id": "q023",
+      "domain": "Server Administration",
+      "objective": "2.1",
+      "prompt": "An administrator must deploy the same server operating system and configuration to many new machines without manually answering setup prompts. Which method is best?",
+      "options": [
+        "An unattended scripted installation",
+        "A manual graphical installation on each server",
+        "A filesystem defragmentation",
+        "A DNS zone transfer"
+      ],
+      "answer": 0,
+      "explanation": "An unattended installation uses a script or answer file to automate repeated operating system deployments."
+    },
+    {
+      "id": "q024",
+      "domain": "Server Administration",
+      "objective": "2.1",
+      "prompt": "A new server has UEFI firmware and a data volume larger than 2 TB. Which partition scheme should be selected?",
+      "options": [
+        "MBR",
+        "GPT",
+        "FAT16",
+        "A DHCP reservation"
+      ],
+      "answer": 1,
+      "explanation": "GPT supports modern UEFI boot and disks larger than the size limit associated with MBR."
+    },
+    {
+      "id": "q025",
+      "domain": "Server Administration",
+      "objective": "2.1",
+      "prompt": "A Linux server is being installed on a local volume. Which filesystem is commonly supported natively for this purpose?",
+      "options": [
+        "VMFS",
+        "ext4",
+        "NTFS",
+        "ReFS"
+      ],
+      "answer": 1,
+      "explanation": "ext4 is a commonly used native filesystem for Linux systems."
+    },
+    {
+      "id": "q026",
+      "domain": "Server Administration",
+      "objective": "2.2",
+      "prompt": "A server receives an address in the 169.254.0.0/16 range after rebooting. What is the most likely cause?",
+      "options": [
+        "The server could not obtain an address from DHCP",
+        "The server has successfully contacted its DNS resolver",
+        "The server has joined an IPv6-only network",
+        "The server has selected a static public address"
+      ],
+      "answer": 0,
+      "explanation": "An IPv4 address in the 169.254.0.0/16 range is an APIPA self-assigned address, often indicating that DHCP was unavailable."
+    },
+    {
+      "id": "q027",
+      "domain": "Server Administration",
+      "objective": "2.2",
+      "prompt": "A server can communicate with systems on its local subnet but cannot reach any remote subnet. Which setting should be checked first?",
+      "options": [
+        "Default gateway",
+        "Local hostname",
+        "Disk quota",
+        "UEFI password"
+      ],
+      "answer": 0,
+      "explanation": "The default gateway forwards traffic from the local subnet to remote networks."
+    },
+    {
+      "id": "q028",
+      "domain": "Server Administration",
+      "objective": "2.2",
+      "prompt": "A firewall must permit administrators to manage a Linux server through an encrypted command-line session. Which traffic should be allowed?",
+      "options": [
+        "TCP port 22 for SSH",
+        "UDP port 53 for DNS",
+        "TCP port 25 for SMTP",
+        "UDP port 67 for DHCP"
+      ],
+      "answer": 0,
+      "explanation": "SSH commonly uses TCP port 22 and provides encrypted remote command-line access."
+    },
+    {
+      "id": "q029",
+      "domain": "Server Administration",
+      "objective": "2.3",
+      "prompt": "A file server must limit each user's use of a shared volume to a defined amount of space. Which feature should be configured?",
+      "options": [
+        "Disk quotas",
+        "NIC teaming",
+        "A bootloader password",
+        "A hosts file"
+      ],
+      "answer": 0,
+      "explanation": "Disk quotas set storage-use limits for users or groups on a volume."
+    },
+    {
+      "id": "q030",
+      "domain": "Server Administration",
+      "objective": "2.3",
+      "prompt": "A storage volume contains many duplicate copies of the same data blocks. Which feature can reduce the space consumed by those repeated blocks?",
+      "options": [
+        "Deduplication",
+        "Failback",
+        "Link aggregation",
+        "RAID 0"
+      ],
+      "answer": 0,
+      "explanation": "Deduplication identifies repeated data blocks and stores them once, reducing the volume's physical storage use."
+    },
+    {
+      "id": "q031",
+      "domain": "Server Administration",
+      "objective": "2.3",
+      "prompt": "An administrator wants to establish normal CPU, memory, disk, and network behavior before deploying an application update. What should be collected?",
+      "options": [
+        "A performance baseline",
+        "A bootloader password",
+        "A synthetic full restore",
+        "A fiber connector inventory"
+      ],
+      "answer": 0,
+      "explanation": "A performance baseline documents normal resource use and provides a reference for identifying changes after deployment."
+    },
+    {
+      "id": "q032",
+      "domain": "Server Administration",
+      "objective": "2.3",
+      "prompt": "A Linux administrator needs to copy a file securely from one server to another over an encrypted connection. Which utility is appropriate?",
+      "options": [
+        "SCP",
+        "Plain FTP",
+        "A hosts file",
+        "ipconfig"
+      ],
+      "answer": 0,
+      "explanation": "SCP transfers files over SSH, encrypting the connection between the systems."
+    },
+    {
+      "id": "q033",
+      "domain": "Server Administration",
+      "objective": "2.4",
+      "prompt": "An administrator wants both nodes in a cluster to handle requests during normal operation. Which cluster mode should be used?",
+      "options": [
+        "Active-active",
+        "Active-passive",
+        "Cold standby",
+        "Single-node"
+      ],
+      "answer": 0,
+      "explanation": "An active-active cluster has multiple nodes serving workloads at the same time."
+    },
+    {
+      "id": "q034",
+      "domain": "Server Administration",
+      "objective": "2.5",
+      "prompt": "A virtual machine must appear as a separate device on the same physical network as the host. Which virtual network mode should be configured?",
+      "options": [
+        "Bridged",
+        "NAT",
+        "Host-only",
+        "Disconnected"
+      ],
+      "answer": 0,
+      "explanation": "Bridged networking connects a virtual machine's virtual NIC to the physical network so it can appear as a separate device."
+    },
+    {
+      "id": "q035",
+      "domain": "Server Administration",
+      "objective": "2.5",
+      "prompt": "An organization operates a private cloud and also uses a public cloud provider for extra capacity during peak demand. Which model describes this arrangement?",
+      "options": [
+        "Hybrid cloud",
+        "Private cloud only",
+        "Public cloud only",
+        "A single bare-metal host"
+      ],
+      "answer": 0,
+      "explanation": "A hybrid cloud combines private cloud resources with public cloud services."
+    },
+    {
+      "id": "q036",
+      "domain": "Server Administration",
+      "objective": "2.6",
+      "prompt": "A Bash script must refer to the current user's home directory without hard-coding a path. Which environment variable is designed for this?",
+      "options": [
+        "$HOME",
+        "$PORT",
+        "$RAID",
+        "$DNS"
+      ],
+      "answer": 0,
+      "explanation": "The HOME environment variable contains the current user's home directory path in common Unix-like shells."
+    },
+    {
+      "id": "q037",
+      "domain": "Server Administration",
+      "objective": "2.8",
+      "prompt": "A software license is charged according to the number of processor cores assigned to a server. Which licensing model is being used?",
+      "options": [
+        "Per-core",
+        "Per-concurrent user",
+        "Site-based",
+        "Node-locked"
+      ],
+      "answer": 0,
+      "explanation": "A per-core license is calculated from the processor core count covered by the software terms."
+    },
+    {
+      "id": "q038",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.1",
+      "prompt": "A server disk is stolen while powered off. Which control most directly protects the files stored on it?",
+      "options": [
+        "Encryption at rest",
+        "A network load balancer",
+        "A DNS alias",
+        "A longer screen timeout"
+      ],
+      "answer": 0,
+      "explanation": "Encryption at rest protects stored data from being read if a drive or device is lost or stolen."
+    },
+    {
+      "id": "q039",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.2",
+      "prompt": "A data center requires a control that helps prevent an unauthorized person from following an employee through a secured entrance. What should be installed?",
+      "options": [
+        "An access control vestibule",
+        "A rack PDU",
+        "A fiber patch panel",
+        "A disk enclosure"
+      ],
+      "answer": 0,
+      "explanation": "An access control vestibule, or mantrap, controls entry so that one person's authorization cannot be casually used to admit another."
+    },
+    {
+      "id": "q040",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.3",
+      "prompt": "Database administrators should manage database services, while help desk staff should reset user passwords. Which access model helps assign permissions according to job duties?",
+      "options": [
+        "Role-based access control",
+        "Open access",
+        "Shared administrator credentials",
+        "Anonymous access"
+      ],
+      "answer": 0,
+      "explanation": "Role-based access control assigns permissions to job roles, then grants users access through their assigned roles."
+    },
+    {
+      "id": "q041",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.3",
+      "prompt": "An auditor needs to determine who changed membership in a privileged server group and when. Which records should be reviewed?",
+      "options": [
+        "Account and group membership audit logs",
+        "Disk defragmentation reports",
+        "CPU temperature history",
+        "DHCP lease duration settings"
+      ],
+      "answer": 0,
+      "explanation": "Auditing group membership changes records which accounts were added or removed and helps establish when a change occurred."
+    },
+    {
+      "id": "q042",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.4",
+      "prompt": "A sensitive operation requires two authorized employees to approve it independently before it can proceed. Which control is being applied?",
+      "options": [
+        "Two-person integrity",
+        "Single sign-on",
+        "Port forwarding",
+        "Data deduplication"
+      ],
+      "answer": 0,
+      "explanation": "Two-person integrity requires separate people to participate in or approve a sensitive action, reducing the risk of misuse by one person."
+    },
+    {
+      "id": "q043",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.4",
+      "prompt": "A company must detect unusual access to sensitive records across many servers. Which system can aggregate and analyze security events from those servers?",
+      "options": [
+        "SIEM",
+        "KVM switch",
+        "PDU",
+        "DHCP relay"
+      ],
+      "answer": 0,
+      "explanation": "A security information and event management system collects and analyzes logs from multiple systems to help detect suspicious activity."
+    },
+    {
+      "id": "q044",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.5",
+      "prompt": "A server will be dedicated to an internal database. Which hardening action follows the principle of reducing unnecessary exposure?",
+      "options": [
+        "Disable unused services and close unneeded firewall ports",
+        "Enable every network service for future use",
+        "Allow inbound traffic from any source",
+        "Install unrelated server roles on the same host"
+      ],
+      "answer": 0,
+      "explanation": "Disabling unneeded services and closing unused ports reduce the server's attack surface."
+    },
+    {
+      "id": "q045",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.6",
+      "prompt": "Before a server is decommissioned, what should the administrator do first?",
+      "options": [
+        "Verify that the server is no longer in use and follow the change and asset procedures",
+        "Disconnect it immediately without checking dependencies",
+        "Delete the asset record before obtaining approval",
+        "Move its unencrypted drives to an unsecured storage room"
+      ],
+      "answer": 0,
+      "explanation": "Verifying non-utilization and following change and asset procedures helps prevent service disruption and preserves an accurate record of the removal."
+    },
+    {
+      "id": "q046",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.6",
+      "prompt": "A retired server contains confidential data on magnetic hard drives that must be rendered unrecoverable under company policy. Which destruction method is appropriate for the drives?",
+      "options": [
+        "Degaussing",
+        "Moving them to another server",
+        "Reformatting the operating system volume only",
+        "Removing the drive labels"
+      ],
+      "answer": 0,
+      "explanation": "Degaussing disrupts the magnetic data recorded on magnetic media; the method should be selected to match the media and the organization's approved destruction policy."
+    },
+    {
+      "id": "q047",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.7",
+      "prompt": "A backup process creates a new full backup by combining the previous full backup with subsequent incremental data, without rereading all source files. What type of backup is this?",
+      "options": [
+        "Synthetic full",
+        "Differential",
+        "Archive",
+        "Open file"
+      ],
+      "answer": 0,
+      "explanation": "A synthetic full backup is assembled from an existing full backup and incremental backup data on the backup system."
+    },
+    {
+      "id": "q048",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.7",
+      "prompt": "A company wants evidence that its backups can actually be used to recover systems. Which practice provides the strongest evidence?",
+      "options": [
+        "Regularly perform and document test restores",
+        "Check only that backup jobs report completion",
+        "Keep all backup media in the same rack as the source server",
+        "Delete older backups after each successful job"
+      ],
+      "answer": 0,
+      "explanation": "A test restore checks that backup data is readable and that the recovery process works, beyond merely confirming that a job completed."
+    },
+    {
+      "id": "q049",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.8",
+      "prompt": "A service has a recovery point objective (RPO) of 15 minutes. What does that requirement describe?",
+      "options": [
+        "The maximum acceptable amount of data loss measured in time",
+        "The maximum time allowed to restore service",
+        "The maximum number of servers in a cluster",
+        "The time between scheduled hardware inspections"
+      ],
+      "answer": 0,
+      "explanation": "RPO defines how much data loss, measured as time, the business can tolerate; RTO defines the target time to restore service."
+    },
+    {
+      "id": "q050",
+      "domain": "Troubleshooting",
+      "objective": "4.2",
+      "prompt": "A server reports a rising chassis temperature, and the management controller shows one fan at zero RPM. What should the technician investigate first?",
+      "options": [
+        "The failed fan and its connection",
+        "The server's DNS records",
+        "The backup media rotation",
+        "The default gateway"
+      ],
+      "answer": 0,
+      "explanation": "A fan reporting zero RPM alongside rising temperature points to a cooling hardware failure. Inspect the fan and its connection."
+    },
+    {
+      "id": "q051",
+      "domain": "Troubleshooting",
+      "objective": "4.2",
+      "prompt": "A server will not power on after work was performed in the rack. Which check should be performed first?",
+      "options": [
+        "Confirm the power cable, PDU outlet, and circuit have power",
+        "Rebuild the operating system",
+        "Change the DNS server",
+        "Clear the browser cache"
+      ],
+      "answer": 0,
+      "explanation": "Checking the power path from the server to the PDU and circuit is a basic first step when a server has no power."
+    },
+    {
+      "id": "q052",
+      "domain": "Troubleshooting",
+      "objective": "4.3",
+      "prompt": "A server displays 'Operating system not found' after a maintenance visit. The boot volume is still visible in the storage controller. Which setting should be checked first?",
+      "options": [
+        "The firmware boot order",
+        "The DHCP lease time",
+        "The file server quota",
+        "The cluster heartbeat interval"
+      ],
+      "answer": 0,
+      "explanation": "If the boot volume is visible, verify that firmware is configured to boot from the correct device before investigating software recovery."
+    },
+    {
+      "id": "q053",
+      "domain": "Troubleshooting",
+      "objective": "4.3",
+      "prompt": "A server can no longer write event logs, and monitoring shows that its system volume is at 100% utilization. What is the most likely cause?",
+      "options": [
+        "Insufficient free disk space",
+        "An incorrect fiber connector",
+        "A duplicate MAC address on the management LAN",
+        "A failed UPS battery test"
+      ],
+      "answer": 0,
+      "explanation": "A full system volume can prevent new logs and other files from being written. Free space and the source of the growth should be investigated."
+    },
+    {
+      "id": "q054",
+      "domain": "Troubleshooting",
+      "objective": "4.3",
+      "prompt": "A RAID controller reports that its cache battery has failed and has disabled write-back caching. Users notice slower disk writes. What is the best explanation?",
+      "options": [
+        "The controller uses a safer write-through mode until protected cache is available",
+        "The server has switched from IPv4 to IPv6",
+        "The filesystem has changed to a read-only network share",
+        "The DNS server is returning stale records"
+      ],
+      "answer": 0,
+      "explanation": "Without a healthy cache battery or equivalent protection, the controller may disable write-back caching to reduce the risk of losing acknowledged writes."
+    },
+    {
+      "id": "q055",
+      "domain": "Troubleshooting",
+      "objective": "4.3",
+      "prompt": "Users report intermittent read errors on one logical volume. The array manager shows repeated media errors on a member disk. What should the administrator do next?",
+      "options": [
+        "Review array health and logs, then follow the approved drive replacement procedure",
+        "Delete the volume immediately",
+        "Disable all backups until the errors stop",
+        "Change the server's hostname"
+      ],
+      "answer": 0,
+      "explanation": "Repeated media errors warrant checking controller status and logs, protecting the data, and following the array's supported replacement and rebuild procedure."
+    },
+    {
+      "id": "q056",
+      "domain": "Troubleshooting",
+      "objective": "4.4",
+      "prompt": "Users begin receiving authentication errors after the server clock drifts several minutes from the directory servers. Which service should be checked?",
+      "options": [
+        "NTP time synchronization",
+        "Disk deduplication",
+        "NIC link aggregation",
+        "The print spooler"
+      ],
+      "answer": 0,
+      "explanation": "Clock skew can interfere with time-sensitive authentication. Verify system time and its NTP synchronization."
+    },
+    {
+      "id": "q057",
+      "domain": "Troubleshooting",
+      "objective": "4.4",
+      "prompt": "A server becomes unresponsive after a software update, but it starts successfully in safe mode. What is the most useful next step?",
+      "options": [
+        "Investigate recently updated drivers or services and use the supported rollback or recovery process",
+        "Replace the power distribution unit",
+        "Change the system's VLAN",
+        "Erase the backup catalog"
+      ],
+      "answer": 0,
+      "explanation": "Successful safe-mode startup suggests that a driver, service, or other software loaded during normal startup may be involved. Review the recent changes and recover through the supported process."
+    },
+    {
+      "id": "q058",
+      "domain": "Troubleshooting",
+      "objective": "4.5",
+      "prompt": "A server can ping devices on its own subnet but cannot reach a known host on another subnet. Which command can help identify where packets stop along the path?",
+      "options": [
+        "traceroute or tracert",
+        "format",
+        "chkdsk",
+        "whoami"
+      ],
+      "answer": 0,
+      "explanation": "Traceroute or tracert displays the network hops toward a destination and helps locate where a route fails."
+    },
+    {
+      "id": "q059",
+      "domain": "Troubleshooting",
+      "objective": "4.5",
+      "prompt": "A server responds when users connect to its IP address, but name lookups return 'unknown host.' Which tool is most useful to investigate DNS resolution?",
+      "options": [
+        "nslookup",
+        "diskpart",
+        "sfc",
+        "mount"
+      ],
+      "answer": 0,
+      "explanation": "nslookup queries DNS and helps determine whether the name resolves and which DNS server is responding."
+    },
+    {
+      "id": "q060",
+      "domain": "Troubleshooting",
+      "objective": "4.5",
+      "prompt": "A newly installed server has the correct IP address and gateway, but it cannot communicate with other servers in its subnet. The switch port is assigned to the wrong VLAN. What should be corrected?",
+      "options": [
+        "The VLAN assignment",
+        "The disk partition table",
+        "The RAID cache policy",
+        "The operating system language"
+      ],
+      "answer": 0,
+      "explanation": "A VLAN mismatch can place a server in a different logical network from its peers even when its IP settings appear correct."
+    },
+    {
+      "id": "q061",
+      "domain": "Troubleshooting",
+      "objective": "4.5",
+      "prompt": "A web service is running locally but remote clients cannot connect. The host firewall has no rule for the service's listening port. What should the administrator do?",
+      "options": [
+        "Add a narrowly scoped firewall rule for the required port and sources",
+        "Disable the firewall permanently",
+        "Open every inbound port to all networks",
+        "Change the server's asset tag"
+      ],
+      "answer": 0,
+      "explanation": "A rule should permit only the required service and appropriate sources. Disabling the firewall or opening all ports increases exposure."
+    },
+    {
+      "id": "q062",
+      "domain": "Troubleshooting",
+      "objective": "4.6",
+      "prompt": "A security alert reports that a new process is making unexpected outbound connections from a server. What should the administrator do first?",
+      "options": [
+        "Collect relevant security and process logs and follow the incident response procedure",
+        "Delete all logs before they rotate",
+        "Grant the process administrator rights",
+        "Disable all backup jobs"
+      ],
+      "answer": 0,
+      "explanation": "Preserve and review relevant evidence while following the incident response process to determine the process's origin and scope."
+    },
+    {
+      "id": "q063",
+      "domain": "Troubleshooting",
+      "objective": "4.6",
+      "prompt": "A configuration file's checksum no longer matches its approved baseline, but no authorized change was recorded. Which control is most directly useful for investigating this issue?",
+      "options": [
+        "File integrity monitoring",
+        "NIC teaming",
+        "A DNS forwarder",
+        "A disk quota"
+      ],
+      "answer": 0,
+      "explanation": "File integrity monitoring detects changes to protected files by comparing their current state with an approved baseline or checksum."
+    }
+,
+    {
+      "id": "q064",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.1",
+      "prompt": "A rack installation plan calls for a 1U network appliance. How much vertical rack space should be reserved?",
+      "options": [
+        "1 inch",
+        "1.75 inches",
+        "2.5 inches",
+        "3.5 inches"
+      ],
+      "answer": 1,
+      "explanation": "One rack unit is 1.75 inches (44.45 mm) high."
+    },
+    {
+      "id": "q065",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.1",
+      "prompt": "A 120 V circuit is rated for 20 A, and policy limits continuous load to 80% of that rating. Each server draws 250 W at peak. What is the maximum number of servers that can be added, assuming a power factor of 1.0?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "The circuit provides 120 × 20 = 2,400 W. At 80%, the continuous-load limit is 1,920 W. Seven servers draw 1,750 W; eight would draw 2,000 W and exceed the limit."
+    },
+    {
+      "id": "q066",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.1",
+      "prompt": "A server has two 800 W power supplies configured for 1+1 redundancy. What is the greatest load it can carry while preserving that redundancy?",
+      "options": [
+        "400 W",
+        "800 W",
+        "1,200 W",
+        "1,600 W"
+      ],
+      "answer": 1,
+      "explanation": "In a 1+1 arrangement, one supply must be able to carry the entire server load if the other fails, so the load must not exceed 800 W."
+    },
+    {
+      "id": "q067",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.1",
+      "prompt": "Air from a server's exhaust is recirculating through empty rack spaces and raising inlet temperatures. What should the data center technician install?",
+      "options": [
+        "Blanking panels",
+        "A second keyboard tray",
+        "A fiber coupler",
+        "A cable modem"
+      ],
+      "answer": 0,
+      "explanation": "Blanking panels cover unused rack spaces and help prevent hot exhaust air from recirculating into equipment intakes."
+    },
+    {
+      "id": "q068",
+      "domain": "Server Administration",
+      "objective": "2.6",
+      "prompt": "A Bash maintenance script should run a cleanup command only after the preceding backup command succeeds. Which operator provides that behavior?",
+      "options": [
+        "&&",
+        "||",
+        "|",
+        "&"
+      ],
+      "answer": 0,
+      "explanation": "The && operator runs the next command only when the preceding command exits successfully."
+    },
+    {
+      "id": "q069",
+      "domain": "Server Administration",
+      "objective": "2.2",
+      "prompt": "A DHCP server is on a different subnet from a newly created client VLAN. Clients on that VLAN receive no leases, although the server's scope is configured correctly. What should be configured on the router interface for the VLAN?",
+      "options": [
+        "A DHCP relay",
+        "A PTR record",
+        "A disk quota",
+        "A SAN zoning rule"
+      ],
+      "answer": 0,
+      "explanation": "A DHCP relay forwards client broadcast requests between subnets to a DHCP server that is not on the client's local network."
+    },
+    {
+      "id": "q070",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.4",
+      "prompt": "A company wants to detect and block outbound email that contains customer account numbers. Which control is designed for this purpose?",
+      "options": [
+        "Data loss prevention",
+        "Host load balancing",
+        "Disk deduplication",
+        "Network time synchronization"
+      ],
+      "answer": 0,
+      "explanation": "Data loss prevention policies can inspect outbound data and block or alert on sensitive information leaving approved channels."
+    },
+    {
+      "id": "q071",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.8",
+      "prompt": "A storage system copies each committed write to its replica as the write occurs, keeping the copy continuously current. Which replication type best describes this pattern?",
+      "options": [
+        "Constant replication",
+        "Weekly archival",
+        "Differential backup",
+        "Cold-site recovery"
+      ],
+      "answer": 0,
+      "explanation": "Constant replication continually copies changes to a replica rather than waiting for a scheduled backup interval."
+    },
+    {
+      "id": "q072",
+      "domain": "Troubleshooting",
+      "objective": "4.5",
+      "prompt": "A Linux client can reach an NFS server, but mounting the requested export returns a permission error. The client address was recently changed. Which server-side setting should be checked first?",
+      "options": [
+        "The export rule that controls which client addresses may mount the path",
+        "The client's display resolution",
+        "The server's RAID stripe size",
+        "The client's default text editor"
+      ],
+      "answer": 0,
+      "explanation": "NFS export rules can restrict access by client address. Confirm that the current client address is permitted for the requested export."
+    },
+    {
+      "id": "q073",
+      "domain": "Troubleshooting",
+      "objective": "4.3",
+      "prompt": "A Linux application reports that it cannot create files on /var. The filesystem has plenty of free space according to df -h. Which command should be used next to check whether the filesystem has run out of inodes?",
+      "options": [
+        "df -i",
+        "free -m",
+        "ip addr",
+        "uptime"
+      ],
+      "answer": 0,
+      "explanation": "A filesystem can run out of inodes even while data blocks remain free. df -i reports inode usage."
+    },
+    {
+      "id": "q074",
+      "domain": "Server Administration",
+      "objective": "2.5",
+      "prompt": "A virtualization host has 96 GB of physical memory, but its busy virtual machines have 144 GB assigned in total. The hypervisor is swapping guest memory to disk and users report slow response. What is the most likely cause?",
+      "options": [
+        "Memory overprovisioning is forcing the host to reclaim or swap memory",
+        "A missing reverse DNS record is reducing available RAM",
+        "The host has too many virtual switches",
+        "The virtual machines are using bridged networking"
+      ],
+      "answer": 0,
+      "explanation": "The guests have been assigned more memory than the host physically has. When their demand is high, the hypervisor may reclaim or swap memory, which is much slower than RAM."
+    },
+    {
+      "id": "q075",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.8",
+      "prompt": "A team needs to exercise its recovery runbook without interrupting the production service. Which test is the best fit?",
+      "options": [
+        "Simulate failover in a nonproduction environment",
+        "Trigger a live failover of the production system during peak hours",
+        "Delete the recovery data and confirm that alerts are generated",
+        "Skip testing and rely on the backup job status"
+      ],
+      "answer": 0,
+      "explanation": "A simulated failover in a nonproduction environment lets the team exercise recovery steps while limiting risk to the live service."
+    },
+    {
+      "id": "q076",
+      "domain": "Troubleshooting",
+      "objective": "4.2",
+      "prompt": "A hardware log shows a rising count of correctable ECC errors from one identified memory module, but the server is still running normally. What is the best next action?",
+      "options": [
+        "Review diagnostics and arrange a planned replacement of the indicated module",
+        "Ignore the log because correctable errors can never become a problem",
+        "Replace every memory module without checking the reported location",
+        "Reconfigure DNS to use a different resolver"
+      ],
+      "answer": 0,
+      "explanation": "A growing number of correctable errors from one module can indicate a developing hardware fault. Confirm the location with diagnostics and plan a controlled replacement."
+    },
+    {
+      "id": "q077",
+      "domain": "Troubleshooting",
+      "objective": "4.6",
+      "prompt": "A web server's leaf certificate is valid and matches its hostname, but some clients do not trust it. The server sends only the leaf certificate, which was issued by an intermediate CA. What should the administrator correct?",
+      "options": [
+        "Configure the server to provide the required intermediate certificate chain",
+        "Change the server's MAC address",
+        "Disable TLS for all clients",
+        "Add a PTR record for every client"
+      ],
+      "answer": 0,
+      "explanation": "Clients may be unable to build a trusted path if the server omits the intermediate certificate. Configure the complete required certificate chain."
+    },
+    {
+      "id": "q078",
+      "domain": "Server Administration",
+      "objective": "2.2",
+      "prompt": "A monitoring system needs to resolve a server's IP address back to its hostname. Which DNS record should the DNS administrator check?",
+      "options": [
+        "PTR",
+        "A",
+        "CNAME",
+        "MX"
+      ],
+      "answer": 0,
+      "explanation": "A PTR record provides reverse DNS mapping from an IP address to a hostname."
+    },
+    {
+      "id": "q079",
+      "domain": "Server Administration",
+      "objective": "2.8",
+      "prompt": "A database license is charged per physical CPU core. The server has two 8-core processors, and multithreading exposes 32 logical processors to the operating system. How many core licenses are required under these terms?",
+      "options": [
+        "8",
+        "16",
+        "24",
+        "32"
+      ],
+      "answer": 1,
+      "explanation": "Per-core licensing uses the number of physical cores specified by the license terms: two processors multiplied by eight cores each equals 16. Logical processors from multithreading do not add physical cores."
+    },
+    {
+      "id": "q080",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.5",
+      "prompt": "A critical operating system patch is ready for a production server. Which process best limits the risk of an update-related outage?",
+      "options": [
+        "Test the patch, document the change, and deploy it through the approved change process",
+        "Install it immediately on every server without checking compatibility",
+        "Disable logging before applying the patch",
+        "Wait until the operating system is out of support"
+      ],
+      "answer": 0,
+      "explanation": "Testing and change management help identify compatibility problems and provide a controlled deployment and recovery plan."
+    },
+    {
+      "id": "q081",
+      "type": "performance",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.8",
+      "prompt": "Match each recovery requirement to the correct disaster recovery term.",
+      "scenario": "A team is reviewing its recovery plan and needs to distinguish data-loss limits, service-restoration targets, and alternate-site readiness.",
+      "tasks": [
+        {
+          "id": "rpo",
+          "prompt": "Maximum acceptable data loss measured in time",
+          "options": [
+            "RPO",
+            "RTO",
+            "Hot site",
+            "Cold site"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "rto",
+          "prompt": "Target maximum time to restore service",
+          "options": [
+            "RPO",
+            "RTO",
+            "Hot site",
+            "Cold site"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "hot-site",
+          "prompt": "Alternate location already equipped for rapid service recovery",
+          "options": [
+            "RPO",
+            "RTO",
+            "Hot site",
+            "Cold site"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "cold-site",
+          "prompt": "Alternate location with basic facilities that needs substantial setup before service resumes",
+          "options": [
+            "RPO",
+            "RTO",
+            "Hot site",
+            "Cold site"
+          ],
+          "answer": 3
+        }
+      ],
+      "explanation": "RPO sets the tolerated data-loss window, RTO sets the recovery-time target, and hot and cold sites describe different levels of alternate-site readiness."
+    },
+    {
+      "id": "q082",
+      "type": "performance",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.5",
+      "prompt": "Choose firewall rules that allow the required application traffic while limiting access to the database tier.",
+      "scenario": "The web server is 10.30.1.20, the database server is 10.30.2.15, and approved user clients are in 192.0.2.0/24. Users need HTTPS to the web server. The web server needs PostgreSQL access to the database. No other inbound traffic is required.",
+      "tasks": [
+        {
+          "id": "web-inbound",
+          "prompt": "Rule for user clients reaching the web server",
+          "options": [
+            "Allow TCP 443 from 192.0.2.0/24 to 10.30.1.20",
+            "Allow all traffic from any source to 10.30.1.20",
+            "Allow TCP 5432 from 192.0.2.0/24 to 10.30.2.15",
+            "Deny all traffic to 10.30.1.20"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "database-inbound",
+          "prompt": "Rule for the web server reaching the database",
+          "options": [
+            "Allow TCP 5432 from 10.30.1.20 to 10.30.2.15",
+            "Allow TCP 5432 from any source to 10.30.2.15",
+            "Allow TCP 443 from 192.0.2.0/24 to 10.30.2.15",
+            "Allow all traffic from 10.30.2.15 to any destination"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "default-inbound",
+          "prompt": "Handling for other unsolicited inbound traffic",
+          "options": [
+            "Deny traffic that is not explicitly permitted",
+            "Allow all inbound traffic",
+            "Forward all traffic to the database",
+            "Permit traffic based only on source hostname"
+          ],
+          "answer": 0
+        }
+      ],
+      "explanation": "Permit HTTPS only from the approved client subnet to the web tier, permit the database port only from the web server, and deny other unsolicited inbound traffic."
+    },
+    {
+      "id": "q083",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.3",
+      "prompt": "Employees authenticate once through the company identity provider and then open several approved applications without signing in to each one again. Which identity feature provides this experience?",
+      "options": [
+        "Single sign-on",
+        "Multifactor authentication",
+        "Role-based access control",
+        "Disk encryption"
+      ],
+      "answer": 0,
+      "explanation": "Single sign-on lets a user authenticate once and access multiple authorized applications. Multifactor authentication requires more than one authentication factor."
+    }
   ]
 }
