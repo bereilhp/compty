@@ -6,27 +6,27 @@ const modes = [
     id: "quick10",
     icon: "✦",
     title: "Mini mode",
-    description: "A random set of 10 questions from the full bank.",
+    description: "Up to 10 random questions from the full bank.",
   },
   {
     id: "quick30",
     icon: "▤",
     title: "Small mode",
-    description: "A random set of 30 questions from the full bank.",
+    description: "Up to 30 random questions from the full bank.",
   },
   {
     id: "study",
     icon: "✎",
     title: "Study mode",
     description:
-      "A random set of 90 questions from the bank, with answers and explanations as you go.",
+      "Up to 90 random questions from the bank, with answers and explanations as you go.",
   },
   {
     id: "exam",
     icon: "◷",
     title: "Exam mode",
     description:
-      "A random set of 90 questions from the bank, followed by your score and review.",
+      "Up to 90 random questions from the bank, followed by your score and review.",
   },
 ];
 
@@ -56,7 +56,7 @@ export default function ExamSetup({
             type="button"
           >
             <span className={styles.examIcon} aria-hidden="true">
-              A+
+              {exam.name.includes("Server+") ? "S+" : "A+"}
             </span>
             <span className={styles.examInfo}>
               <span className={styles.examName}>

@@ -23,6 +23,18 @@ function hasResponse(question, answer) {
   return Array.isArray(answer) ? answer.length > 0 : answer !== undefined;
 }
 
+function canCheckAnswer(question, answer) {
+  if (question.type === "performance") {
+    return question.tasks.every((task) => answer?.[task.id] !== undefined);
+  }
+
+  if (Array.isArray(question.answer)) {
+    return Array.isArray(answer) && answer.length === question.answer.length;
+  }
+
+  return answer !== undefined;
+}
+
 function isQuestionCorrect(question, answer) {
   if (question.type === "performance") {
     return question.tasks.every((task) => answer?.[task.id] === task.answer);
@@ -103,7 +115,7 @@ export default function QuestionRunner({
   }
 
   function checkAnswer() {
-    if (hasSelection) {
+    if (canCheckAnswer(question, selectedAnswer)) {
       setCheckedAnswers((current) => ({ ...current, [question.id]: true }));
     }
   }
@@ -303,7 +315,7 @@ export default function QuestionRunner({
         {isStudyMode && needsCheck && !hasAnswered && (
           <button
             className={`${styles.nextButton} ${styles.checkAnswerButton}`}
-            disabled={!hasSelection}
+            disabled={!canCheckAnswer(question, selectedAnswer)}
             onClick={checkAnswer}
             type="button"
           >
