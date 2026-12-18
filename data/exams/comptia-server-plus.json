@@ -1254,6 +1254,104 @@
       ],
       "answer": 0,
       "explanation": "Single sign-on lets a user authenticate once and access multiple authorized applications. Multifactor authentication requires more than one authentication factor."
+    },
+    {
+      "id": "q084",
+      "domain": "Server Hardware Installation and Management",
+      "objective": "1.3",
+      "prompt": "A server's operating system is unresponsive, but its management network is available. Which capability lets an administrator view the console and mount installation media remotely?",
+      "options": [
+        "Out-of-band management",
+        "A DNS alias",
+        "A file-system quota",
+        "A DHCP reservation"
+      ],
+      "answer": 0,
+      "explanation": "Out-of-band management provides hardware-level remote access, such as a console, virtual media, and power control, independently of the server operating system."
+    },
+    {
+      "id": "q085",
+      "domain": "Server Administration",
+      "objective": "2.1",
+      "prompt": "An administrator needs to deploy many identical servers with a standard operating system and baseline configuration. Which approach provides the most repeatable installation?",
+      "options": [
+        "Deploy each server manually from different installation media",
+        "Use a validated server image or template with an automated deployment process",
+        "Copy only the first server's user profile to each new machine",
+        "Install a different operating system version on each server"
+      ],
+      "answer": 1,
+      "explanation": "A validated image or template used by an automated deployment process helps keep operating system installations and baseline settings consistent across servers."
+    },
+    {
+      "id": "q086",
+      "domain": "Server Administration",
+      "objective": "2.4",
+      "prompt": "After an outage, the secondary node is serving a clustered workload. Once the primary node is repaired and ready, the administrator moves service back to it during a planned maintenance window. What is this process called?",
+      "options": [
+        "Failback",
+        "Failover",
+        "Load shedding",
+        "Capacity planning"
+      ],
+      "answer": 0,
+      "explanation": "Failback is the planned return of a workload to its preferred or original node after that node has recovered. Failover moves the workload away from a failed node."
+    },
+    {
+      "id": "q087",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.2",
+      "prompt": "An unauthorized visitor could follow an employee through a secure data center entrance before the door closes. Which physical security control is designed to prevent this?",
+      "options": [
+        "An access control vestibule that admits one person at a time",
+        "A longer password expiration period",
+        "A host-based intrusion detection system",
+        "A data retention policy"
+      ],
+      "answer": 0,
+      "explanation": "An access control vestibule, sometimes called a mantrap, controls entry through sequential doors and helps prevent tailgating into a restricted area."
+    },
+    {
+      "id": "q088",
+      "domain": "Security and Disaster Recovery",
+      "objective": "3.7",
+      "prompt": "A backup job reports success, but the organization has not confirmed that its files can be recovered. What is the best way to validate the backup process?",
+      "options": [
+        "Perform a test restore at regular intervals and verify the restored data",
+        "Assume the backup is valid whenever the job finishes without an alert",
+        "Delete the source files immediately after each backup",
+        "Disable backup logs to reduce storage use"
+      ],
+      "answer": 0,
+      "explanation": "Regular test restores verify that backup media is readable and that the organization can recover usable data with its available equipment and procedures."
+    },
+    {
+      "id": "q089",
+      "domain": "Troubleshooting",
+      "objective": "4.4",
+      "prompt": "Users intermittently cannot authenticate to a domain from one server. The server clock is several minutes ahead of the domain controller. Which service should the administrator check first?",
+      "options": [
+        "NTP time synchronization",
+        "The disk quota service",
+        "The print spooler",
+        "The RAID rebuild process"
+      ],
+      "answer": 0,
+      "explanation": "Clock skew can cause domain authentication failures. Check that the server and domain controller synchronize time through the configured NTP hierarchy."
+    },
+    {
+      "id": "q090",
+      "domain": "Troubleshooting",
+      "objective": "4.5",
+      "prompt": "A server can reach its default gateway and hosts on its local subnet, but it cannot reach a known host on a remote subnet. Which setting should the administrator inspect first?",
+      "options": [
+        "The server's route table",
+        "The server's RAID level",
+        "The DNS mail exchanger record",
+        "The backup retention period"
+      ],
+      "answer": 0,
+      "explanation": "Local connectivity confirms that the server can reach its subnet and gateway. A missing or incorrect route can prevent traffic from reaching a remote subnet."
     }
   ]
 }
