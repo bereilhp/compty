@@ -1,7 +1,7 @@
 # Compty
 
 A simple practice site for the CompTIA exams. Core 1 has a 560-question bank;
-Core 2 has 110 questions; Server+ has 90.
+Core 2 has 110 questions; Server+ has 647.
 Choose Mini mode for 10 random questions, Small mode for 30, Study mode for 90
 with immediate feedback, or Exam mode for 90 followed by an answer review.
 
@@ -20,7 +20,7 @@ Open [http://localhost:3000](http://localhost:3000).
 | --- | --- | --- | ---: | --- |
 | CompTIA A+ Core 1 | 220-1201 | V15 | 560 | Mobile Devices; Networking; Hardware; Virtualization and Cloud Computing; Hardware and Network Troubleshooting |
 | CompTIA A+ Core 2 | 220-1202 | V15 | 110 | Operating Systems; Security; Software Troubleshooting; Operational Procedures |
-| CompTIA Server+ | SK0-005 | V5 | 90 | Server Hardware Installation and Management; Server Administration; Security and Disaster Recovery; Troubleshooting |
+| CompTIA Server+ | SK0-005 | V5 | 647 | Server Hardware Installation and Management; Server Administration; Security and Disaster Recovery; Troubleshooting |
 
 ## Practice modes
 

@@ -35,7 +35,7 @@
       "code": "SK0-005",
       "version": "V5",
       "questionFile": "./comptia-server-plus.json",
-      "questionCount": 90,
+      "questionCount": 647,
       "domains": [
         { "name": "Server Hardware Installation and Management", "percentage": 18 },
         { "name": "Server Administration", "percentage": 30 },
